@@ -67,15 +67,18 @@
       const { data, pub, edition, section, query } = state;
       if (!data) return;
 
+      const updatedText = data.updatedDisplay ? data.updatedDisplay : data.updatedAt;
       document.getElementById("updated-label").textContent =
-        `Synced: ${data.updatedDisplay \vert{}\vert{} data.updatedAt} •${data.articles.length} items`;
+        `Synced: ${updatedText} • ${data.articles.length} items`;
 
       // Publication tabs
       const pubTabs = document.getElementById("pub-tabs");
       const pubs = [{ id: "all", shortName: "All" }, ...(data.publications || [])];
       pubTabs.innerHTML = pubs.map(p => {
         const active = p.id === pub;
-        return `<button data-pub="${p.id}" class="px-3 py-1.5 rounded-md text-sm font-medium whitespace-nowrap ${ active ? "bg-emerald-500/15 text-emerald-300 border border-emerald-500/40" : "text-gray-400 hover:text-gray-200" }">${p.shortName}</button>`;
+        return `<button data-pub="${p.id}" class="px-3 py-1.5 rounded-md text-sm font-medium whitespace-nowrap ${
+          active ? "bg-emerald-500/15 text-emerald-300 border border-emerald-500/40" : "text-gray-400 hover:text-gray-200"
+        }">${p.shortName}</button>`;
       }).join("");
 
       pubTabs.querySelectorAll("button").forEach(btn => {
@@ -93,4 +96,135 @@
           (pub === "all" || a.pubId === pub) && a.edition === e.id
         ).length;
         const active = e.id === edition;
-        return `<button data-ed="${e.id}" class="px-3 py-1 rounded-md text-xs font-medium ${ active ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200" }">${e.label} <span class="ml-1 text-gray-500
+        return `<button data-ed="${e.id}" class="px-3 py-1 rounded-md text-xs font-medium ${
+          active ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"
+        }">${e.label} <span class="ml-1 text-gray-500">${count}</span></button>`;
+      }).join("");
+
+      edTabs.querySelectorAll("button").forEach(btn => {
+        btn.onclick = () => { state.edition = btn.dataset.ed; render(); };
+      });
+
+      // Dynamic native sections for selected publication
+      const sectionSet = new Set();
+      (data.publications || []).forEach(p => {
+        if (pub === "all" || p.id === pub) {
+          (p.sections || []).forEach(s => sectionSet.add(s));
+        }
+      });
+      const sections = ["All Sections", ...Array.from(sectionSet)];
+      if (!sections.includes(section)) state.section = "All Sections";
+
+      const secTabs = document.getElementById("section-tabs");
+      secTabs.innerHTML = sections.map(s => {
+        const active = s === state.section;
+        return `<button data-sec="${s}" class="px-2.5 py-1 rounded text-xs whitespace-nowrap border ${
+          active ? "bg-sky-500/15 text-sky-300 border-sky-500/40" : "bg-[#111827] text-gray-400 border-gray-800 hover:text-gray-200"
+        }">${s}</button>`;
+      }).join("");
+
+      secTabs.querySelectorAll("button").forEach(btn => {
+        btn.onclick = () => { state.section = btn.dataset.sec; render(); };
+      });
+
+      // Filter articles & deduplicate syndicated stories in "All"
+      const q = query.trim().toLowerCase();
+      let filtered = data.articles.filter(a => {
+        if (a.edition !== edition) return false;
+        if (pub !== "all" && a.pubId !== pub) return false;
+        if (state.section !== "All Sections" && a.section !== state.section) return false;
+        if (q && !a.title.toLowerCase().includes(q) && !(a.summary || "").toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (pub === "all") {
+        const seen = new Set();
+        filtered = filtered.filter(a => {
+          const key = `${a.edition}|${a.title.toLowerCase().replace(/[^a-z0-9]/g, "")}`;
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        });
+      }
+
+      // Group by native section
+      const grouped = {};
+      for (const a of filtered) {
+        (grouped[a.section] = grouped[a.section] || []).push(a);
+      }
+
+      const listEl = document.getElementById("article-list");
+      const secKeys = Object.keys(grouped);
+      if (!secKeys.length) {
+        listEl.innerHTML = `<div class="rounded-lg border border-gray-800 bg-[#111827] p-8 text-center text-sm text-gray-400">No stories match this edition/section filter yet.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = secKeys.map(sec => `
+        <section>
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">${sec}</h2>
+          <div class="divide-y divide-gray-800/80 rounded-lg border border-gray-800 bg-[#111827]">
+            ${grouped[sec].map(a => `
+              <button data-title="${encodeURIComponent(a.title)}" data-url="${encodeURIComponent(a.url)}"
+                class="article-row w-full text-left px-4 py-3 hover:bg-gray-800/60 transition flex items-start justify-between gap-4">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 text-[11px] text-gray-400 mb-1">
+                    <span class="font-medium text-gray-200">${a.pubName}</span>
+                    <span>•</span>
+                    <span>${a.displayDate} ${a.displayTime}</span>
+                    ${a.syndicated ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-300">Syndicated</span>` : ""}
+                  </div>
+                  <div class="text-sm font-medium text-gray-100 leading-snug">${a.title}</div>
+                  ${a.summary ? `<p class="text-xs text-gray-400 mt-1 line-clamp-2">${a.summary}</p>` : ""}
+                </div>
+                <span class="text-xs text-emerald-400 shrink-0 mt-1">Apple News ↗</span>
+              </button>
+            `).join("")}
+          </div>
+        </section>
+      `).join("");
+
+      listEl.querySelectorAll(".article-row").forEach(row => {
+        row.onclick = async () => {
+          const title = decodeURIComponent(row.dataset.title);
+          try { await navigator.clipboard.writeText(title); } catch (_) {}
+          if (state.useShortcutScheme) {
+            window.location.href = `shortcuts://run-shortcut?name=${encodeURIComponent("Apple News Search")}&input=clipboard`;
+          } else {
+            showToast(`Copied headline for Apple News+: "${title.slice(0, 70)}${title.length > 70 ? "…" : ""}"`);
+          }
+        };
+      });
+    }
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      state.query = e.target.value;
+      render();
+    });
+
+    const bridgeBtn = document.getElementById("bridge-toggle");
+    bridgeBtn.onclick = () => {
+      state.useShortcutScheme = !state.useShortcutScheme;
+      bridgeBtn.textContent = state.useShortcutScheme ? "Bridge: Shortcut" : "Bridge: Copy + Toast";
+      showToast(state.useShortcutScheme ? "Clicks will trigger 'Apple News Search' Shortcut." : "Clicks will copy headline + show toast.");
+    };
+
+    fetch("./news_data.json?t=" + Date.now())
+      .then(r => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.text();
+      })
+      .then(text => {
+        const data = JSON.parse(text);
+        state.data = data;
+        render();
+      })
+      .catch(err => {
+        document.getElementById("updated-label").textContent =
+          `Error loading news_data.json: ${err.message}`;
+        document.getElementById("article-list").innerHTML =
+          `<div class="rounded-lg border border-rose-500/40 bg-[#111827] p-4 text-xs text-rose-200">${err.message}</div>`;
+      });
+  </script>
+</body>
+</html>
