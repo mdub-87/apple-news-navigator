@@ -64,7 +64,7 @@ def classify_edition(pub_dt: datetime, now: datetime) -> str | None:
 
 def fetch_rss(url: str):
     req = urllib.request.Request(url, headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=8) as resp:
+    with urllib.request.urlopen(req, timeout=8) as resp:
         raw = resp.read()
     root = ET.fromstring(raw)
     items = []
