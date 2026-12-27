@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edition Navigator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #0B0F17; color: #F3F4F6; }
+  </style>
+</head>
+<body class="min-h-screen bg-[#0B0F17] text-gray-100 antialiased">
+  <div id="app" class="max-w-5xl mx-auto px-4 py-6">
+    <header class="flex flex-wrap items-center justify-between gap-4 border-b border-gray-800 pb-4">
+      <div>
+        <h1 class="text-xl font-semibold tracking-tight">Edition Navigator</h1>
+        <p id="updated-label" class="text-xs text-gray-400 mt-0.5">Loading news_data.json…</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="bridge-toggle" class="px-3 py-1.5 text-xs rounded-md bg-gray-900 border border-gray-700 hover:border-gray-500">
+          Bridge: Copy + Toast
+        </button>
+      </div>
+    </header>
+
+    <nav id="pub-tabs" class="flex gap-2 overflow-x-auto py-3 border-b border-gray-800/80"></nav>
+
+    <div class="flex flex-wrap items-center justify-between gap-3 py-3 border-b border-gray-800/80">
+      <div id="edition-tabs" class="inline-flex rounded-lg bg-[#111827] p-1 border border-gray-800"></div>
+      <input id="search-input" type="search" placeholder="Filter headlines…"
+        class="bg-[#111827] border border-gray-800 rounded-md px-3 py-1.5 text-sm text-gray-100 placeholder-gray-500 focus:outline-none focus:border-emerald-500" />
+    </div>
+
+    <div id="section-tabs" class="flex gap-1.5 overflow-x-auto py-3"></div>
+
+    <main id="article-list" class="space-y-6 mt-2"></main>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 right-5 hidden max-w-sm rounded-lg bg-[#111827] border border-emerald-500/60 px-4 py-3 text-sm text-gray-100 shadow-xl"></div>
+
+  <script>
+    const EDITIONS = [
+      { id: "today", label: "Today's Edition" },
+      { id: "live", label: "Live Updates" },
+      { id: "yesterday", label: "Yesterday" }
+    ];
+
+    let state = {
+      data: null,
+      pub: "all",
+      edition: "today",
+      section: "All Sections",
+      query: "",
+      useShortcutScheme: false
+    };
+
+    const toastEl = document.getElementById("toast");
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.add("hidden"), 3200);
+    }
+
+    function render() {
+      const { data, pub, edition, section, query } = state;
+      if (!data) return;
+
+      document.getElementById("updated-label").textContent =
+        `Synced: ${data.updatedDisplay \vert{}\vert{} data.updatedAt} •${data.articles.length} items`;
+
+      // Publication tabs
+      const pubTabs = document.getElementById("pub-tabs");
+      const pubs = [{ id: "all", shortName: "All" }, ...(data.publications || [])];
+      pubTabs.innerHTML = pubs.map(p => {
+        const active = p.id === pub;
+        return `<button data-pub="${p.id}" class="px-3 py-1.5 rounded-md text-sm font-medium whitespace-nowrap ${ active ? "bg-emerald-500/15 text-emerald-300 border border-emerald-500/40" : "text-gray-400 hover:text-gray-200" }">${p.shortName}</button>`;
+      }).join("");
+
+      pubTabs.querySelectorAll("button").forEach(btn => {
+        btn.onclick = () => {
+          state.pub = btn.dataset.pub;
+          state.section = "All Sections";
+          render();
+        };
+      });
+
+      // Edition tabs
+      const edTabs = document.getElementById("edition-tabs");
+      edTabs.innerHTML = EDITIONS.map(e => {
+        const count = data.articles.filter(a =>
+          (pub === "all" || a.pubId === pub) && a.edition === e.id
+        ).length;
+        const active = e.id === edition;
+        return `<button data-ed="${e.id}" class="px-3 py-1 rounded-md text-xs font-medium ${ active ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200" }">${e.label} <span class="ml-1 text-gray-500
