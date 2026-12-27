@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T08:57:21.253674-06:00",
-  "updatedDisplay": "Sun, Dec 27 • 8:57 AM",
+  "updatedAt": "2026-12-27T09:25:02.867788-06:00",
+  "updatedDisplay": "Sun, Dec 27 • 9:25 AM",
   "publications": [
     {
       "id": "wsj",
@@ -48,7 +48,41 @@
   ],
   "articles": [
     {
-      "id": "wsj-6147861657989120822",
+      "id": "wsj-6929283574972321175",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Opinion",
+      "edition": "live",
+      "title": "WSJ Opinion: 2026’s Biggest Political Issue: The Economy",
+      "summary": "The economy was strong, but voters punished Republicans for not doing more.",
+      "url": "https://www.wsj.com/video/series/journal-editorial-report/wsj-opinion-2026s-biggest-political-issue-the-economy/0B7E2F60-8D66-4CFC-A253-2D7F575011CC?mod=rss_opinion",
+      "publishedAt": "2026-12-27T09:04:00-06:00",
+      "displayTime": "9:04 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1937384285841419565",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Opinion",
+      "edition": "live",
+      "title": "WSJ Opinion: Congress’s Not Very Good Year",
+      "summary": "A blue tsunami pulled the GOP out to sea.",
+      "url": "https://www.wsj.com/video/series/journal-editorial-report/wsj-opinion-congresss-not-very-good-year/9473EBE1-D1A4-49C0-B959-4C51135A100D?mod=rss_opinion",
+      "publishedAt": "2026-12-27T09:01:00-06:00",
+      "displayTime": "9:01 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-3415435750194830114",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -65,7 +99,7 @@
       ]
     },
     {
-      "id": "wsj-6541187764068342264",
+      "id": "wsj-6085927181980862995",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -82,7 +116,7 @@
       ]
     },
     {
-      "id": "wsj-2903033199039681795",
+      "id": "wsj-5655042237392468129",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -99,7 +133,7 @@
       ]
     },
     {
-      "id": "wsj-2728508180884367900",
+      "id": "wsj-7451627382514171148",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -116,7 +150,7 @@
       ]
     },
     {
-      "id": "wsj-7987066022853288719",
+      "id": "wsj-8154492162202443931",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -133,7 +167,7 @@
       ]
     },
     {
-      "id": "wsj-5125122739359488492",
+      "id": "wsj-446581813695887064",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -150,7 +184,7 @@
       ]
     },
     {
-      "id": "wsj-5133306356048895103",
+      "id": "wsj-8316299691784127530",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -167,7 +201,7 @@
       ]
     },
     {
-      "id": "wsj-7781101134918558662",
+      "id": "wsj-7665720525978583173",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -184,7 +218,7 @@
       ]
     },
     {
-      "id": "wsj-2706150770499458461",
+      "id": "wsj-1795039251150230531",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -201,7 +235,7 @@
       ]
     },
     {
-      "id": "wsj-2248924128496001591",
+      "id": "wsj-7446551933555850024",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -218,7 +252,7 @@
       ]
     },
     {
-      "id": "wsj-4980552010789143067",
+      "id": "wsj-6628577540683096101",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -235,7 +269,7 @@
       ]
     },
     {
-      "id": "wsj-3802107113670195792",
+      "id": "wsj-6389690805056812495",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -252,7 +286,7 @@
       ]
     },
     {
-      "id": "wsj-1346886795524232837",
+      "id": "wsj-6783893667091239774",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -269,7 +303,7 @@
       ]
     },
     {
-      "id": "wsj-2667939765562630131",
+      "id": "wsj-8569115838204153326",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -286,7 +320,7 @@
       ]
     },
     {
-      "id": "wsj-5567215231412368926",
+      "id": "wsj-6113202394033431835",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -303,7 +337,7 @@
       ]
     },
     {
-      "id": "wsj-6335071175401739536",
+      "id": "wsj-7259231679529886525",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -320,7 +354,7 @@
       ]
     },
     {
-      "id": "wsj-7060631712045083593",
+      "id": "wsj-1820385506601859603",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -337,7 +371,7 @@
       ]
     },
     {
-      "id": "wsj-7486522892604277121",
+      "id": "wsj-682042883404649641",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -354,7 +388,7 @@
       ]
     },
     {
-      "id": "wsj-1870917703263403895",
+      "id": "wsj-7989937115597667900",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -371,7 +405,24 @@
       ]
     },
     {
-      "id": "wsj-2283494520725695797",
+      "id": "wsj-5419147274519619629",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Opinion",
+      "edition": "yesterday",
+      "title": "WSJ Opinion: The Misses of 2026",
+      "summary": "The year's worst from Kyle Peterson, Kim Strassel, Mary O'Grady, and Dan Henninger",
+      "url": "https://www.wsj.com/video/series/journal-editorial-report/wsj-opinion-the-misses-of-2026/D638C8CE-58C3-422E-B656-844807FECC00?mod=rss_opinion",
+      "publishedAt": "2026-12-26T10:05:00-06:00",
+      "displayTime": "10:05 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-4185003631555051378",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -388,7 +439,7 @@
       ]
     },
     {
-      "id": "wsj-3567567651290214985",
+      "id": "wsj-83755636391774084",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -405,7 +456,7 @@
       ]
     },
     {
-      "id": "wsj-4878956711110900816",
+      "id": "wsj-2951421283835494695",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -422,7 +473,7 @@
       ]
     },
     {
-      "id": "wsj-2934014763027594761",
+      "id": "wsj-5367703585262496352",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -439,7 +490,7 @@
       ]
     },
     {
-      "id": "wsj-2844045842276193975",
+      "id": "wsj-2342154528841898335",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -456,7 +507,7 @@
       ]
     },
     {
-      "id": "wsj-8236678981780656956",
+      "id": "wsj-2872976828865988226",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -473,7 +524,7 @@
       ]
     },
     {
-      "id": "wsj-3583813992148734590",
+      "id": "wsj-6823812046583274366",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -490,7 +541,7 @@
       ]
     },
     {
-      "id": "wsj-2117318603181186197",
+      "id": "wsj-7118108138399498640",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -507,7 +558,7 @@
       ]
     },
     {
-      "id": "wsj-1760245978898131337",
+      "id": "wsj-2306995057622334698",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -524,7 +575,7 @@
       ]
     },
     {
-      "id": "wsj-8553630902618343727",
+      "id": "wsj-1190320786803916949",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -541,7 +592,7 @@
       ]
     },
     {
-      "id": "wsj-1710880818686698656",
+      "id": "wsj-3163011129579472192",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -558,7 +609,7 @@
       ]
     },
     {
-      "id": "wsj-8475630825066749124",
+      "id": "wsj-609096491300081420",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -575,7 +626,7 @@
       ]
     },
     {
-      "id": "wsj-1334058669846956019",
+      "id": "wsj-3671846185744173145",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -592,7 +643,7 @@
       ]
     },
     {
-      "id": "wsj-8982312534389484144",
+      "id": "wsj-3668180821226343005",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -609,7 +660,7 @@
       ]
     },
     {
-      "id": "wsj-612691314410252897",
+      "id": "wsj-8406125894601622746",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -626,7 +677,7 @@
       ]
     },
     {
-      "id": "wsj-5733316252124831468",
+      "id": "wsj-7696993877052822448",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -643,7 +694,7 @@
       ]
     },
     {
-      "id": "wsj-223807772708258545",
+      "id": "wsj-8317904637993011542",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -660,7 +711,7 @@
       ]
     },
     {
-      "id": "wsj-3057556741835571012",
+      "id": "wsj-8070737122730876906",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
