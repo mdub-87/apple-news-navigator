@@ -20,17 +20,17 @@
         "Personal Finance": "https://feeds.content.dowjones.io/public/rss/RSSPersonalFinance"
       }
     },
-    {
+        {
       "id": "wichita-eagle",
       "name": "The Wichita Eagle",
       "shortName": "Wichita Eagle",
       "sourceType": "rss",
       "sections": {
-        "Local": "https://www.kansas.com/news/local/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Politics & Government": "https://www.kansas.com/news/politics-government/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Business": "https://www.kansas.com/news/business/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Sports": "https://www.kansas.com/sports/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Opinion": "https://www.kansas.com/opinion/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true"
+        "Local": "https://news.google.com/rss/search?q=site:kansas.com/news/local&hl=en-US&gl=US&ceid=US:en",
+        "Politics & Government": "https://news.google.com/rss/search?q=site:kansas.com/news/politics-government&hl=en-US&gl=US&ceid=US:en",
+        "Business": "https://news.google.com/rss/search?q=site:kansas.com/news/business&hl=en-US&gl=US&ceid=US:en",
+        "Sports": "https://news.google.com/rss/search?q=site:kansas.com/sports&hl=en-US&gl=US&ceid=US:en",
+        "Opinion": "https://news.google.com/rss/search?q=site:kansas.com/opinion&hl=en-US&gl=US&ceid=US:en"
       }
     },
     {
@@ -39,11 +39,11 @@
       "shortName": "KC Star",
       "sourceType": "rss",
       "sections": {
-        "Local": "https://www.kansascity.com/news/local/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Politics & Government": "https://www.kansascity.com/news/politics-government/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Business": "https://www.kansascity.com/news/business/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Chiefs & Sports": "https://www.kansascity.com/sports/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-        "Opinion": "https://www.kansascity.com/opinion/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true"
+        "Local": "https://news.google.com/rss/search?q=site:kansascity.com/news/local&hl=en-US&gl=US&ceid=US:en",
+        "Politics & Government": "https://news.google.com/rss/search?q=site:kansascity.com/news/politics-government&hl=en-US&gl=US&ceid=US:en",
+        "Business": "https://news.google.com/rss/search?q=site:kansascity.com/news/business&hl=en-US&gl=US&ceid=US:en",
+        "Chiefs & Sports": "https://news.google.com/rss/search?q=site:kansascity.com/sports&hl=en-US&gl=US&ceid=US:en",
+        "Opinion": "https://news.google.com/rss/search?q=site:kansascity.com/opinion&hl=en-US&gl=US&ceid=US:en"
       }
     }
   ]
