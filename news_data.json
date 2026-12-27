@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T09:25:02.867788-06:00",
-  "updatedDisplay": "Sun, Dec 27 • 9:25 AM",
+  "updatedAt": "2026-12-27T09:50:42.672764-06:00",
+  "updatedDisplay": "Sun, Dec 27 • 9:50 AM",
   "publications": [
     {
       "id": "wsj",
@@ -48,7 +48,41 @@
   ],
   "articles": [
     {
-      "id": "wsj-6929283574972321175",
+      "id": "wsj-935474774834409427",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Opinion",
+      "edition": "live",
+      "title": "WSJ Opinion: The Hits of 2026",
+      "summary": "The year's best from Kyle Peterson, Kim Strassel, Mary O'Grady, and Dan Henninger",
+      "url": "https://www.wsj.com/video/series/journal-editorial-report/wsj-opinion-the-hits-of-2026/5904188A-9E44-46FF-A4DE-BDE9852CA355?mod=rss_opinion",
+      "publishedAt": "2026-12-27T09:19:00-06:00",
+      "displayTime": "9:19 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-2257299135556782833",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Opinion",
+      "edition": "live",
+      "title": "WSJ Opinion: Trump’s Long Foreign Policy To-Do List",
+      "summary": "Iran, Ukraine, Putin, China: All demand attention.",
+      "url": "https://www.wsj.com/video/series/journal-editorial-report/wsj-opinion-trumps-long-foreign-policy-to-do-list/EF0F1C01-DE06-44DC-91A4-AF2FA3E6713B?mod=rss_opinion",
+      "publishedAt": "2026-12-27T09:10:00-06:00",
+      "displayTime": "9:10 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-2308228175788554308",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -65,7 +99,7 @@
       ]
     },
     {
-      "id": "wsj-1937384285841419565",
+      "id": "wsj-4776373946824884609",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -82,13 +116,13 @@
       ]
     },
     {
-      "id": "wsj-3415435750194830114",
+      "id": "wsj-3066624687103622042",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
       "edition": "live",
       "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
-      "summary": "The attack represents the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
+      "summary": "The attack represented the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
       "url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews",
       "publishedAt": "2026-12-27T08:37:00-06:00",
       "displayTime": "8:37 AM",
@@ -99,7 +133,7 @@
       ]
     },
     {
-      "id": "wsj-6085927181980862995",
+      "id": "wsj-8393586698376756853",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -116,7 +150,7 @@
       ]
     },
     {
-      "id": "wsj-5655042237392468129",
+      "id": "wsj-5198876420636437747",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -133,7 +167,7 @@
       ]
     },
     {
-      "id": "wsj-7451627382514171148",
+      "id": "wsj-7879595822052181050",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -150,7 +184,7 @@
       ]
     },
     {
-      "id": "wsj-8154492162202443931",
+      "id": "wsj-2828985581484593868",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -167,7 +201,7 @@
       ]
     },
     {
-      "id": "wsj-446581813695887064",
+      "id": "wsj-4692004411875491636",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -184,7 +218,7 @@
       ]
     },
     {
-      "id": "wsj-8316299691784127530",
+      "id": "wsj-1898020282809756886",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -201,7 +235,7 @@
       ]
     },
     {
-      "id": "wsj-7665720525978583173",
+      "id": "wsj-784368648950708613",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -218,7 +252,7 @@
       ]
     },
     {
-      "id": "wsj-1795039251150230531",
+      "id": "wsj-3007609383842848318",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -235,7 +269,7 @@
       ]
     },
     {
-      "id": "wsj-7446551933555850024",
+      "id": "wsj-4159749473386112514",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -252,7 +286,7 @@
       ]
     },
     {
-      "id": "wsj-6628577540683096101",
+      "id": "wsj-8142602045778956238",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -269,7 +303,7 @@
       ]
     },
     {
-      "id": "wsj-6389690805056812495",
+      "id": "wsj-249857641338740660",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -286,7 +320,7 @@
       ]
     },
     {
-      "id": "wsj-6783893667091239774",
+      "id": "wsj-8872750565178897699",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -303,7 +337,7 @@
       ]
     },
     {
-      "id": "wsj-8569115838204153326",
+      "id": "wsj-5513034236020401422",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -320,7 +354,7 @@
       ]
     },
     {
-      "id": "wsj-6113202394033431835",
+      "id": "wsj-7514392312538710255",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -337,7 +371,7 @@
       ]
     },
     {
-      "id": "wsj-7259231679529886525",
+      "id": "wsj-3638975611306279135",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -354,7 +388,7 @@
       ]
     },
     {
-      "id": "wsj-1820385506601859603",
+      "id": "wsj-1642209846069490730",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -371,7 +405,7 @@
       ]
     },
     {
-      "id": "wsj-682042883404649641",
+      "id": "wsj-3344339801027136033",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -388,7 +422,7 @@
       ]
     },
     {
-      "id": "wsj-7989937115597667900",
+      "id": "wsj-6325765060639723559",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -405,7 +439,7 @@
       ]
     },
     {
-      "id": "wsj-5419147274519619629",
+      "id": "wsj-7124103624905419016",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -422,7 +456,7 @@
       ]
     },
     {
-      "id": "wsj-4185003631555051378",
+      "id": "wsj-5123979304109349859",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -439,7 +473,7 @@
       ]
     },
     {
-      "id": "wsj-83755636391774084",
+      "id": "wsj-3792866016664684229",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -456,7 +490,7 @@
       ]
     },
     {
-      "id": "wsj-2951421283835494695",
+      "id": "wsj-3167864527281875572",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -473,7 +507,7 @@
       ]
     },
     {
-      "id": "wsj-5367703585262496352",
+      "id": "wsj-6629148318719605327",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -490,7 +524,7 @@
       ]
     },
     {
-      "id": "wsj-2342154528841898335",
+      "id": "wsj-4647710722379008949",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -507,7 +541,7 @@
       ]
     },
     {
-      "id": "wsj-2872976828865988226",
+      "id": "wsj-4681409739196285146",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -524,7 +558,7 @@
       ]
     },
     {
-      "id": "wsj-6823812046583274366",
+      "id": "wsj-6184786540787538447",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -541,7 +575,7 @@
       ]
     },
     {
-      "id": "wsj-7118108138399498640",
+      "id": "wsj-1151982978255456724",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -558,7 +592,7 @@
       ]
     },
     {
-      "id": "wsj-2306995057622334698",
+      "id": "wsj-1841763528392169839",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -575,7 +609,7 @@
       ]
     },
     {
-      "id": "wsj-1190320786803916949",
+      "id": "wsj-2536105443991779786",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -592,7 +626,7 @@
       ]
     },
     {
-      "id": "wsj-3163011129579472192",
+      "id": "wsj-5183050449956788501",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -609,7 +643,7 @@
       ]
     },
     {
-      "id": "wsj-609096491300081420",
+      "id": "wsj-394460530246075458",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -626,7 +660,7 @@
       ]
     },
     {
-      "id": "wsj-3671846185744173145",
+      "id": "wsj-5538677828669383623",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -643,7 +677,7 @@
       ]
     },
     {
-      "id": "wsj-3668180821226343005",
+      "id": "wsj-5512217234755487972",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -660,7 +694,7 @@
       ]
     },
     {
-      "id": "wsj-8406125894601622746",
+      "id": "wsj-7649798369493972100",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -677,7 +711,7 @@
       ]
     },
     {
-      "id": "wsj-7696993877052822448",
+      "id": "wsj-1810765668539327553",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -694,7 +728,7 @@
       ]
     },
     {
-      "id": "wsj-8317904637993011542",
+      "id": "wsj-3181434890099924502",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -711,7 +745,7 @@
       ]
     },
     {
-      "id": "wsj-8070737122730876906",
+      "id": "wsj-6514021322517618258",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
