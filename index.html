@@ -189,7 +189,7 @@
           const title = decodeURIComponent(row.dataset.title);
           try { await navigator.clipboard.writeText(title); } catch (_) {}
           if (state.useShortcutScheme) {
-            window.location.href = `shortcuts://run-shortcut?name=${encodeURIComponent("Apple News Search")}&input=clipboard`;
+                        window.location.href = "applenews://";
           } else {
             showToast(`Copied headline for Apple News+: "${title.slice(0, 70)}${title.length > 70 ? "…" : ""}"`);
           }
