@@ -1,0 +1,50 @@
+{
+  "publications": [
+    {
+      "id": "wsj",
+      "name": "The Wall Street Journal",
+      "shortName": "WSJ",
+      "sourceType": "rss",
+      "sections": {
+        "World": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+        "U.S.": "https://feeds.content.dowjones.io/public/rss/RSSUSnews",
+        "Politics": "https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed",
+        "Business": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+        "Economy": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed",
+        "Markets": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+        "Tech": "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
+        "Opinion": "https://feeds.content.dowjones.io/public/rss/RSSOpinion",
+        "Arts & Culture": "https://feeds.content.dowjones.io/public/rss/RSSArtsCulture",
+        "Lifestyle": "https://feeds.content.dowjones.io/public/rss/RSSLifestyle",
+        "Real Estate": "https://feeds.content.dowjones.io/public/rss/latestnewsrealestate",
+        "Personal Finance": "https://feeds.content.dowjones.io/public/rss/RSSPersonalFinance"
+      }
+    },
+    {
+      "id": "wichita-eagle",
+      "name": "The Wichita Eagle",
+      "shortName": "Wichita Eagle",
+      "sourceType": "rss",
+      "sections": {
+        "Local": "https://www.kansas.com/news/local/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Politics & Government": "https://www.kansas.com/news/politics-government/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Business": "https://www.kansas.com/news/business/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Sports": "https://www.kansas.com/sports/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Opinion": "https://www.kansas.com/opinion/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true"
+      }
+    },
+    {
+      "id": "kc-star",
+      "name": "The Kansas City Star",
+      "shortName": "KC Star",
+      "sourceType": "rss",
+      "sections": {
+        "Local": "https://www.kansascity.com/news/local/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Politics & Government": "https://www.kansascity.com/news/politics-government/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Business": "https://www.kansascity.com/news/business/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Chiefs & Sports": "https://www.kansascity.com/sports/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
+        "Opinion": "https://www.kansascity.com/opinion/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true"
+      }
+    }
+  ]
+}
