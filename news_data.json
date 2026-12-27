@@ -1,0 +1,680 @@
+{
+  "updatedAt": "2026-12-27T08:44:07.208336-06:00",
+  "updatedDisplay": "Sun, Dec 27 • 8:44 AM",
+  "publications": [
+    {
+      "id": "wsj",
+      "name": "The Wall Street Journal",
+      "shortName": "WSJ",
+      "sections": [
+        "World",
+        "U.S.",
+        "Politics",
+        "Business",
+        "Economy",
+        "Markets",
+        "Tech",
+        "Opinion",
+        "Arts & Culture",
+        "Lifestyle",
+        "Real Estate",
+        "Personal Finance"
+      ]
+    },
+    {
+      "id": "wichita-eagle",
+      "name": "The Wichita Eagle",
+      "shortName": "Wichita Eagle",
+      "sections": [
+        "Local",
+        "Politics & Government",
+        "Business",
+        "Sports",
+        "Opinion"
+      ]
+    },
+    {
+      "id": "kc-star",
+      "name": "The Kansas City Star",
+      "shortName": "KC Star",
+      "sections": [
+        "Local",
+        "Politics & Government",
+        "Business",
+        "Chiefs & Sports",
+        "Opinion"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "wsj-2047854018244290107",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "live",
+      "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
+      "summary": "The attack represents the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
+      "url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews",
+      "publishedAt": "2026-12-27T08:37:00-06:00",
+      "displayTime": "8:37 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-721704405169408814",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "live",
+      "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
+      "summary": "Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.",
+      "url": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-27T06:18:00-06:00",
+      "displayTime": "6:18 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-4240040424981172171",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Arts & Culture",
+      "edition": "live",
+      "title": "The 11 Winter Movies You Need to Know About",
+      "summary": "The early months see a buzzy mix of horror, fantasy and remakes in theaters.",
+      "url": "https://www.wsj.com/arts-culture/film/the-11-winter-movies-you-need-to-know-about-73791c13?mod=rss_artsculture",
+      "publishedAt": "2026-12-27T06:16:00-06:00",
+      "displayTime": "6:16 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-8165618839968224299",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Real Estate",
+      "edition": "live",
+      "title": "Wealthy Buyers Are Finding Their ‘Spiritual Home’ in the Scottish Highlands",
+      "summary": "While other rural U.K. hot spots have cooled since the pandemic, the remote north is drawing everyone from London executives to Danish billionaires.",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/scottish-highlands-home-market-d680f2bc?mod=LatestNewsRealEstate",
+      "publishedAt": "2026-12-27T06:00:00-06:00",
+      "displayTime": "6:00 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-3549699498699470757",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "U.S.",
+      "edition": "today",
+      "title": "The Bitter Breakup That Uprooted Idaho’s Annual Potato Drop",
+      "summary": "After a feud with city hall, the 3,200-pound GlowTato left Boise for Caldwell—whether the local sheriff likes it or not.",
+      "url": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591?mod=rss_usnews",
+      "publishedAt": "2026-12-27T04:30:00-06:00",
+      "displayTime": "4:30 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-2439972462895850368",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "today",
+      "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+      "summary": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
+      "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-27T04:30:00-06:00",
+      "displayTime": "4:30 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-6361600305352463004",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Markets",
+      "edition": "today",
+      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+      "summary": "Asset-backed lending is private-credit’s recent growth engine and it’s putting these shadow banks in some obscure niche industries.",
+      "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+      "publishedAt": "2026-12-27T04:30:00-06:00",
+      "displayTime": "4:30 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-8143545120258667754",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Lifestyle",
+      "edition": "today",
+      "title": "AI Is Helping Junior Hires Do More. So Why Are They Losing Ground on Pay?",
+      "summary": "New entry-level recruits are getting paid about 7% less than peers doing the same work, pay-data analysis found.",
+      "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3?mod=rss_lifestyle",
+      "publishedAt": "2026-12-27T04:30:00-06:00",
+      "displayTime": "4:30 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-4007261876358292528",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Arts & Culture",
+      "edition": "today",
+      "title": "Arts Calendar: Happenings for the Week of December 27",
+      "summary": "The director of ‘Shoplifters’ tells a story of friendship and manga, the writer of ‘Black Swan’ makes his directorial debut with a psychological horror film, ‘The Rockford Files’ gets a reboot and more.",
+      "url": "https://www.wsj.com/arts-culture/film/arts-calendar-happenings-for-the-week-of-december-27-airdigital-ee0d98f6?mod=rss_artsculture",
+      "publishedAt": "2026-12-27T04:00:00-06:00",
+      "displayTime": "4:00 AM",
+      "displayDate": "Dec 27",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-3331593181291231623",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "today",
+      "title": "See How China’s Navy Is Advancing in the Pacific",
+      "summary": "An analysis of more than a decade of ship movements shows how Chinese ships are extending their reach.",
+      "url": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews",
+      "publishedAt": "2026-12-26T21:00:00-06:00",
+      "displayTime": "9:00 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-3072289999727551200",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "today",
+      "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
+      "summary": "Plunging polls, protests and election setbacks threaten to erode a coalition Washington relies on for trade, migration and countering China.",
+      "url": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews",
+      "publishedAt": "2026-12-26T21:00:00-06:00",
+      "displayTime": "9:00 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1511030655644626933",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "today",
+      "title": "The Clue Linking a Chain of European Disasters to Sabotage",
+      "summary": "Many explosions and fires that officials link to Russia happened predawn, an unusual time for industrial accidents.",
+      "url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews",
+      "publishedAt": "2026-12-26T21:00:00-06:00",
+      "displayTime": "9:00 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-4624427903692820212",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Politics",
+      "edition": "today",
+      "title": "Democrats debate how to balance border security, immigration enforcement and pathways to citizenship as they prepare for the 2028 presidential race",
+      "summary": "Early fissures are emerging on an issue that cost Democrats in 2024 and will be a key focus for presidential hopefuls.",
+      "url": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c?mod=rss_socialpoliticsfeed",
+      "publishedAt": "2026-12-26T20:00:00-06:00",
+      "displayTime": "8:00 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-6871386414220534588",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "today",
+      "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
+      "summary": "Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.",
+      "url": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-26T20:00:00-06:00",
+      "displayTime": "8:00 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-792903085850027707",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Markets",
+      "edition": "today",
+      "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+      "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+      "publishedAt": "2026-12-26T20:00:00-06:00",
+      "displayTime": "8:00 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-2450170894713241112",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "today",
+      "title": "China Industrial Profit Growth Slows in November",
+      "summary": "",
+      "url": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews",
+      "publishedAt": "2026-12-26T19:53:00-06:00",
+      "displayTime": "7:53 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-2127304946197237562",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Arts & Culture",
+      "edition": "yesterday",
+      "title": "How HBO Began Its Decadelong Adaptation of ‘Harry Potter’",
+      "summary": "The series showrunner gives inside information on the first episodes of the TV adaptation.",
+      "url": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad?mod=rss_artsculture",
+      "publishedAt": "2026-12-26T14:24:00-06:00",
+      "displayTime": "2:24 PM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-3042135043342773933",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "yesterday",
+      "title": "DOGE Left Him Jobless. Now He Scours Africa for America’s Next Basketball Star.",
+      "summary": "Two of the last eight international NBA MVPs have direct African roots. A former USAID economist is seeking out college recruits who could be next.",
+      "url": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890?mod=rss_worldnews",
+      "publishedAt": "2026-12-26T11:00:00-06:00",
+      "displayTime": "11:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-8914132378568034873",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "yesterday",
+      "title": "Houthi Attack Kills Two in Saudi Capital",
+      "summary": "The missile strike comes as the kingdom targets the Iranian-backed rebels’ energy infrastructure and the war escalates.",
+      "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
+      "publishedAt": "2026-12-26T10:49:00-06:00",
+      "displayTime": "10:49 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-6439279170596939570",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Real Estate",
+      "edition": "yesterday",
+      "title": "A $177,000 Music Room Renovation that Hits All the Right Notes",
+      "summary": "Interior designer Andrew Suvalsky drew on his background as a singer and musician to transform a sunroom into a dedicated performance space for a family in Virginia.",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/music-room-renovation-virginia-e27f4d6c?mod=LatestNewsRealEstate",
+      "publishedAt": "2026-12-26T10:00:00-06:00",
+      "displayTime": "10:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-4556314823953830484",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "U.S.",
+      "edition": "yesterday",
+      "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers",
+      "summary": "The city of Naples is straining to recruit and retain the young people needed to provide services to older residents.",
+      "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0?mod=rss_usnews",
+      "publishedAt": "2026-12-26T09:00:00-06:00",
+      "displayTime": "9:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1275158080293505053",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Economy",
+      "edition": "yesterday",
+      "title": "The city of Naples is contending with a problem that is spreading across Florida—an influx of wealthy people, many of them older, who drive up prices, and an exodus of working-age people",
+      "summary": "The city of Naples is straining to recruit and retain the young people needed to provide services to older residents.",
+      "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0?mod=rss_socialeconomyfeed",
+      "publishedAt": "2026-12-26T09:00:00-06:00",
+      "displayTime": "9:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-8860663040886936051",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Lifestyle",
+      "edition": "yesterday",
+      "title": "Inside Our Top Stories of 2026",
+      "summary": "We look back at the wide breadth of features WSJ put out this year, Plus, what new nightlife looks like today, and the tiny cars taking toddlers by storm.",
+      "url": "https://www.wsj.com/style/inside-our-top-stories-of-2026-2e2e7f66?mod=rss_lifestyle",
+      "publishedAt": "2026-12-26T07:25:00-06:00",
+      "displayTime": "7:25 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-6716538139475404249",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "yesterday",
+      "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+      "summary": "Plus, North Korean hackers used American AI to steal faces, files and crypto, and the year ahead in cars looks stranger than you might think.",
+      "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-26T06:02:00-06:00",
+      "displayTime": "6:02 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1062884038907275357",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Tech",
+      "edition": "yesterday",
+      "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
+      "summary": "AI is expected to suck up even more of our time in the coming years, according to a new report.",
+      "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8?mod=rss_Technology",
+      "publishedAt": "2026-12-26T06:00:00-06:00",
+      "displayTime": "6:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-8009152849270057689",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "U.S.",
+      "edition": "yesterday",
+      "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+      "summary": "Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons. Critics say he is driving off jobs; supporters say he is filling a void Washington won’t.",
+      "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_usnews",
+      "publishedAt": "2026-12-26T05:00:00-06:00",
+      "displayTime": "5:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-7800786136631478425",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "yesterday",
+      "title": "News Quiz for Dec. 26, 2026",
+      "summary": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz",
+      "url": "https://www.wsj.com/articles/news-quiz-for-dec-26-2026-19607215?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-26T05:00:00-06:00",
+      "displayTime": "5:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1486816281440586001",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "yesterday",
+      "title": "Why the Year Ahead in Cars Looks Stranger Than You Think",
+      "summary": "After a brutal 2026, some legacy brands are betting billions on radical reinventions. Buckle up for a slightly disorienting ride.",
+      "url": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-26T04:30:00-06:00",
+      "displayTime": "4:30 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-6839114780086501782",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Politics",
+      "edition": "yesterday",
+      "title": "Sarah Huckabee Sanders argues Republicans should return to traditional conservative principles rather than embrace economic populism as the party looks toward 2028",
+      "summary": "The Arkansas governor, a former White House press secretary, was a rare Republican bright spot in the midterms. Now she is in the mix of possible 2028 presidential candidates.",
+      "url": "https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0?mod=rss_socialpoliticsfeed",
+      "publishedAt": "2026-12-26T04:00:00-06:00",
+      "displayTime": "4:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1678477750524557494",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Arts & Culture",
+      "edition": "yesterday",
+      "title": "Sergei Parajanov’s ‘Shadows of Forgotten Ancestors’: Love’s Tragic Embrace",
+      "summary": "The 1965 film, now available from Criterion in a new digital restoration, tells the story of a doomed Hutsul peasant and had a profound impact on cinema in the Soviet Union and beyond.",
+      "url": "https://www.wsj.com/arts-culture/film/sergei-parajanovs-shadows-of-forgotten-ancestors-loves-tragic-embrace-f800de9d?mod=rss_artsculture",
+      "publishedAt": "2026-12-26T04:00:00-06:00",
+      "displayTime": "4:00 AM",
+      "displayDate": "Dec 26",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-6907774648442017470",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Opinion",
+      "edition": "yesterday",
+      "title": "Pepper…and Salt",
+      "summary": "",
+      "url": "https://www.wsj.com/opinion/pepperand-salt-0ae6cb4a?mod=rss_opinion",
+      "publishedAt": "2026-12-25T23:00:00-06:00",
+      "displayTime": "11:00 PM",
+      "displayDate": "Dec 25",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1447259827157077883",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "yesterday",
+      "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
+      "summary": "Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.",
+      "url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews",
+      "publishedAt": "2026-12-25T21:00:00-06:00",
+      "displayTime": "9:00 PM",
+      "displayDate": "Dec 25",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-9149627157534836332",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "yesterday",
+      "title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left",
+      "summary": "“I’m starting to remember all the reasons I left.” Despite U.S. talk of a transformed nation, the couple encountered many of the same hardships that drove millions to flee.",
+      "url": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews",
+      "publishedAt": "2026-12-25T21:00:00-06:00",
+      "displayTime": "9:00 PM",
+      "displayDate": "Dec 25",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-4657350777003906614",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "yesterday",
+      "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
+      "summary": "After years of shocks, executives have learned that customers will mostly pay up, creating a stubborn inflation threat for the Fed.",
+      "url": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-25T20:00:00-06:00",
+      "displayTime": "8:00 PM",
+      "displayDate": "Dec 25",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-7599096454533490600",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "yesterday",
+      "title": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
+      "summary": "Venture capitalist Mike Wang offers extreme and sometimes over-the-top antidotes to burnout and backlash.",
+      "url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-25T20:00:00-06:00",
+      "displayTime": "8:00 PM",
+      "displayDate": "Dec 25",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-1895292251152740554",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "yesterday",
+      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+      "summary": "A trove of the operatives’ own data shows them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million.",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-25T20:00:00-06:00",
+      "displayTime": "8:00 PM",
+      "displayDate": "Dec 25",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-103105900604390463",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Business",
+      "edition": "yesterday",
+      "title": "The Airport Lounge Arms Race Heats Up With a Club as Big as a Football Field",
+      "summary": "United tackles the airport lounge space squeeze in pursuit of premium travelers.",
+      "url": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431?mod=pls_whats_news_us_business_f",
+      "publishedAt": "2026-12-25T19:00:00-06:00",
+      "displayTime": "7:00 PM",
+      "displayDate": "Dec 25",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    }
+  ]
+}
