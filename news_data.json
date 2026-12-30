@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:37:57.278473-06:00",
-  "updatedDisplay": "Tue, Dec 29 • 6:37 PM",
+  "updatedAt": "2026-12-29T19:50:29.386488-06:00",
+  "updatedDisplay": "Tue, Dec 29 • 7:50 PM",
   "publications": [
     {
       "id": "wsj",
@@ -48,7 +48,92 @@
   ],
   "articles": [
     {
-      "id": "wichita-eagle-8734259123540522877",
+      "id": "wsj-5456748813759874007",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Markets",
+      "edition": "live",
+      "title": "Yen Nears Previous Intervention Zone",
+      "summary": "The yen has weakened, nearing the zone that previously triggered joint U.S.-Japan currency intervention, Saxo Markets said.",
+      "url": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+      "publishedAt": "2026-12-29T19:43:00-06:00",
+      "displayTime": "7:43 PM",
+      "displayDate": "Dec 29",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-5587553897078933008",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Markets",
+      "edition": "live",
+      "title": "Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba",
+      "summary": "Gold was steady. The yellow metal appears to be unable to attract significant safe-haven flows despite news that the U.S. carried out a strike on a Cuban naval facility, said XM.",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+      "publishedAt": "2026-12-29T19:11:00-06:00",
+      "displayTime": "7:11 PM",
+      "displayDate": "Dec 29",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-663977408645242080",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Markets",
+      "edition": "live",
+      "title": "Nikkei Falls 0.2%, Dragged by Chip Stocks",
+      "summary": "The Nikkei Stock Average was down 0.2% in early trade as declines in chip-related shares offset gains in auto stocks.",
+      "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+      "publishedAt": "2026-12-29T19:07:00-06:00",
+      "displayTime": "7:07 PM",
+      "displayDate": "Dec 29",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-3785949712725295151",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Tech",
+      "edition": "live",
+      "title": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books",
+      "summary": "Recent court filings reveal the company’s extensive pirating activity and pivot to scanning physical books as it sought to keep up with AI competitors.",
+      "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4?mod=rss_Technology",
+      "publishedAt": "2026-12-29T19:00:00-06:00",
+      "displayTime": "7:00 PM",
+      "displayDate": "Dec 29",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wichita-eagle-2060654801451710679",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "live",
+      "title": "Updated 2027 NFL Draft Order following Week 16 - Wichita Eagle",
+      "summary": "Updated 2027 NFL Draft Order following Week 16  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByUHhhNXJzZGM1V0QtZ0RhVDUtVGNPYTRoTVFCeEZOZFlYbjJBMlZqeFVDMHozTWRiOGlvWFZINkJadXBMcmlPbnJnWFV5dE0yczZKRzh6X0d1MHptMVlZOA?oc=5",
+      "publishedAt": "2026-12-29T18:25:00-06:00",
+      "displayTime": "6:25 PM",
+      "displayDate": "Dec 29",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wichita-eagle-5696741203308194453",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -65,7 +150,7 @@
       ]
     },
     {
-      "id": "wsj-1312800340704824189",
+      "id": "wsj-7959195115583732593",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -82,16 +167,16 @@
       ]
     },
     {
-      "id": "wichita-eagle-7126758792746913416",
+      "id": "wichita-eagle-1613379130840556434",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
       "edition": "live",
-      "title": "Ohio State, Oregon turn to Big Ten play needing to show progress - Wichita Eagle",
-      "summary": "Ohio State, Oregon turn to Big Ten play needing to show progress  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyb3lJMWdsdkZRTHdWUHRvckFKcU5VdVl1R0doVnFzQjc4dmFpeGUxZjNNR1BhczhxM29Cdk1HdDZfRVBCWGZSa0tEb2NJcWRyZ2lmLTVuY3dlbWktbFVIcWVicmdNWlpOV25j?oc=5",
-      "publishedAt": "2026-12-29T17:45:00-06:00",
-      "displayTime": "5:45 PM",
+      "title": "Bryson DeChambeau pulls bankruptcy claim, released from LIV Golf - Wichita Eagle",
+      "summary": "Bryson DeChambeau pulls bankruptcy claim, released from LIV Golf  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92RkFISXJRbi10b1gyNUlsNHEwdnppS3BwcUxDaXNyWGxKc0VJM3F1ck0xX2hZb0JGMGdXTm1veG5nS1Y5d29PR0l5QUJRMWd5QVVRWWtlSjBNOHhHaC1rR2VQREE1UUU?oc=5",
+      "publishedAt": "2026-12-29T17:10:06-06:00",
+      "displayTime": "5:10 PM",
       "displayDate": "Dec 29",
       "syndicated": false,
       "syndicatedWith": [
@@ -99,7 +184,7 @@
       ]
     },
     {
-      "id": "wsj-7198570157910433609",
+      "id": "wsj-6636512715634474952",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -116,7 +201,7 @@
       ]
     },
     {
-      "id": "wsj-1146886368790237880",
+      "id": "wsj-7237592891624007656",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -133,7 +218,7 @@
       ]
     },
     {
-      "id": "wsj-7388424337347573851",
+      "id": "wsj-8794789047224736632",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -150,7 +235,7 @@
       ]
     },
     {
-      "id": "wsj-5306437862261056666",
+      "id": "wsj-6715481646922997634",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -167,7 +252,7 @@
       ]
     },
     {
-      "id": "wsj-3611572344545937544",
+      "id": "wsj-2734266383940165083",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -184,7 +269,7 @@
       ]
     },
     {
-      "id": "wsj-3631235344404233446",
+      "id": "wsj-2285069131934322959",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -201,7 +286,7 @@
       ]
     },
     {
-      "id": "wsj-8049077779739472654",
+      "id": "wsj-8705121072403002418",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -218,7 +303,7 @@
       ]
     },
     {
-      "id": "wsj-515805251838831164",
+      "id": "wsj-7464934466290058437",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -235,7 +320,7 @@
       ]
     },
     {
-      "id": "wsj-7360393234696621818",
+      "id": "wsj-2382267654574168103",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -252,7 +337,7 @@
       ]
     },
     {
-      "id": "kc-star-3929730137494905048",
+      "id": "kc-star-8264468463223496387",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -269,7 +354,7 @@
       ]
     },
     {
-      "id": "wsj-9172374748893694909",
+      "id": "wsj-6772294094459256279",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -286,7 +371,7 @@
       ]
     },
     {
-      "id": "wsj-6154615218146845419",
+      "id": "wsj-2868715877028547316",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -303,7 +388,7 @@
       ]
     },
     {
-      "id": "wsj-7629391879628773192",
+      "id": "wsj-8767945768196388898",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -320,7 +405,7 @@
       ]
     },
     {
-      "id": "wsj-9219715562789580285",
+      "id": "wsj-4711486470725096191",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -337,7 +422,7 @@
       ]
     },
     {
-      "id": "wsj-4671826751230697490",
+      "id": "wsj-4926342829605204984",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -354,7 +439,7 @@
       ]
     },
     {
-      "id": "wsj-7782531940427350452",
+      "id": "wsj-5208999719631282788",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -371,7 +456,7 @@
       ]
     },
     {
-      "id": "kc-star-1112627879943660082",
+      "id": "kc-star-4869174185389087296",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -388,7 +473,7 @@
       ]
     },
     {
-      "id": "wsj-350663015332086756",
+      "id": "wsj-1417119493237147820",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -405,7 +490,7 @@
       ]
     },
     {
-      "id": "wsj-359846799382361666",
+      "id": "wsj-5668001627375867860",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -422,7 +507,7 @@
       ]
     },
     {
-      "id": "wsj-8778830981451165441",
+      "id": "wsj-3914691821787646170",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -439,7 +524,7 @@
       ]
     },
     {
-      "id": "wsj-193798554927029534",
+      "id": "wsj-5304741455234191398",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -456,7 +541,7 @@
       ]
     },
     {
-      "id": "wsj-1934636352980535686",
+      "id": "wsj-6000663410883358027",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -473,7 +558,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8949859785157817991",
+      "id": "wichita-eagle-312013992573046599",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Business",
@@ -490,7 +575,7 @@
       ]
     },
     {
-      "id": "kc-star-973601731574508780",
+      "id": "kc-star-2446008169856263316",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -507,7 +592,7 @@
       ]
     },
     {
-      "id": "wsj-2528264954874254311",
+      "id": "wsj-6318408194510769194",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -524,7 +609,7 @@
       ]
     },
     {
-      "id": "wsj-6837338789300357896",
+      "id": "wsj-8769310757916385698",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -541,7 +626,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8413351582942817688",
+      "id": "wichita-eagle-5094965691625120623",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -558,24 +643,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-335339892383493086",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Blazers G Damian Lillard cleared to return after blood clot scare - Wichita Eagle",
-      "summary": "Blazers G Damian Lillard cleared to return after blood clot scare  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3OVhqOGRIbEpLanlPRmFvTzdZTGx0RW1EN2hoVUNnMEJTdzQ2S0FhMlhtam56TmVIU3pxamFGUkRFclJDY1FEd05IbGZwYVRlY01ZN3BjYk80Skk5c014YWFFT0c2dw?oc=5",
-      "publishedAt": "2026-12-29T15:49:00-06:00",
-      "displayTime": "3:49 PM",
-      "displayDate": "Dec 29",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-5311581613681435182",
+      "id": "wsj-8267212070059816418",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -592,7 +660,7 @@
       ]
     },
     {
-      "id": "wsj-7375315586820420064",
+      "id": "wsj-6274171990265074518",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -609,7 +677,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2678630571286430485",
+      "id": "wichita-eagle-8403632720239511460",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Local",
@@ -617,7 +685,7 @@
       "title": "One person hospitalized in critical condition after mobile home fire near Goddard - Wichita Eagle",
       "summary": "One person hospitalized in critical condition after mobile home fire near Goddard  Wichita Eagle",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CQUpkMjRJcjRTNnROZ2ozTGxZUy1JS1kwR0FwOHBYMGNpQ19FbHRnX0Rkd3NabEZPemdqM0JmYWZaNlBVcEFJUEVyb2NPQjI5WUxmczlPQl8ydF9TMXFPcmo1MkEzUdIBZkFVX3lxTFBST21WdVdkOG8zUmtCVXoteU9ueFVHa3duRWtSUF9mNjV5LWJocVFmdVJRRHRGWlRJMEZDZjNhNl8wZDRWaDZ1d2pwVUxwN3pfSE1yWTBqRlliaUZOY2RzdXBxRnFZQQ?oc=5",
-      "publishedAt": "2026-12-29T15:36:32-06:00",
+      "publishedAt": "2026-12-29T15:36:00-06:00",
       "displayTime": "3:36 PM",
       "displayDate": "Dec 29",
       "syndicated": false,
@@ -626,7 +694,7 @@
       ]
     },
     {
-      "id": "wsj-6746002874865035598",
+      "id": "wsj-8056765804484910984",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -643,7 +711,7 @@
       ]
     },
     {
-      "id": "wsj-7280041284022454485",
+      "id": "wsj-884078820813002472",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -660,7 +728,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2586983286910233920",
+      "id": "wichita-eagle-1115752313851408334",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -677,7 +745,7 @@
       ]
     },
     {
-      "id": "wsj-3161295492493907486",
+      "id": "wsj-9172891056871583191",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -694,7 +762,7 @@
       ]
     },
     {
-      "id": "wsj-2533492152761066092",
+      "id": "wsj-4077383316431605527",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -711,7 +779,7 @@
       ]
     },
     {
-      "id": "wsj-9114435961991345662",
+      "id": "wsj-8203366922788281706",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -728,7 +796,7 @@
       ]
     },
     {
-      "id": "wsj-3389908398988000107",
+      "id": "wsj-7965993083278448737",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -745,7 +813,7 @@
       ]
     },
     {
-      "id": "wsj-9127773171198973662",
+      "id": "wsj-2315462845444723332",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -762,7 +830,7 @@
       ]
     },
     {
-      "id": "wsj-1307524064294656688",
+      "id": "wsj-239790002989008086",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -779,7 +847,7 @@
       ]
     },
     {
-      "id": "wsj-2908659419846086076",
+      "id": "wsj-7330309986153654556",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -796,7 +864,7 @@
       ]
     },
     {
-      "id": "wsj-5775069549704214469",
+      "id": "wsj-8599093252822581228",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -813,7 +881,7 @@
       ]
     },
     {
-      "id": "wsj-2891481353394876688",
+      "id": "wsj-7378743115043499632",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -830,7 +898,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-6990540991850735031",
+      "id": "wichita-eagle-8947590193720316730",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -847,7 +915,7 @@
       ]
     },
     {
-      "id": "wsj-846461050357985343",
+      "id": "wsj-405977915608791336",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -864,7 +932,7 @@
       ]
     },
     {
-      "id": "wsj-9122669944247070344",
+      "id": "wsj-357630407677616956",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -881,7 +949,7 @@
       ]
     },
     {
-      "id": "wsj-793176358855756209",
+      "id": "wsj-2105410507074166190",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -898,7 +966,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-9142087306276496413",
+      "id": "wichita-eagle-2721961330438008122",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -915,7 +983,7 @@
       ]
     },
     {
-      "id": "wsj-2213156867390826430",
+      "id": "wsj-9031063496580234683",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -932,7 +1000,7 @@
       ]
     },
     {
-      "id": "kc-star-8481416990325156888",
+      "id": "kc-star-5755201786856645507",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -949,7 +1017,7 @@
       ]
     },
     {
-      "id": "wsj-677055686753474802",
+      "id": "wsj-3301839334291297380",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -966,7 +1034,7 @@
       ]
     },
     {
-      "id": "kc-star-5729806981448729268",
+      "id": "kc-star-611394150640065142",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -983,7 +1051,7 @@
       ]
     },
     {
-      "id": "wsj-213423592472789494",
+      "id": "wsj-7765073876858917663",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -1000,7 +1068,7 @@
       ]
     },
     {
-      "id": "kc-star-3458012393718813689",
+      "id": "kc-star-6673055880987069864",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -1017,7 +1085,7 @@
       ]
     },
     {
-      "id": "wsj-1089240248467230339",
+      "id": "wsj-4433821176282886584",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1034,7 +1102,7 @@
       ]
     },
     {
-      "id": "wsj-9040351010652760013",
+      "id": "wsj-2816850095772478400",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1051,7 +1119,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3932043010838434866",
+      "id": "wichita-eagle-2803342629753628913",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1068,7 +1136,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8571721657120126426",
+      "id": "wichita-eagle-8657150050633451146",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1085,16 +1153,16 @@
       ]
     },
     {
-      "id": "wichita-eagle-337206467904673017",
+      "id": "wichita-eagle-3636148002929882293",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
       "edition": "live",
-      "title": "Will William Berg play in Wichita State’s conference opener? Injury update - Wichita Eagle",
-      "summary": "Will William Berg play in Wichita State’s conference opener? Injury update  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NYzhDY2hOVXdYaGFEMDhFUDRqaThFWVBCLW1NbTZuQkhvTEN6MUV4dnNhN3N3S0FLN0R3eFRqNWs4cGc5dkJxZHdCVk16VFRqMTJpekVQRlp1dVVBcktTQU5OWWJQMXV0akhoTU9kUUprTjRFenRVTjc1UlZoQdIBfkFVX3lxTFBVdGs1Q04yZXFfN2U0YTVKSmxTMzRYNV9ja0JadlFqbXZqZHNZcG9sMzVyeG4xeTdiLUxXbDBvbzB2QkFyS25BSllUUmJEakVzb2RYQmhWcEhTR0pKYVE1MlBXMDNvejBUVmM3VU1kTmZlTDhFdjdYXzNVbFJIUQ?oc=5",
-      "publishedAt": "2026-12-29T12:12:24-06:00",
-      "displayTime": "12:12 PM",
+      "title": "Michigan brings momentum into nonconference finale vs. Toledo - Wichita Eagle",
+      "summary": "Michigan brings momentum into nonconference finale vs. Toledo  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4ZVJKQnBmYWZTRDhfSGdzMXMzUDVmY0thZ1k4YlliVGNvX1FzRTN6YncwZUxWWkl1QVlieUluZTlPZzdwUW1SQXlrV2FORWlJNVFINV9ibjlnbk5za1k3THFXVFZVZ001RktB?oc=5",
+      "publishedAt": "2026-12-29T12:22:00-06:00",
+      "displayTime": "12:22 PM",
       "displayDate": "Dec 29",
       "syndicated": false,
       "syndicatedWith": [
@@ -1102,14 +1170,14 @@
       ]
     },
     {
-      "id": "wichita-eagle-6124718849646078074",
+      "id": "wichita-eagle-7661458257943812186",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
       "edition": "live",
-      "title": "Shai Gilgeous-Alexander 5th in early returns of 2027 NBA All-Star voting - Wichita Eagle",
-      "summary": "Shai Gilgeous-Alexander 5th in early returns of 2027 NBA All-Star voting  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tMW01ajlTanFvWnpiTEJuU0JxSEJNRkotbTgyYkVVTGMxZFlKX0pvekJKam1fdUlnTm9qTWhyTzl1ZHpKS0syQjlwLWhwUm1nSmlTVXF5YnJtSEY1Y1FaUQ?oc=5",
+      "title": "Will William Berg play in Wichita State’s conference opener? Injury update - Wichita Eagle",
+      "summary": "Will William Berg play in Wichita State’s conference opener? Injury update  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NYzhDY2hOVXdYaGFEMDhFUDRqaThFWVBCLW1NbTZuQkhvTEN6MUV4dnNhN3N3S0FLN0R3eFRqNWs4cGc5dkJxZHdCVk16VFRqMTJpekVQRlp1dVVBcktTQU5OWWJQMXV0akhoTU9kUUprTjRFenRVTjc1UlZoQdIBfkFVX3lxTFBVdGs1Q04yZXFfN2U0YTVKSmxTMzRYNV9ja0JadlFqbXZqZHNZcG9sMzVyeG4xeTdiLUxXbDBvbzB2QkFyS25BSllUUmJEakVzb2RYQmhWcEhTR0pKYVE1MlBXMDNvejBUVmM3VU1kTmZlTDhFdjdYXzNVbFJIUQ?oc=5",
       "publishedAt": "2026-12-29T12:12:00-06:00",
       "displayTime": "12:12 PM",
       "displayDate": "Dec 29",
@@ -1119,7 +1187,24 @@
       ]
     },
     {
-      "id": "wsj-8893039934999963149",
+      "id": "wichita-eagle-3331188155462608153",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "live",
+      "title": "Giants QB J.J. McCarthy has thumb fracture, out for 'a few weeks' - Wichita Eagle",
+      "summary": "Giants QB J.J. McCarthy has thumb fracture, out for 'a few weeks'  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVC1fb1BFLUFsNDhlUFkzdk01MURPeUR2aVozaVRGOWZuSFNjbWl1M1FDNS11ZmN5YmNhcEZxQUFaRE1nUUdpZ1d1dkFFc1E1VzZNbTZ5UkpkTkJKMy1OT2FwSEsyUQ?oc=5",
+      "publishedAt": "2026-12-29T12:12:00-06:00",
+      "displayTime": "12:12 PM",
+      "displayDate": "Dec 29",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-5765813436280793523",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -1136,24 +1221,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-1497295354313729037",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Detroit Lions' Brian Branch avoids major injury after violent collision: Report - Wichita Eagle",
-      "summary": "Detroit Lions' Brian Branch avoids major injury after violent collision: Report  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VVVp2YU9UYUFCdnh0TlVvWE9qNHcyLUpOeFlRcVMxNFdoS1Y5VHhTQmJxSEg4R0JSdkxDci1sMnpEaTBNWGFiX1VYbjY0TnNDQ1ltN05sblV1MTgycTJNQw?oc=5",
-      "publishedAt": "2026-12-29T11:59:00-06:00",
-      "displayTime": "11:59 AM",
-      "displayDate": "Dec 29",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-4815598428547293723",
+      "id": "wsj-7791362120229593933",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1170,7 +1238,7 @@
       ]
     },
     {
-      "id": "wsj-3322502524064587053",
+      "id": "wsj-4977168985908152039",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1187,7 +1255,7 @@
       ]
     },
     {
-      "id": "wsj-6816259658314556877",
+      "id": "wsj-7125554598227783276",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1204,7 +1272,7 @@
       ]
     },
     {
-      "id": "kc-star-5945088576117420617",
+      "id": "kc-star-6271023596418195252",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -1221,24 +1289,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2413616256973842648",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "live",
-      "title": "One person dies after assault in west Wichita - Wichita Eagle",
-      "summary": "One person dies after assault in west Wichita  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96MW5lZm5QRkVOUV8tc1VRbUkxYWNoMEN2STREVGdqb0NCRTJBY0FlaUtkcjAyV3pPeVVFeHBtMXExWndkQW5iXzJrNDV0cWkwbDBkeVlvbXh5Vjg2b3k0UGg0eW81ZVFfWlpaWEZn0gFuQVVfeXFMTUoxaWZEcVpyTjBuUFFabmtPRzNrUXB2dEU3bEZ2SWRoWVg0bG5jVGEzUVY1TEs5VzdIY29BTkxEdTFaSDMtbEZhUU5zSlhBaU54QVN0enhRTXhYVEhfLUVpRzBtMUZCWFJRd2pFZlE?oc=5",
-      "publishedAt": "2026-12-29T11:08:26-06:00",
-      "displayTime": "11:08 AM",
-      "displayDate": "Dec 29",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-1820181567534710130",
+      "id": "kc-star-4660144749307675755",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -1255,7 +1306,24 @@
       ]
     },
     {
-      "id": "wsj-3882695134139573430",
+      "id": "wichita-eagle-1590025038870133079",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Local",
+      "edition": "live",
+      "title": "Police investigating after man found dead in his backyard - Wichita Eagle",
+      "summary": "Police investigating after man found dead in his backyard  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96MW5lZm5QRkVOUV8tc1VRbUkxYWNoMEN2STREVGdqb0NCRTJBY0FlaUtkcjAyV3pPeVVFeHBtMXExWndkQW5iXzJrNDV0cWkwbDBkeVlvbXh5Vjg2b3k0UGg0eW81ZVFfWlpaWEZn0gFuQVVfeXFMTUoxaWZEcVpyTjBuUFFabmtPRzNrUXB2dEU3bEZ2SWRoWVg0bG5jVGEzUVY1TEs5VzdIY29BTkxEdTFaSDMtbEZhUU5zSlhBaU54QVN0enhRTXhYVEhfLUVpRzBtMUZCWFJRd2pFZlE?oc=5",
+      "publishedAt": "2026-12-29T11:08:00-06:00",
+      "displayTime": "11:08 AM",
+      "displayDate": "Dec 29",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-1487510536731748380",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -1272,7 +1340,7 @@
       ]
     },
     {
-      "id": "kc-star-3542739294673133025",
+      "id": "kc-star-4836534185759521440",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -1289,7 +1357,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3250085536029567156",
+      "id": "wichita-eagle-7242926331493855201",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1306,7 +1374,7 @@
       ]
     },
     {
-      "id": "kc-star-3657901507382881498",
+      "id": "kc-star-7344537885024901026",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -1323,7 +1391,7 @@
       ]
     },
     {
-      "id": "wsj-205623648977626402",
+      "id": "wsj-2255969717967170405",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -1340,7 +1408,7 @@
       ]
     },
     {
-      "id": "wsj-6030734667824456321",
+      "id": "wsj-8715259693607820386",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1357,7 +1425,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2594563165770922562",
+      "id": "wichita-eagle-5894965017877879768",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1374,7 +1442,7 @@
       ]
     },
     {
-      "id": "wsj-6220479552807573715",
+      "id": "wsj-1291721479284021951",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -1391,7 +1459,7 @@
       ]
     },
     {
-      "id": "wsj-8486600927530625048",
+      "id": "wsj-6690475543860404431",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1408,7 +1476,7 @@
       ]
     },
     {
-      "id": "wsj-3464609295816308761",
+      "id": "wsj-7532729333153944138",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1425,7 +1493,7 @@
       ]
     },
     {
-      "id": "wsj-7424583291651978329",
+      "id": "wsj-5455348397831660586",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -1442,7 +1510,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3532314779912410731",
+      "id": "wichita-eagle-1503835762271070193",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1459,7 +1527,7 @@
       ]
     },
     {
-      "id": "kc-star-5991569662617053649",
+      "id": "kc-star-1273671896901026300",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -1476,7 +1544,7 @@
       ]
     },
     {
-      "id": "wsj-7736443556701382593",
+      "id": "wsj-2595531307807404012",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1493,7 +1561,7 @@
       ]
     },
     {
-      "id": "wsj-7825784346228723241",
+      "id": "wsj-3896866130337605942",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1510,7 +1578,7 @@
       ]
     },
     {
-      "id": "wsj-4198495880702128157",
+      "id": "wsj-5223405978226497249",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1527,7 +1595,7 @@
       ]
     },
     {
-      "id": "wsj-569222081262946425",
+      "id": "wsj-8640004320068958806",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -1544,7 +1612,7 @@
       ]
     },
     {
-      "id": "wsj-4456877310615018089",
+      "id": "wsj-5542390544867585790",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1561,7 +1629,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7081229300960719817",
+      "id": "wichita-eagle-8478479879673415334",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1578,7 +1646,7 @@
       ]
     },
     {
-      "id": "wsj-4654985389489544495",
+      "id": "wsj-6362767688739295779",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1595,7 +1663,7 @@
       ]
     },
     {
-      "id": "kc-star-268604159510313752",
+      "id": "kc-star-4009051281953894533",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -1612,7 +1680,7 @@
       ]
     },
     {
-      "id": "wsj-3051487396619317374",
+      "id": "wsj-979768584583306743",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1629,7 +1697,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2698554348034181788",
+      "id": "wichita-eagle-4183758575726903084",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1646,7 +1714,7 @@
       ]
     },
     {
-      "id": "wsj-5536346515270564195",
+      "id": "wsj-6293880479087375885",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1663,7 +1731,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4908731176620121041",
+      "id": "wichita-eagle-6177110563806116947",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1680,7 +1748,7 @@
       ]
     },
     {
-      "id": "wsj-6546756568114099531",
+      "id": "wsj-575251192500416118",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1697,7 +1765,7 @@
       ]
     },
     {
-      "id": "wsj-8412142979932521003",
+      "id": "wsj-5627146081027838018",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1714,7 +1782,7 @@
       ]
     },
     {
-      "id": "wsj-7890068333894175228",
+      "id": "wsj-1760950350896977700",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -1731,7 +1799,7 @@
       ]
     },
     {
-      "id": "wsj-4099163052147574740",
+      "id": "wsj-5784681391624558852",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1748,7 +1816,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-9096821816947571505",
+      "id": "wichita-eagle-7792404418862663928",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1765,7 +1833,7 @@
       ]
     },
     {
-      "id": "kc-star-2595555057568050500",
+      "id": "kc-star-4999048920875563258",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -1782,7 +1850,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7861283830829575521",
+      "id": "wichita-eagle-7986006899335659130",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1799,7 +1867,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7146746012373330416",
+      "id": "wichita-eagle-2362786508101645780",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -1816,7 +1884,7 @@
       ]
     },
     {
-      "id": "wsj-4578157244564918914",
+      "id": "wsj-5790065613394829027",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1833,7 +1901,7 @@
       ]
     },
     {
-      "id": "wsj-4132129255723942846",
+      "id": "wsj-6334110277115961725",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -1850,7 +1918,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5768859168156142910",
+      "id": "wichita-eagle-5165698045851692237",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Local",
@@ -1867,7 +1935,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5128220574746370800",
+      "id": "wichita-eagle-5376954489678447865",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Local",
@@ -1884,7 +1952,7 @@
       ]
     },
     {
-      "id": "kc-star-7176906509025063858",
+      "id": "kc-star-7268063057114821021",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -1901,7 +1969,7 @@
       ]
     },
     {
-      "id": "wsj-7798870462812796705",
+      "id": "wsj-5662046111779800391",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1918,7 +1986,7 @@
       ]
     },
     {
-      "id": "wsj-2121768406181908014",
+      "id": "wsj-3875647191230567236",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -1935,7 +2003,7 @@
       ]
     },
     {
-      "id": "wsj-9057944260136466617",
+      "id": "wsj-8694580170799202733",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -1952,7 +2020,7 @@
       ]
     },
     {
-      "id": "kc-star-4747929354335159796",
+      "id": "kc-star-8884311711130781960",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -1969,7 +2037,7 @@
       ]
     },
     {
-      "id": "kc-star-5959911986509276677",
+      "id": "kc-star-2126127675489086232",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -1986,7 +2054,7 @@
       ]
     },
     {
-      "id": "kc-star-4501187179897087542",
+      "id": "kc-star-4198588959787599926",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -2003,7 +2071,7 @@
       ]
     },
     {
-      "id": "kc-star-4096841640864216038",
+      "id": "kc-star-5769202375350358917",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -2020,7 +2088,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4470231486048261311",
+      "id": "wichita-eagle-8121641146142061424",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Opinion",
@@ -2037,7 +2105,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-6562131717349939070",
+      "id": "wichita-eagle-740021329787587276",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Business",
@@ -2054,7 +2122,7 @@
       ]
     },
     {
-      "id": "wsj-8095478429482439832",
+      "id": "wsj-7032907313759037603",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2071,7 +2139,7 @@
       ]
     },
     {
-      "id": "wsj-7243101137473117794",
+      "id": "wsj-3397048210038031432",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2088,7 +2156,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5111532971796920856",
+      "id": "wichita-eagle-4845177399024277545",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Local",
@@ -2105,7 +2173,7 @@
       ]
     },
     {
-      "id": "wsj-2529122328579995074",
+      "id": "wsj-3434938051678352984",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -2122,7 +2190,7 @@
       ]
     },
     {
-      "id": "wsj-4719128748256693920",
+      "id": "wsj-8177484438026686902",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2139,7 +2207,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2902698354054686219",
+      "id": "wichita-eagle-4574627819549478204",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2156,7 +2224,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5240348399304254290",
+      "id": "wichita-eagle-3955707959468606053",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2173,7 +2241,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4582150057451519149",
+      "id": "wichita-eagle-1016360602187279014",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2190,7 +2258,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7589128043247741299",
+      "id": "wichita-eagle-4994908688607132882",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2207,7 +2275,7 @@
       ]
     },
     {
-      "id": "wsj-6535315423536959251",
+      "id": "wsj-8773949904203185034",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2224,7 +2292,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2842333891342736763",
+      "id": "wichita-eagle-4486811121288016999",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2241,7 +2309,7 @@
       ]
     },
     {
-      "id": "wsj-1709220507934636327",
+      "id": "wsj-8780746522016547640",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2258,7 +2326,7 @@
       ]
     },
     {
-      "id": "wsj-7561248722977150656",
+      "id": "wsj-4317661588017796624",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2275,7 +2343,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3876919638047925777",
+      "id": "wichita-eagle-4637961679858220805",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2292,7 +2360,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3767746788540975842",
+      "id": "wichita-eagle-4113795204441183167",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2309,7 +2377,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5497940048723805078",
+      "id": "wichita-eagle-3631769002498297550",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2326,7 +2394,7 @@
       ]
     },
     {
-      "id": "wsj-3979250591018010368",
+      "id": "wsj-1381142979955084143",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2343,7 +2411,7 @@
       ]
     },
     {
-      "id": "wsj-4068415030798960299",
+      "id": "wsj-958097942184568550",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2360,7 +2428,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-6283738204304979206",
+      "id": "wichita-eagle-5243413190970579210",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2377,7 +2445,7 @@
       ]
     },
     {
-      "id": "wsj-8747323322738838514",
+      "id": "wsj-2781315102807343029",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -2394,7 +2462,7 @@
       ]
     },
     {
-      "id": "wsj-7634654381741471329",
+      "id": "wsj-5988360167973282965",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2411,7 +2479,7 @@
       ]
     },
     {
-      "id": "wsj-5596205700701606459",
+      "id": "wsj-4759972182330235877",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2428,7 +2496,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3400193510749758515",
+      "id": "wichita-eagle-6554861049219071933",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2445,7 +2513,7 @@
       ]
     },
     {
-      "id": "wsj-5461614517654332506",
+      "id": "wsj-7897338094059139534",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2462,7 +2530,7 @@
       ]
     },
     {
-      "id": "wsj-5357127477057377388",
+      "id": "wsj-5171440563439678002",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -2479,7 +2547,7 @@
       ]
     },
     {
-      "id": "wsj-4849580674847744443",
+      "id": "wsj-3870830940294722247",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -2496,7 +2564,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-6218409815651629080",
+      "id": "wichita-eagle-5164545777528148151",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2513,7 +2581,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2877830077674943316",
+      "id": "wichita-eagle-4225928833843990926",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2530,7 +2598,7 @@
       ]
     },
     {
-      "id": "wsj-3122845204254416884",
+      "id": "wsj-3502486660725783286",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2547,24 +2615,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3389213371731677211",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Business",
-      "edition": "today",
-      "title": "US judge closes Musk, Tesla fund created through SEC settlement - Wichita Eagle",
-      "summary": "US judge closes Musk, Tesla fund created through SEC settlement  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtS3pNVnJzSExrRWRaOUhiZTl4VlQxbDMzT0dRU0dfelRSRDc5el9RV2ZfelVYS0tuSGpwZnpPV0MyRTZIVXRlLWxFME5VS0xBeWk0RnZORU4wdDlGMGxQSGQyYkF4dlkydEE?oc=5",
-      "publishedAt": "2026-12-28T17:54:07-06:00",
-      "displayTime": "5:54 PM",
-      "displayDate": "Dec 28",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-1215510091582972706",
+      "id": "wichita-eagle-5335089748589122003",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2581,7 +2632,7 @@
       ]
     },
     {
-      "id": "wsj-2100053307005708349",
+      "id": "wsj-8895105658654091585",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2598,7 +2649,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-849458371295380715",
+      "id": "wichita-eagle-3050152632750863465",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Local",
@@ -2615,7 +2666,7 @@
       ]
     },
     {
-      "id": "wsj-300644429911395364",
+      "id": "wsj-1449757975199028071",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2632,7 +2683,7 @@
       ]
     },
     {
-      "id": "wsj-4146554433126252988",
+      "id": "wsj-6273825662880356809",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2649,7 +2700,7 @@
       ]
     },
     {
-      "id": "wsj-2157463684995230130",
+      "id": "wsj-6149165432527285742",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2666,7 +2717,7 @@
       ]
     },
     {
-      "id": "wsj-1397285649634355324",
+      "id": "wsj-4304615728415153370",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2683,7 +2734,7 @@
       ]
     },
     {
-      "id": "wsj-6277174235374851690",
+      "id": "wsj-3144271998266676951",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2700,7 +2751,7 @@
       ]
     },
     {
-      "id": "wsj-5493378811310000500",
+      "id": "wsj-259629890253678435",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2717,7 +2768,7 @@
       ]
     },
     {
-      "id": "wsj-6232159561716987053",
+      "id": "wsj-4487427832916033046",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -2734,7 +2785,7 @@
       ]
     },
     {
-      "id": "wsj-2715636649051566618",
+      "id": "wsj-5202720641334149352",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2751,7 +2802,7 @@
       ]
     },
     {
-      "id": "wsj-1367043169836554145",
+      "id": "wsj-5658644929282187985",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2768,7 +2819,7 @@
       ]
     },
     {
-      "id": "wsj-5247756163378234420",
+      "id": "wsj-4827819687790664740",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -2785,7 +2836,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4959369509031612538",
+      "id": "wichita-eagle-7040401401857698513",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2802,7 +2853,7 @@
       ]
     },
     {
-      "id": "wsj-5371881261133739674",
+      "id": "wsj-5565921208797306062",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2819,7 +2870,7 @@
       ]
     },
     {
-      "id": "wsj-4431884269909819201",
+      "id": "wsj-59475347356173418",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2836,7 +2887,7 @@
       ]
     },
     {
-      "id": "wsj-3355312052293745701",
+      "id": "wsj-197228286019802874",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2853,7 +2904,7 @@
       ]
     },
     {
-      "id": "wsj-4912517921897083858",
+      "id": "wsj-902237236695271860",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2870,7 +2921,7 @@
       ]
     },
     {
-      "id": "kc-star-8017283250990801767",
+      "id": "kc-star-318016044554206007",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -2887,7 +2938,7 @@
       ]
     },
     {
-      "id": "kc-star-691753657856427791",
+      "id": "kc-star-5885904147408098009",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -2904,7 +2955,7 @@
       ]
     },
     {
-      "id": "wsj-5506817213542458231",
+      "id": "wsj-8175133595798431646",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2921,7 +2972,7 @@
       ]
     },
     {
-      "id": "kc-star-6354531736285077278",
+      "id": "kc-star-6496598171788627978",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -2938,7 +2989,7 @@
       ]
     },
     {
-      "id": "kc-star-9198957310099888721",
+      "id": "kc-star-6690722493846348288",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -2955,7 +3006,7 @@
       ]
     },
     {
-      "id": "kc-star-2179621340262175051",
+      "id": "kc-star-783595408491405604",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -2972,7 +3023,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3197037748585504591",
+      "id": "wichita-eagle-635984469971221046",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -2989,7 +3040,7 @@
       ]
     },
     {
-      "id": "wsj-4666682051640528443",
+      "id": "wsj-4898653604470283462",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3006,7 +3057,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5506025989476610369",
+      "id": "wichita-eagle-8982286615247829050",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3023,7 +3074,7 @@
       ]
     },
     {
-      "id": "wsj-9047465545190489701",
+      "id": "wsj-6031486952245994726",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -3040,7 +3091,7 @@
       ]
     },
     {
-      "id": "wsj-916457496036193801",
+      "id": "wsj-2209980419980638466",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3057,7 +3108,7 @@
       ]
     },
     {
-      "id": "wsj-6992406141005262540",
+      "id": "wsj-4436184407896539032",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3074,7 +3125,7 @@
       ]
     },
     {
-      "id": "wsj-8172263946010980606",
+      "id": "wsj-3091800699011545077",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3091,7 +3142,7 @@
       ]
     },
     {
-      "id": "wsj-3310390014025574465",
+      "id": "wsj-6747378319292328899",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3108,24 +3159,7 @@
       ]
     },
     {
-      "id": "wsj-2304488456585913530",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
-      "summary": "Oil futures settled lower as U.S. strikes overnight on a military facility in the Cuban capital are seen having little impact on the market beyond adding a source of geopolitical risk.",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
-      "publishedAt": "2026-12-28T14:24:00-06:00",
-      "displayTime": "2:24 PM",
-      "displayDate": "Dec 28",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-4633136393357152020",
+      "id": "kc-star-4237108510178226913",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Politics & Government",
@@ -3142,7 +3176,7 @@
       ]
     },
     {
-      "id": "wsj-2535697324199835446",
+      "id": "wsj-70750954283620457",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3159,7 +3193,7 @@
       ]
     },
     {
-      "id": "kc-star-2730865533010455159",
+      "id": "kc-star-6208337376689477010",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -3176,7 +3210,7 @@
       ]
     },
     {
-      "id": "wsj-4258785533269331082",
+      "id": "wsj-7127791004043340699",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3193,7 +3227,7 @@
       ]
     },
     {
-      "id": "wsj-4609007626541060648",
+      "id": "wsj-5129908869353353288",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -3210,7 +3244,7 @@
       ]
     },
     {
-      "id": "wsj-9004501675401910777",
+      "id": "wsj-3951782526000499042",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3227,7 +3261,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-1659009393324489569",
+      "id": "wichita-eagle-4930543019570038859",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3244,7 +3278,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7568070737330080376",
+      "id": "wichita-eagle-3679703738458923630",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3261,7 +3295,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5369304314044642554",
+      "id": "wichita-eagle-788259844861061505",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3278,7 +3312,7 @@
       ]
     },
     {
-      "id": "wsj-2798348349098713140",
+      "id": "wsj-7039035131422369955",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -3295,7 +3329,7 @@
       ]
     },
     {
-      "id": "wsj-6889862251259092028",
+      "id": "wsj-3087503679695491967",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3312,7 +3346,7 @@
       ]
     },
     {
-      "id": "wsj-2272431571613103343",
+      "id": "wsj-7901873249969312099",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3329,7 +3363,7 @@
       ]
     },
     {
-      "id": "kc-star-8318399102111369406",
+      "id": "kc-star-7741196533631019612",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -3346,7 +3380,7 @@
       ]
     },
     {
-      "id": "kc-star-4590883888140108159",
+      "id": "kc-star-2327021532880190445",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Politics & Government",
@@ -3363,7 +3397,7 @@
       ]
     },
     {
-      "id": "wsj-4469899914878398798",
+      "id": "wsj-1298778325868498828",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3380,7 +3414,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3035506910008959612",
+      "id": "wichita-eagle-6009180182906259896",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3397,7 +3431,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4298995418790889943",
+      "id": "wichita-eagle-5727659789743802351",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Local",
@@ -3414,7 +3448,7 @@
       ]
     },
     {
-      "id": "kc-star-5840195303990737403",
+      "id": "kc-star-5457878565056380242",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -3431,7 +3465,7 @@
       ]
     },
     {
-      "id": "kc-star-5866038366455985457",
+      "id": "kc-star-8618593163193649177",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -3448,7 +3482,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5155367631045035299",
+      "id": "wichita-eagle-172180188335528312",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Local",
@@ -3465,7 +3499,7 @@
       ]
     },
     {
-      "id": "kc-star-406142284679020372",
+      "id": "kc-star-1593302587219619392",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -3482,7 +3516,7 @@
       ]
     },
     {
-      "id": "wsj-808497660463231110",
+      "id": "wsj-711326683295411257",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -3499,7 +3533,7 @@
       ]
     },
     {
-      "id": "wsj-2215595430096197095",
+      "id": "wsj-2296292839190787064",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3516,7 +3550,7 @@
       ]
     },
     {
-      "id": "kc-star-9179884909880239158",
+      "id": "kc-star-4936848419744261226",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -3533,7 +3567,7 @@
       ]
     },
     {
-      "id": "wsj-1582978437365608416",
+      "id": "wsj-4506502003002315517",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3550,7 +3584,7 @@
       ]
     },
     {
-      "id": "wsj-7051648243835818483",
+      "id": "wsj-5469326456207884417",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -3567,7 +3601,7 @@
       ]
     },
     {
-      "id": "wsj-4633327886318971741",
+      "id": "wsj-578300261766587009",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -3584,7 +3618,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5510927035324487758",
+      "id": "wichita-eagle-671375665168023796",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3601,7 +3635,7 @@
       ]
     },
     {
-      "id": "wsj-2774769389944260166",
+      "id": "wsj-7690104009351590679",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3618,7 +3652,7 @@
       ]
     },
     {
-      "id": "kc-star-859189570773606461",
+      "id": "kc-star-2241306787667384502",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -3635,7 +3669,7 @@
       ]
     },
     {
-      "id": "wsj-5189862190711191000",
+      "id": "wsj-5140699470357425706",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -3652,7 +3686,7 @@
       ]
     },
     {
-      "id": "wsj-4833288120281974406",
+      "id": "wsj-8166938625046485003",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3669,7 +3703,7 @@
       ]
     },
     {
-      "id": "wsj-858139046694984628",
+      "id": "wsj-4979679751967741996",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3686,7 +3720,7 @@
       ]
     },
     {
-      "id": "wsj-7710452570031893632",
+      "id": "wsj-6166187360948352867",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3703,7 +3737,7 @@
       ]
     },
     {
-      "id": "wsj-8860358847797445589",
+      "id": "wsj-8538806010412748830",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3720,7 +3754,7 @@
       ]
     },
     {
-      "id": "wsj-6083826196222319133",
+      "id": "wsj-1358778369837076400",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3737,7 +3771,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7217123078503496952",
+      "id": "wichita-eagle-7809676068952228931",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3754,7 +3788,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-1355900872081792426",
+      "id": "wichita-eagle-7515232914328705177",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Business",
@@ -3771,7 +3805,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-559272487534725709",
+      "id": "wichita-eagle-6004849248272982772",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Business",
@@ -3788,7 +3822,7 @@
       ]
     },
     {
-      "id": "wsj-8055423895746704587",
+      "id": "wsj-1668197692694490368",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -3805,7 +3839,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-1821580435463135751",
+      "id": "wichita-eagle-8033541869990242622",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3822,7 +3856,7 @@
       ]
     },
     {
-      "id": "wsj-7156040034681210225",
+      "id": "wsj-1839834552150197108",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3839,7 +3873,7 @@
       ]
     },
     {
-      "id": "wsj-4812354942855344394",
+      "id": "wsj-1639812828914724993",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -3856,7 +3890,7 @@
       ]
     },
     {
-      "id": "kc-star-2838881936957811968",
+      "id": "kc-star-5419734099563660992",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -3873,7 +3907,7 @@
       ]
     },
     {
-      "id": "wsj-7063486287292616159",
+      "id": "wsj-4443912332443955179",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -3890,7 +3924,7 @@
       ]
     },
     {
-      "id": "wsj-8546893691038778680",
+      "id": "wsj-6828174508688173565",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3907,7 +3941,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-278963691046446072",
+      "id": "wichita-eagle-6061018229780669547",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -3924,24 +3958,7 @@
       ]
     },
     {
-      "id": "wsj-1956590573289491627",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Profiting From Wild Swings in Asian Markets",
-      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-      "url": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
-      "publishedAt": "2026-12-28T05:31:00-06:00",
-      "displayTime": "5:31 AM",
-      "displayDate": "Dec 28",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-4318040502400625437",
+      "id": "kc-star-8731069717658778047",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -3958,7 +3975,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-31743695109111995",
+      "id": "wichita-eagle-46089804306218893",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Opinion",
@@ -3975,7 +3992,7 @@
       ]
     },
     {
-      "id": "kc-star-5169762225897241048",
+      "id": "kc-star-2696517962464073593",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Local",
@@ -3992,7 +4009,7 @@
       ]
     },
     {
-      "id": "wsj-1843113482594094633",
+      "id": "wsj-7233689239164784574",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -4009,7 +4026,7 @@
       ]
     },
     {
-      "id": "kc-star-2268852005604767877",
+      "id": "kc-star-8196600195958038342",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Business",
@@ -4026,7 +4043,7 @@
       ]
     },
     {
-      "id": "kc-star-5311229224812636836",
+      "id": "kc-star-9036711998129255421",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4043,7 +4060,7 @@
       ]
     },
     {
-      "id": "kc-star-8287194797651986667",
+      "id": "kc-star-5564361151323655432",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4060,7 +4077,7 @@
       ]
     },
     {
-      "id": "wsj-3190216771419654903",
+      "id": "wsj-8950758895363005531",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -4077,7 +4094,7 @@
       ]
     },
     {
-      "id": "wsj-8473690255064934500",
+      "id": "wsj-7347755758398433608",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -4094,7 +4111,7 @@
       ]
     },
     {
-      "id": "wsj-4492975824796843440",
+      "id": "wsj-6739881905577760942",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -4111,7 +4128,7 @@
       ]
     },
     {
-      "id": "wsj-2046031609731803875",
+      "id": "wsj-9216059878104942842",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -4128,7 +4145,7 @@
       ]
     },
     {
-      "id": "wsj-9159173578865772011",
+      "id": "wsj-4339085502316623367",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -4145,7 +4162,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-364604100241027881",
+      "id": "wichita-eagle-4726467142460479690",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Business",
@@ -4162,7 +4179,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-664984599790861740",
+      "id": "wichita-eagle-258377240798314603",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Business",
@@ -4179,7 +4196,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2515032599901054521",
+      "id": "wichita-eagle-7888338326945983427",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4196,7 +4213,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8121949165486767",
+      "id": "wichita-eagle-459998077539250468",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4213,7 +4230,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-886578383798733630",
+      "id": "wichita-eagle-6456953890893213309",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4230,7 +4247,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3176546395038847545",
+      "id": "wichita-eagle-7805327444754209967",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4247,7 +4264,7 @@
       ]
     },
     {
-      "id": "wsj-8245563754071845600",
+      "id": "wsj-1457786478714437365",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -4264,7 +4281,7 @@
       ]
     },
     {
-      "id": "wsj-3442729311148460400",
+      "id": "wsj-8651695568850516047",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -4281,7 +4298,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5418653349839154796",
+      "id": "wichita-eagle-5146918468042315502",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4298,7 +4315,7 @@
       ]
     },
     {
-      "id": "wsj-4299570672681558368",
+      "id": "wsj-8524378417480163872",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -4315,7 +4332,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4019979730360809796",
+      "id": "wichita-eagle-417734664531488017",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4332,7 +4349,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8815606858489244840",
+      "id": "wichita-eagle-956583312893581502",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4349,7 +4366,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-5653863588425299207",
+      "id": "wichita-eagle-250299310086792643",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4366,7 +4383,7 @@
       ]
     },
     {
-      "id": "wsj-987737138136693263",
+      "id": "wsj-6870356811753650711",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -4383,7 +4400,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2844122434605918114",
+      "id": "wichita-eagle-2878239430711800199",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4400,7 +4417,7 @@
       ]
     },
     {
-      "id": "kc-star-7930097240312673494",
+      "id": "kc-star-6085889331358059716",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4417,7 +4434,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-6534448428793255956",
+      "id": "wichita-eagle-3764748712442750435",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4434,7 +4451,7 @@
       ]
     },
     {
-      "id": "wsj-3483870128429816265",
+      "id": "wsj-3036811537577317111",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -4451,7 +4468,7 @@
       ]
     },
     {
-      "id": "wsj-260870119150906668",
+      "id": "wsj-958091475380482289",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -4468,7 +4485,7 @@
       ]
     },
     {
-      "id": "kc-star-4010241215189077884",
+      "id": "kc-star-130732717021280364",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4485,7 +4502,7 @@
       ]
     },
     {
-      "id": "kc-star-3849547264178012108",
+      "id": "kc-star-3352377205240976311",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4502,7 +4519,7 @@
       ]
     },
     {
-      "id": "wsj-3148419739877942427",
+      "id": "wsj-8627337460232990723",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -4519,7 +4536,7 @@
       ]
     },
     {
-      "id": "wsj-7662507898895656775",
+      "id": "wsj-2907421766171343205",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -4536,7 +4553,7 @@
       ]
     },
     {
-      "id": "kc-star-9102055840354528982",
+      "id": "kc-star-4488851713244282096",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4553,7 +4570,7 @@
       ]
     },
     {
-      "id": "kc-star-7066330409633831841",
+      "id": "kc-star-7098987157237624409",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4570,7 +4587,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8807326905929376231",
+      "id": "wichita-eagle-6068191316467496050",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Sports",
@@ -4587,7 +4604,7 @@
       ]
     },
     {
-      "id": "kc-star-4682807402656009607",
+      "id": "kc-star-1820024615222945355",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4604,7 +4621,7 @@
       ]
     },
     {
-      "id": "kc-star-8592924229356950686",
+      "id": "kc-star-4190375956798780064",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4621,7 +4638,7 @@
       ]
     },
     {
-      "id": "kc-star-778003753517035539",
+      "id": "kc-star-3361582399755795510",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
@@ -4638,7 +4655,7 @@
       ]
     },
     {
-      "id": "wsj-5548924867803740128",
+      "id": "wsj-3273414634582230621",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
