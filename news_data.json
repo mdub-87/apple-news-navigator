@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:30:00.339463-06:00",
-  "updatedDisplay": "Fri, Jan 1 • 11:30 PM",
+  "updatedAt": "2027-01-02T00:08:48.280296-06:00",
+  "updatedDisplay": "Sat, Jan 2 • 12:08 AM",
   "publications": [
     {
       "id": "wsj",
@@ -48,11 +48,11 @@
   ],
   "articles": [
     {
-      "id": "wsj-5124687448034017270",
+      "id": "wsj-762039207777621172",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "today",
       "title": "Pepper…and Salt",
       "summary": "",
       "url": "https://www.wsj.com/opinion/pepperand-salt-f8d4bb91?mod=rss_opinion",
@@ -65,11 +65,28 @@
       ]
     },
     {
-      "id": "wsj-6796567755946835916",
+      "id": "wichita-eagle-3942505129762031250",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "today",
+      "title": "Lions LB Jack Campbell has full movement in all extremities - Wichita Eagle",
+      "summary": "Lions LB Jack Campbell has full movement in all extremities  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aWRLWWd0MmZFYnV5MjVRbmV4bzZXbGtQVVliUFNmMmVlWGNRbGdTMi12TWhqYXhDSUdvYnpsa2pibFV4UFFzTXRQRHlJRmptRHpUcno2elRkbHIyNzBEYmtfM1lIZw?oc=5",
+      "publishedAt": "2027-01-01T22:51:00-06:00",
+      "displayTime": "10:51 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-751862557271400215",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "live",
+      "edition": "today",
       "title": "AI Companies Face Backlash Over Mishandling of User Data",
       "summary": "Privacy failures at Anthropic and OpenAI are prompting some developers to re-examine how cloud-based AI tools collect and share user data.",
       "url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=pls_whats_news_us_business_f",
@@ -82,11 +99,11 @@
       ]
     },
     {
-      "id": "wsj-8313112098605345691",
+      "id": "wsj-6014450261391269795",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
-      "edition": "live",
+      "edition": "today",
       "title": "Stewart Brand, Whose ‘Whole Earth Catalog’ Inspired Hippies, Capitalists and Silicon Valley, Dies at 88",
       "summary": "It was made for hippies building communes, but the catalog became a bible for a generation.",
       "url": "https://www.wsj.com/arts-culture/books/stewart-brand-whose-whole-earth-catalog-inspired-hippies-capitalists-and-silicon-valley-dies-at-88-c045a7b0?mod=rss_artsculture",
@@ -99,11 +116,28 @@
       ]
     },
     {
-      "id": "wsj-6726622146571476077",
+      "id": "wichita-eagle-3318213387777194746",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "today",
+      "title": "76ers pull away late to hand Bucks 13th straight loss - Wichita Eagle",
+      "summary": "76ers pull away late to hand Bucks 13th straight loss  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BR0x3TldCX0ZjSWo2cGlCYWJXckNhN25aRnR2NU9YWi0wN0tCT1dpOFo0OWhEbEZIT1Y0R0JHQXhsVEdQNTg3WHBMa3NRTGpQUW9JT3RQaENNNGZDOTJZRDhkNnRzZw?oc=5",
+      "publishedAt": "2027-01-01T21:49:00-06:00",
+      "displayTime": "9:49 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-5317109886895754975",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "today",
       "title": "Opinion | This Time, Win the Iran War",
       "summary": "Trump concludes the Islamic regime isn’t serious about peace.",
       "url": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_worldnews",
@@ -116,11 +150,11 @@
       ]
     },
     {
-      "id": "wsj-740723577248986502",
+      "id": "wsj-8659371685615722526",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "today",
       "title": "This Time, Win the Iran War",
       "summary": "Trump concludes the Islamic regime isn’t serious about peace.",
       "url": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_opinion",
@@ -133,11 +167,11 @@
       ]
     },
     {
-      "id": "wsj-5690920959937003685",
+      "id": "wsj-8959923388401052667",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "today",
       "title": "The Game of Chicken at the Center of France’s Election",
       "summary": "Candidates from the political establishment have a shot at winning the presidency—if enough of them agree to drop out.",
       "url": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews",
@@ -150,11 +184,11 @@
       ]
     },
     {
-      "id": "wsj-5637553655287230725",
+      "id": "wsj-1344161795088742804",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "today",
       "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
       "summary": "Supermarkets and shopping centers represent a new first line of defense against the Kremlin’s efforts to break Ukrainian morale.",
       "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
@@ -167,11 +201,11 @@
       ]
     },
     {
-      "id": "wsj-6382027434890794441",
+      "id": "wsj-226441414891778424",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "today",
       "title": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance",
       "summary": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
       "url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
@@ -184,11 +218,11 @@
       ]
     },
     {
-      "id": "wsj-4299182307303305558",
+      "id": "wsj-4977824616055622365",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "today",
       "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
       "summary": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
       "url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
@@ -201,11 +235,11 @@
       ]
     },
     {
-      "id": "wsj-1922549775991766457",
+      "id": "wsj-1338313225513577086",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "live",
+      "edition": "today",
       "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
       "summary": "Injuries to five people were reported after JetBlue Flight 1784 from Cartagena, Colombia, suffered a landing-gear malfunction as it attempted to land in Florida.",
       "url": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6?mod=rss_usnews",
@@ -218,11 +252,28 @@
       ]
     },
     {
-      "id": "wsj-1406030720892583070",
+      "id": "wichita-eagle-722460549640310272",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "today",
+      "title": "Kansas State starting guard Charlie Adams to enter transfer portal - Wichita Eagle",
+      "summary": "Kansas State starting guard Charlie Adams to enter transfer portal  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xdS0zQW5Yc0l6NlgwYTBoUmJfd05TSmJRTTdJUUkzZlBKckRyd2E4blZQWDdyOTNGM3NsSF9UenRnaDZKS0VndnJSOHlqb3gyZDd4X1R4VzI3MjdzSjdpcg?oc=5",
+      "publishedAt": "2027-01-01T19:15:00-06:00",
+      "displayTime": "7:15 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-3350878279902088294",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
-      "edition": "live",
+      "edition": "today",
       "title": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky",
       "summary": "Concern is growing around the idea that artificial intelligence deserves humanlike rights.",
       "url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12?mod=rss_Technology",
@@ -235,11 +286,11 @@
       ]
     },
     {
-      "id": "wsj-69576869941770133",
+      "id": "wsj-7575534722554177983",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "today",
       "title": "Opinion | Democrats, Trump and War Powers",
       "summary": "Bill Clinton’s use of force against al Qaeda in 1998, and the reaction to it, is a lesson for today.",
       "url": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_worldnews",
@@ -252,11 +303,11 @@
       ]
     },
     {
-      "id": "wsj-257072062496495911",
+      "id": "wsj-1351000090169982740",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "today",
       "title": "Democrats, Trump and War Powers",
       "summary": "Bill Clinton’s use of force against al Qaeda in 1998, and the reaction to it, is a lesson for today.",
       "url": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_opinion",
@@ -269,11 +320,28 @@
       ]
     },
     {
-      "id": "wsj-6487662516657484952",
+      "id": "wichita-eagle-6259210440185122351",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "today",
+      "title": "NC State's defensive struggles in focus against Clemson - Wichita Eagle",
+      "summary": "NC State's defensive struggles in focus against Clemson  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEZDBKVHpMZ3UwbThzeGUtVXZWUjdTdEdkdlg5ZEJOWloxd2hiYlUwNm1QRGIwakxYbEk5Vk5wOUtleXdrbE5xbXBOdXQ3SzRqSFJMMkNqOWc5d2hQNk42Q0k5WTlQaHpkS1pR?oc=5",
+      "publishedAt": "2027-01-01T18:14:00-06:00",
+      "displayTime": "6:14 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-8170223332084502176",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
-      "edition": "live",
+      "edition": "today",
       "title": "The 10 Best Places to Visit in 2027",
       "summary": "Where to go, what to see and why this is the year to do it.",
       "url": "https://www.wsj.com/lifestyle/travel/best-travel-destinations-vacation-2027-f360bb63?mod=rss_lifestyle",
@@ -286,11 +354,11 @@
       ]
     },
     {
-      "id": "wsj-8928425615436508378",
+      "id": "wsj-9014990410595228253",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "live",
+      "edition": "today",
       "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
       "summary": "The Canadian trade minister said he would continue negotiations with U.S. officials a day after President Trump moved to increase tariffs on vehicles later in January.",
       "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
@@ -303,11 +371,11 @@
       ]
     },
     {
-      "id": "wsj-2672035544684295802",
+      "id": "wsj-388820140170433086",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
-      "edition": "live",
+      "edition": "today",
       "title": "The Canadian government and North American automakers expressed hope that the U.S. and Canada could agree to avert higher tariffs on vehicles after President Trump moved to increase the levies",
       "summary": "The Canadian trade minister said he would continue negotiations with U.S. officials a day after President Trump moved to increase tariffs on vehicles later in January.",
       "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed",
@@ -320,11 +388,11 @@
       ]
     },
     {
-      "id": "wsj-7645236956632834272",
+      "id": "wsj-1958710643956601459",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "today",
       "title": "U.S. and Israel Launch Airstrikes Against Iran",
       "summary": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
       "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
@@ -337,11 +405,11 @@
       ]
     },
     {
-      "id": "wsj-1690026227940566465",
+      "id": "wsj-4627945745518943873",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Rose Bowl Postponed as Storms, Floods Sweep Through Southern California",
       "summary": "Warnings have been issued for flash floods, mud flows and strong winds, while at least one tornado touched down.",
       "url": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91?mod=rss_usnews",
@@ -354,11 +422,45 @@
       ]
     },
     {
-      "id": "wsj-2885689991209086743",
+      "id": "kc-star-2041438684883854550",
+      "pubId": "kc-star",
+      "pubName": "KC Star",
+      "section": "Local",
+      "edition": "yesterday",
+      "title": "New Jackson County Executive rescinds LeVota’s last-minute property assessment cap - Kansas City Star",
+      "summary": "New Jackson County Executive rescinds LeVota’s last-minute property assessment cap  Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWDEtTlF0a0JuU3ZXSUFZTVI1UFdDY3podVJoWThpUmx2bTlQWnZuX2RjQzdZaWQ1OTNpUlJkamN1QnIzRnAxU1lFNExTSk5MTzl4LWZoU3ROeTcwOFRZejRvdmNZbHpyNE9WNUcwbFEtZmtoTnk4WnB5Sy1oUWfSAX9BVV95cUxPdHF4N3h0TmFYUFp5dE5TMHc5anlYeVhMcE9FV1dRTlduS1UwUGU3QkRIWFFNS0dfY09KSGlCY2RjTk1COTJFbFh5SWpOOWNIY1QtaVM4MWRDaUV3YmZxRTFpVk4yVkI1VW5TbDFSenNRWDdHLVdWcFoxWEE0aTFv?oc=5",
+      "publishedAt": "2027-01-01T16:08:35-06:00",
+      "displayTime": "4:08 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "kc-star"
+      ]
+    },
+    {
+      "id": "wichita-eagle-999472953607744900",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Broncos injury report: Alex Singleton and Jonathon Cooper statuses for 'SNF' - Wichita Eagle",
+      "summary": "Broncos injury report: Alex Singleton and Jonathon Cooper statuses for 'SNF'  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DandXUkJ5cFZVV0NqNzAtam9kYWpzUk5NYThwbVRjb0RtUnp0TTlObGxyUlBuVVM3LTB0MTVWSWpkSkd6UVduOEoyWUZrWjNjLUs4S1p3cEpHejBqZi15TQ?oc=5",
+      "publishedAt": "2027-01-01T15:47:00-06:00",
+      "displayTime": "3:47 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-3037646547811173986",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "The Biggest U.S. Public Companies Have Become Job Destroyers",
       "summary": "Even without a much-feared tsunami of AI-driven layoffs, it was a year of major upheaval for American office workers.",
       "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=pls_whats_news_us_business_f",
@@ -371,11 +473,11 @@
       ]
     },
     {
-      "id": "wsj-6681931507571161189",
+      "id": "wsj-7569576449162391161",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "2026 was the year America’s biggest public companies were job destroyers",
       "summary": "Even without a much-feared tsunami of AI-driven layoffs, it was a year of major upheaval for American office workers.",
       "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=rss_socialeconomyfeed",
@@ -388,11 +490,11 @@
       ]
     },
     {
-      "id": "wsj-4265084551669258204",
+      "id": "wsj-3982170587593505976",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "The U.S. is moving offensive military equipment into place for a potential second round of strikes in Cuba should President Trump order it, according to U.S. officials",
       "summary": "The Pentagon is moving equipment into place should President Trump order a second military operation.",
       "url": "https://www.wsj.com/politics/national-security/u-s-prepares-for-possible-second-round-of-cuba-strikes-renews-sweeping-demands-2532e965?mod=rss_socialpoliticsfeed",
@@ -405,11 +507,11 @@
       ]
     },
     {
-      "id": "kc-star-7202498137920732230",
+      "id": "kc-star-926520359929360936",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Baylor safety apologizes for stomping on Mizzou receiver during Texas Bowl brawl - Kansas City Star",
       "summary": "Baylor safety apologizes for stomping on Mizzou receiver during Texas Bowl brawl  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlhCSkFKaUo2LW8xWUdlMHctX3RmX2otcHQ0SlV0aUtwNHJtQldveE90eVpmN2R1RnlZRU53S2ZjYWljMzNpSnZhb2R6RHFjY0VUMVRmNGVRY0NnS3hUaUZacFlTMVJVNmVfUmpHeHVwX2RONEFyU0EyMkFPVG9zVkJOdWREYnBoUmpuMTRaNVZHQTVH0gGUAUFVX3lxTE1LQS0yeWZQcnFxOFJjeEpJWWIxaDNIWGZNS3NCRDBqQ1ViN2JxM0ZTeXVJRE1QQTR4LVNhNEpVMnFuZFBaX1VzOWFieW5xcExfOWNDeWlHbnlDaHl1aVNJQ3hodG4yOXZNbS01NzF4RHhqeUhZRGhPeUlGV05pZWhPWE9qLWVTczlxOTFYWW5CbEQ0b1U?oc=5",
@@ -422,11 +524,28 @@
       ]
     },
     {
-      "id": "wsj-3747510295080651437",
+      "id": "wichita-eagle-5841756123499997012",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Draft declaration roundup: Ole Miss' Will Echoles, Rutgers' KJ Duff go pro - Wichita Eagle",
+      "summary": "Draft declaration roundup: Ole Miss' Will Echoles, Rutgers' KJ Duff go pro  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UbWR5SFZCa0JtOHVaVlhpRml0VHZkTXJGS3MwWlRTMmtodmhEVWJySEt0ZWVXR1RaRWVHRmM2NmxsbGYxaHJRR3F5S0lLV1J3OUNZTlZoU1g3RkszeWtoa09kZmtYbzZTbFdz?oc=5",
+      "publishedAt": "2027-01-01T14:29:00-06:00",
+      "displayTime": "2:29 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-6784530245507416227",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
       "summary": "From copyright disputes to new data centers, one lawyer described AI work as an “all-you-can-eat buffet,” even as some warning signs are still flashing.",
       "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=pls_whats_news_us_business_f",
@@ -439,11 +558,28 @@
       ]
     },
     {
-      "id": "wsj-3740810059455560932",
+      "id": "wichita-eagle-1843499811883248927",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "What the Chiefs' game vs. Chargers means for Broncos' playoff seeding - Wichita Eagle",
+      "summary": "What the Chiefs' game vs. Chargers means for Broncos' playoff seeding  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5U3NDRjdnQm11VWZKblIwMmFGRU1UWmktNkxsa3pWeC1nakM0NVNiWGxkaHBKeDRpMFpYRk94OGFYbjdsZVJyTjJ3S1NoeGFrZC1MZUJQUXVheWEwLWF1ZQ?oc=5",
+      "publishedAt": "2027-01-01T14:00:00-06:00",
+      "displayTime": "2:00 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-8513642875102898877",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | How ObamaCare Became a Subsidy for the Wealthy",
       "summary": "Democrats promise to revive enhanced ObamaCare premium subsidies, a fraud-riddled handout to higher-income households.",
       "url": "https://www.wsj.com/opinion/how-obamacare-became-a-subsidy-for-the-wealthy-ec452ed0?mod=rss_usnews",
@@ -456,11 +592,11 @@
       ]
     },
     {
-      "id": "wsj-8257262871120840534",
+      "id": "wsj-1455255287515722073",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "How ObamaCare Became a Subsidy for the Wealthy",
       "summary": "Democrats promise to revive enhanced ObamaCare premium subsidies, a fraud-riddled handout to higher-income households.",
       "url": "https://www.wsj.com/opinion/how-obamacare-became-a-subsidy-for-the-wealthy-ec452ed0?mod=rss_opinion",
@@ -473,11 +609,45 @@
       ]
     },
     {
-      "id": "wsj-3313136985826101721",
+      "id": "kc-star-1998079702582672514",
+      "pubId": "kc-star",
+      "pubName": "KC Star",
+      "section": "Local",
+      "edition": "yesterday",
+      "title": "LeVota caps Jackson County property assessment increases in last-day executive order - Kansas City Star",
+      "summary": "LeVota caps Jackson County property assessment increases in last-day executive order  Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wTTMxZTFUd3V2VFRfeDBhYkFGNWloX1BVMGdlNmN4bnQ2NFRxUmRlSmthZjFaR001UGstbXZNYVN1WXRhSEhIUzhnQ3RmbVM0SzNLV0h6REc5dVpFSnNIV21YZ3dhREFkTWxncUM0TDEtVVV3b1dVdXhwUWFNaGfSAX9BVV95cUxQX244MWxOVXBSVWVlU1ZxXzVOYms5STJHa0JoLUlieE9hR0pyT0ktVThySExuWk1SS0ZFSHZFQ056d01zOUZqVWItQVIxY043b1hDbWhOM3pfOWxERUxpT1JkNGgxVHFzbXRzV0RVTUxLakszT2NMQW0wQ0R3M2Ew?oc=5",
+      "publishedAt": "2027-01-01T13:42:00-06:00",
+      "displayTime": "1:42 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "kc-star"
+      ]
+    },
+    {
+      "id": "wichita-eagle-1282413998702581757",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Rose Bowl postponed to Saturday due to heavy rain, flooding - Wichita Eagle",
+      "summary": "Rose Bowl postponed to Saturday due to heavy rain, flooding  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yanF1dHhHSzNWVUYzX2JWQ045Rmp4WWZHd205M1pSdU5KU1F4UGh6RmlabzZ1R3c1M2tsRWc3ZFNBcnFrTnhmMHI1OEtMU1UtT1YtU2lzeHVfMl8teF8zWTJ4SlRyLURZNF9B?oc=5",
+      "publishedAt": "2027-01-01T13:40:00-06:00",
+      "displayTime": "1:40 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-113878770618430058",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | Israel Can’t Afford to Withdraw From Syria",
       "summary": "Replacing the IDF with U.N. peacekeepers would revive the illusion of quiet that cost so much in Gaza.",
       "url": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_worldnews",
@@ -490,11 +660,11 @@
       ]
     },
     {
-      "id": "wsj-1716760880956815347",
+      "id": "wsj-4237606687414744276",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Israel Can’t Afford to Withdraw From Syria",
       "summary": "Replacing the IDF with U.N. peacekeepers would revive the illusion of quiet that cost so much in Gaza.",
       "url": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_opinion",
@@ -507,11 +677,11 @@
       ]
     },
     {
-      "id": "wsj-1997371404262800313",
+      "id": "wsj-4856915251737377466",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | The K-12 Education Menu Goes à la Carte",
       "summary": "A growing number of public-school students have siblings at charter, private or home schools.",
       "url": "https://www.wsj.com/opinion/the-k-12-education-menu-goes-a-la-carte-23a9fc89?mod=rss_usnews",
@@ -524,11 +694,11 @@
       ]
     },
     {
-      "id": "wsj-2583622122268557298",
+      "id": "wsj-8504026092247248987",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "The K-12 Education Menu Goes à la Carte",
       "summary": "A growing number of public-school students have siblings at charter, private or home schools.",
       "url": "https://www.wsj.com/opinion/the-k-12-education-menu-goes-a-la-carte-23a9fc89?mod=rss_opinion",
@@ -541,11 +711,11 @@
       ]
     },
     {
-      "id": "wsj-5201208573518292009",
+      "id": "wsj-6612097106772526571",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | Notable & Quotable: Mencken Looks Ahead in 1927",
       "summary": "‘When it comes to future prospects . . . we Americanos have it all over the other peoples of the earth.’",
       "url": "https://www.wsj.com/opinion/notable-quotable-mencken-looks-ahead-in-1927-ea37cdda?mod=rss_worldnews",
@@ -558,11 +728,11 @@
       ]
     },
     {
-      "id": "wsj-911277856768726878",
+      "id": "wsj-1180262100764333484",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Notable & Quotable: Mencken Looks Ahead in 1927",
       "summary": "‘When it comes to future prospects . . . we Americanos have it all over the other peoples of the earth.’",
       "url": "https://www.wsj.com/opinion/notable-quotable-mencken-looks-ahead-in-1927-ea37cdda?mod=rss_opinion",
@@ -575,11 +745,45 @@
       ]
     },
     {
-      "id": "wsj-347795329359340461",
+      "id": "wichita-eagle-65645126037321397",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Lions' Jahmyr Gibbs 'good to go' for showdown vs. Bears - Wichita Eagle",
+      "summary": "Lions' Jahmyr Gibbs 'good to go' for showdown vs. Bears  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xRFU4NjNfNEFFUzMyT3VubE9QblBhTTM5OFNrWVpwME5tRWI5UXBwNmQ3MjFheVdVRFVmX3BNd00tNUM4TUlsb0F5NkgxYnZCTFZPcHQzU29sYXpxVGN0LU0yR0Jfdw?oc=5",
+      "publishedAt": "2027-01-01T13:26:00-06:00",
+      "displayTime": "1:26 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wichita-eagle-2999707688051427728",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Report: Warriors' Brandin Podziemski (oblique) out at least 2 weeks - Wichita Eagle",
+      "summary": "Report: Warriors' Brandin Podziemski (oblique) out at least 2 weeks  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtT2lJMWl4cmtGLXRPZnRUSEhUa3VKcDRmN0JkVExaNUhRYjlhRW1wdEU4TjlJNnlTVG1LVmVkUDRNZDltTlJINHN3TndZRURsMU8tblQ1azU1RHg4SEI0SHh6WkxnQQ?oc=5",
+      "publishedAt": "2027-01-01T13:09:57-06:00",
+      "displayTime": "1:09 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-1489633598374761177",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "California Court Rejects Newsom Bid to Commute All Death Sentences",
       "summary": "The decision prevents the Democratic governor from acting on about 70% of the state’s death-row cases.",
       "url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0?mod=rss_usnews",
@@ -592,11 +796,11 @@
       ]
     },
     {
-      "id": "wsj-3068889173811597570",
+      "id": "wsj-2178233542147180832",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "The next Congress starts at noon on Jan. 3 with a brand new look",
       "summary": "More millennials and women are coming to Capitol Hill as Democrats take over the House and Senate.",
       "url": "https://www.wsj.com/politics/elections/a-new-congress-starts-on-sunday-see-how-its-different-e1cc2fc4?mod=rss_socialpoliticsfeed",
@@ -609,11 +813,11 @@
       ]
     },
     {
-      "id": "wsj-8195128799333880504",
+      "id": "wsj-8953005807305526618",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "A Libertarian Economist’s Century of Lessons",
       "summary": "Approaching his 100th birthday, the 2002 Nobel Prize winner on what he learned from Adam Smith and why he dislikes the term ‘free market.’",
       "url": "https://www.wsj.com/opinion/a-libertarian-economists-century-of-lessons-dbd3acae?mod=rss_opinion",
@@ -626,11 +830,11 @@
       ]
     },
     {
-      "id": "wsj-2661637325238918760",
+      "id": "wsj-3980420474103210494",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | 2027 Is the Year of the Drone and AI",
       "summary": "When Donald Trump talks about China, technology and World War III, better not tune out altogether.",
       "url": "https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_worldnews",
@@ -643,11 +847,11 @@
       ]
     },
     {
-      "id": "wsj-8737524819488928567",
+      "id": "wsj-1533494574686102669",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "2027 Is the Year of the Drone and AI",
       "summary": "When Donald Trump talks about China, technology and World War III, better not tune out altogether.",
       "url": "https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_opinion",
@@ -660,11 +864,28 @@
       ]
     },
     {
-      "id": "wsj-660231483569242387",
+      "id": "wichita-eagle-8775692741397891556",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Broncos CB Pat Surtain earns extra $5 million with another Pro Bowl nod - Wichita Eagle",
+      "summary": "Broncos CB Pat Surtain earns extra $5 million with another Pro Bowl nod  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dk1sdUx6bWk1S1FWMmM5bEZGWjc2SGhhMVdzbkNZem1SUkUxVEt2YmwyZGNuOGRRdmdESkRDbkN0WmF4QUpmUy1WUkVCQzRTVFRXcEMyRHZPNWpjQlNBNg?oc=5",
+      "publishedAt": "2027-01-01T12:01:00-06:00",
+      "displayTime": "12:01 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-2561421155316534245",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Three newly elected Millennial governors will begin office with the baggage of a generation: online history from a more carefree era of the internet",
       "summary": "Three newly elected state executives enter governors’ mansions with the baggage of a generation: online history from a more carefree era of the internet.",
       "url": "https://www.wsj.com/politics/wikipedia-edits-and-prada-photos-follow-millennial-governors-to-their-new-gigs-1672a16a?mod=rss_socialpoliticsfeed",
@@ -677,11 +898,11 @@
       ]
     },
     {
-      "id": "wsj-3732802982744517947",
+      "id": "wsj-5584410184351265715",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Wikipedia Edits and Prada Photos Follow Millennial Governors to Their New Gigs",
       "summary": "Three newly elected state executives enter governors’ mansions with the baggage of a generation: online history from a more carefree era of the internet.",
       "url": "https://www.wsj.com/politics/wikipedia-edits-and-prada-photos-follow-millennial-governors-to-their-new-gigs-1672a16a?mod=pls_whats_news_us_business_f",
@@ -694,11 +915,11 @@
       ]
     },
     {
-      "id": "kc-star-4115990859645184833",
+      "id": "kc-star-7496477105501869572",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Bowls, Bears and brawls, oh my: It’s on to the future for Mizzou’s football Tigers - Kansas City Star",
       "summary": "Bowls, Bears and brawls, oh my: It’s on to the future for Mizzou’s football Tigers  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY3pzU3FlQnRJZ1MxNUlLUXpIZVIxbnA1UUtyZnNtakRjSGRNQno3dzc3MWNDb1hwVC11cmpHcmU1Ni1RZWxpNEJFNFl0WFJlSktQb2h4R1pka0ZCSXdxcDlWejctd08zc2ZFUDloU3l1X3VVY0VBZG56SjI5YWV1YTZuRF9XaEJLNXc5WGE3elQ1eGNW0gGUAUFVX3lxTE9PQkJIcFNMTXRRMThHdUtWTF9oM3NPSnZvUXotNEtVdVFXQkVuSExpYU1KcnRwd3JJSEhZSkRLV3NxNTEtVWEwNDJyTVBXYkZEdHd6Y1J4ZXVCa0QzSXJYLWdNY0xZcHZoaTB5ZWQ2b0xMdGgyV0JERF9FazJ4TVZqSFpEVmtZTWVSZjM3dUN1YWUzNWE?oc=5",
@@ -711,11 +932,28 @@
       ]
     },
     {
-      "id": "wsj-7704546773462804014",
+      "id": "kc-star-250402650863929699",
+      "pubId": "kc-star",
+      "pubName": "KC Star",
+      "section": "Local",
+      "edition": "yesterday",
+      "title": "Suspect arrested, charged in Christmas Day ‘road rage’ shooting on I-435 - Kansas City Star",
+      "summary": "Suspect arrested, charged in Christmas Day ‘road rage’ shooting on I-435  Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15V3BSZFpmUURqZGxuNlpFUXFaLVdhS0hLcWp1UzRzeGF6N0c5M2didEIyWTNFZXloN2prNTk3Wm9sNVJvODBJUnBkeGRBcjlHUlBGaERlV1IwNDdhWE5jR3NaV0lYc2tLZkZLQVdkUmV4c2PSAXNBVV95cUxOczJqYzN1OTNldzRUbHRPalVfTnpza1M4dE9jZUQ0TENwWmk0bzU0el9qNjRZLXkyN0p2dWJjb3ZSTWNPRGhNYVA5NDgwbkxfckc1cHlQOEVTRUhfZjhub2VyM1dnR1I4bGh1MGItZGJGVHBn?oc=5",
+      "publishedAt": "2027-01-01T10:59:31-06:00",
+      "displayTime": "10:59 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "kc-star"
+      ]
+    },
+    {
+      "id": "wsj-4432910200779104191",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | The Debate Over Medical Assistance in Dying",
       "summary": "Nearly 50 Canadians a day now end their lives under the law. Readers argue about whether this is an act of mercy or a failure of care.",
       "url": "https://www.wsj.com/opinion/the-debate-over-medical-assistance-in-dying-3db2bf16?mod=rss_worldnews",
@@ -728,11 +966,11 @@
       ]
     },
     {
-      "id": "wsj-6714210114023962650",
+      "id": "wsj-5715875698928672693",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "The Debate Over Medical Assistance in Dying",
       "summary": "Nearly 50 Canadians a day now end their lives under the law. Readers argue about whether this is an act of mercy or a failure of care.",
       "url": "https://www.wsj.com/opinion/the-debate-over-medical-assistance-in-dying-3db2bf16?mod=rss_opinion",
@@ -745,11 +983,11 @@
       ]
     },
     {
-      "id": "wsj-1501603653565430890",
+      "id": "wsj-6500713191219117153",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Administrative Bloat Drives Healthcare Costs",
       "summary": "Roughly one-quarter of American healthcare spending is attributable to waste. Simplifying the bureaucracy is the solution.",
       "url": "https://www.wsj.com/opinion/administrative-bloat-drives-healthcare-costs-e6e1df48?mod=rss_opinion",
@@ -762,11 +1000,11 @@
       ]
     },
     {
-      "id": "wsj-2496501595298914704",
+      "id": "wsj-4155105179733411833",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | Calling for a Truce in the Leaf-Blower Battle",
       "summary": "Residents annoyed by the sound and exhaust from gas-powered equipment can work with landscapers to find solutions.",
       "url": "https://www.wsj.com/opinion/calling-for-a-truce-in-the-leaf-blower-battle-194f49df?mod=rss_usnews",
@@ -779,11 +1017,11 @@
       ]
     },
     {
-      "id": "wsj-5555406782996790801",
+      "id": "wsj-2548193271118071772",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Calling for a Truce in the Leaf-Blower Battle",
       "summary": "Residents annoyed by the sound and exhaust from gas-powered equipment can work with landscapers to find solutions.",
       "url": "https://www.wsj.com/opinion/calling-for-a-truce-in-the-leaf-blower-battle-194f49df?mod=rss_opinion",
@@ -796,11 +1034,11 @@
       ]
     },
     {
-      "id": "wsj-8557462014744480918",
+      "id": "wsj-968005751344670798",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "I Was Once Time Magazine’s Person of the Year",
       "summary": "And come to think of it, so were you.",
       "url": "https://www.wsj.com/opinion/i-was-once-time-magazines-person-of-the-year-a98de1aa?mod=rss_opinion",
@@ -813,11 +1051,11 @@
       ]
     },
     {
-      "id": "wsj-5802585139937599734",
+      "id": "wsj-5601687239804781502",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | I Was Once Time Magazine’s Person of the Year",
       "summary": "And come to think of it, so were you.",
       "url": "https://www.wsj.com/opinion/i-was-once-time-magazines-person-of-the-year-a98de1aa?mod=rss_lifestyle",
@@ -830,11 +1068,11 @@
       ]
     },
     {
-      "id": "wsj-7341487187807859091",
+      "id": "wsj-8312021462132499400",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Opinion | Warren Buffett Showed That Wealth Propels Philanthropy",
       "summary": "Imagine what would happen if government allowed more wealth creation without excessive taxation.",
       "url": "https://www.wsj.com/opinion/warren-buffett-showed-that-wealth-propels-philanthropy-8640a287?mod=pls_whats_news_us_business_f",
@@ -847,11 +1085,11 @@
       ]
     },
     {
-      "id": "wsj-1834721268299879128",
+      "id": "wsj-4185763594215997159",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Warren Buffett Showed That Wealth Propels Philanthropy",
       "summary": "Imagine what would happen if government allowed more wealth creation without excessive taxation.",
       "url": "https://www.wsj.com/opinion/warren-buffett-showed-that-wealth-propels-philanthropy-8640a287?mod=rss_opinion",
@@ -864,11 +1102,11 @@
       ]
     },
     {
-      "id": "kc-star-3412820398341274447",
+      "id": "kc-star-1011666119108040825",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "Xavier Worthy claps back at a former Chiefs receiver who had criticized him - Kansas City Star",
       "summary": "Xavier Worthy claps back at a former Chiefs receiver who had criticized him  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUG0temdfRGJUNG5QbmhFMHdHX250N1B0WmxKNkNvcDNzbTk5NU1xRUZQdk1mNHFOaUNBQ2ZPMVRwRkJsSDktb2U1MzFZTGJwVGdxX0E2Y2Z4X0xNQzEycDd1WllSWmFhU3hxOVlycTNuSkJLYTRNTGRYSGNIVzNtendteUR4ZmxNeC1DZmx1M09vd9IBkgFBVV95cUxPVGhRYmNoVVF6WHU0N0hZWi1nc0NpWGRVOENmSVVaRVZ6UTlDa2Jqd1k3QXVmUjlzR3lhVVNoUWxGSGtaQzVwZXRFcFhobHRUVUpabFBtNVR3WWctOGRwWDViVWMtd3Z0R0ZrYWtrQ250UFFhN1VRYUVScDZXVjZqM3hYcjJXeGNGY0RNQ090dE5VQQ?oc=5",
@@ -881,11 +1119,79 @@
       ]
     },
     {
-      "id": "kc-star-8733390086168350667",
+      "id": "wichita-eagle-7883727657925923604",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Detroit Red Wings place John Gibson on waivers to relieve goalie glut - Wichita Eagle",
+      "summary": "Detroit Red Wings place John Gibson on waivers to relieve goalie glut  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOeld2d0xvU0lFdzBESW43U1VNVDliSWQtV0tjbVB0TkIwZDVRR3d1eWluWHJkV0dySE1FQkVGTjZJS2UxTWNNYjNIOFBKUXFuc1NxQ1NsazZTWjRmaHNWTQ?oc=5",
+      "publishedAt": "2027-01-01T10:29:00-06:00",
+      "displayTime": "10:29 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wichita-eagle-7694206453383866568",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Report: Air Force coach Troy Calhoun agrees to 6-year deal - Wichita Eagle",
+      "summary": "Report: Air Force coach Troy Calhoun agrees to 6-year deal  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CUmtGckIySXBZSGJEaklVQ0hURmVLS2FaZlF1R2E1c2ttVWttUE1CT3d3eXdqdUhBb01mdXNMSlVTU2VITjNsdERkaXJPSzZXUW0wQTFwR2FaakZfejlRMDdhdzlpQmtrcDdz?oc=5",
+      "publishedAt": "2027-01-01T09:53:00-06:00",
+      "displayTime": "9:53 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "kc-star-5734712002980879763",
+      "pubId": "kc-star",
+      "pubName": "KC Star",
+      "section": "Local",
+      "edition": "yesterday",
+      "title": "Olathe School Board member resigns after misdemeanor gun charges - Kansas City Star",
+      "summary": "Olathe School Board member resigns after misdemeanor gun charges  Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQemlpMTFlNnhkcmZ0UWhDdWc0V2lLRms1WXJidXRUZVlrUWxJQWZpdEZzQjhYSGdmZTk0MkdYdlE3Y0puVUtDOEl0WTdjZy1pdU1zOFRCZmE2T3hKZWl1LTZEeGJORXpMMUtQcGx5S3E2QTA3T3lmZnlPT0NFdE5vMW50VWZDbmpXOERDQ0pnWDZvUlpHMmfSAZYBQVVfeXFMT2k4WlU0cWVSSG03SENQVnhicDcyaHA4V2hNeGZPYlZKVTc2TXM3RFVhUUZJUlJ4OEVvT0Q3aGNreGNPaHlDQ0U5VlN1c2dmb0JlNG5rUVBOYTdFOUw5bktLMll2WllKV01DZWNZTTJwdnJwX1E3YlBBRXRFWlJsQVV2Wm1STFF5dXhXOUx2SEhQXzdPeURR?oc=5",
+      "publishedAt": "2027-01-01T09:50:00-06:00",
+      "displayTime": "9:50 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "kc-star"
+      ]
+    },
+    {
+      "id": "wichita-eagle-2646742552811010066",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Lisa Stone, coach with Wisconsin ties, faces life-threatening injuries - Wichita Eagle",
+      "summary": "Lisa Stone, coach with Wisconsin ties, faces life-threatening injuries  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVUEtZWM3NVNRcFBsZVhiTDg3M2k3MTNoZkgteGhFbVdKNWNFVVMzc01pZm5VdEZlVHJfNG0wamw4U0RtcENDemlXaElkTS0xZ0tRVkxUTzhtYTd4SXR1Rw?oc=5",
+      "publishedAt": "2027-01-01T09:00:00-06:00",
+      "displayTime": "9:00 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "kc-star-6260859050603568436",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "How a twist in plans 50 years ago empowered Andy Reid’s journey to NFL coaching - Kansas City Star",
       "summary": "How a twist in plans 50 years ago empowered Andy Reid’s journey to NFL coaching  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWTR2SDZ0RkU2d2ozcjNHX3plY1AwY05ZWV8xMDdFTVhxMzlLVWpGUkppN01kX1p3Y2lWRENNWkF2RjJyd3FGOEJmellRMVhWRGZEOFV1YlpxOFEyTHdJWEVnMTRZLVQyUFR4R1YycVhoajgxM0VvNnBvZDMtY2dZTml6QXRJMlY1NnA0OE9HV0o2d9IBkgFBVV95cUxOQkVzOU40ODA3dVFFSlZMenY1Z2stZTNUNnRPbHFPX29xYUNCdm04bzBqalVYRUROOE8wU1BKY0NOSFZQM21KT09pOWtlZjBBbE55MzYyWk9nMGxDX1FnaWpwbWdBRW9EQUtiWEFCZFl4eW5WMEo1elFlaTRoNkszQlV0TkdmaHJaUHhiZUpmZU9XQQ?oc=5",
@@ -898,11 +1204,11 @@
       ]
     },
     {
-      "id": "kc-star-6157017794397504726",
+      "id": "kc-star-2716547923248191615",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "What’s coming to the Kansas City sports scene in 2027: Chiefs + plenty more - Kansas City Star",
       "summary": "What’s coming to the Kansas City sports scene in 2027: Chiefs + plenty more  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLXlLcEt5NmF1ZERlR1pkQjBYN3k1b1RDVGlKOXh3RHlXQXRFYmxvUzZVQWw0LWtkNmdJS2pYYkhQRTZhbEtYUVVQcC0tSjQxNE4wUHNoR1R5NVlYMUpYTzhxQy1vV3QyaE80Yi1IQnRmRXFkVGhMbmlxaW84c2lNS3h0NFlHN21fV0N6c1dYTdIBjwFBVV95cUxNeFpyUVNzNW9HcWVOZ01FSG03WEQzdkN3bmJZN1VyZWt4QkNnWF9oNktPUW1FanpFT3Ruc3BGOEd2bmI5aHo4X1lBaUQzU3dzcm16Y0Ntd2VzZ25vTWplTjJBbUZqU3FnRWNpYzQ4SHY3LV8wSVFrSnI1VFpEU2g4TlpaRzVKWWdLckpZNTBrQQ?oc=5",
@@ -915,11 +1221,28 @@
       ]
     },
     {
-      "id": "wichita-eagle-1728540081779242817",
+      "id": "kc-star-6060315363457730408",
+      "pubId": "kc-star",
+      "pubName": "KC Star",
+      "section": "Local",
+      "edition": "yesterday",
+      "title": "Shooting early in the morning of New Year’s Day leaves one dead in KCK - Kansas City Star",
+      "summary": "Shooting early in the morning of New Year’s Day leaves one dead in KCK  Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMVXdySU82UlF5eUcwdlhScmdjTm5FTFdxMGtGMENpX1JpTzZkVG1ubjFrWi01Mms0a0hVUGd4TjdqOFBlclZWNTdvQjN3S2JSSG9CVzRjWVRHVUF1NU5SbC04em5JMHdITG1xSV9oS0stV0nSAXNBVV95cUxNa1FaamNPSm5ZYVA0UGNZd3d1M09zYUcwOXF4aEhWeHVnYkt6N01lZmRnLWlJQU5SX3hBcE5iTmpJcHdFQVNaazNXeFIycl9hQXMwVjJSam55SlJ0T1ZRekxueFVaMC1Yd1NocjBKS2xoejhr?oc=5",
+      "publishedAt": "2027-01-01T08:29:34-06:00",
+      "displayTime": "8:29 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "kc-star"
+      ]
+    },
+    {
+      "id": "wichita-eagle-8766605010501581695",
       "pubId": "wichita-eagle",
       "pubName": "Wichita Eagle",
       "section": "Business",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "The long QuikTrip drought for this part of Wichita finally will end Jan. 14 - Wichita Eagle",
       "summary": "The long QuikTrip drought for this part of Wichita finally will end Jan. 14  Wichita Eagle",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjU1c0tHc1FWak1oUzlESVc5cXEtaHJPeEZvSUNDaTlZWDFJT2dPeV9qZVllc2hwLWVINF9EUHF5Y05kUFFIZDZiMEVFajVTYnpiWmcxS0s4MHZrbUJkVnR3R1F2bFR2cmdTZ2ZpM1V5bHBwWGRGcFhZRkozeExsUEQ4YjVXaFJGeG5JMmFqVTNzTU5vZEHSAZYBQVVfeXFMTllLTExqcURoTjVYRmcyYkJLcVlzVWVjUThPRC1Oa01oWVRrSTc4MG9pMkg2ZzdYeG1sc3d0RmdvejZvUWR1TU9GRFQ3VjJSSkpURGR3RElSZGRTVzdoT2pTZVdSUlRwcldJcUdiSkM1eXNyc2RiMmg3TlJJN3dJRHFuTFJHbmdERGNob1V6cmhZUGtYR25n?oc=5",
@@ -932,11 +1255,28 @@
       ]
     },
     {
-      "id": "wsj-4407655186457019741",
+      "id": "wichita-eagle-6003119281981564557",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "K-State Wildcats vs. Baylor Bears: Big 12 basketball game time, TV, odds and pick - Wichita Eagle",
+      "summary": "K-State Wildcats vs. Baylor Bears: Big 12 basketball game time, TV, odds and pick  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHhpUGxlUnVhWDJ6UFlwTklTYjNaVndkVUItMnZtS3MxVU9pQU9fSUJadXFtSGluU2VLQlJlSTlac2NjVDVUcTFhOGQ3cHNGVFFuNEZDbXBob3N5ZkF5Mkw5ZVQwWlFqdG1BamhSZGJrZlFVVFBHWDMxUnl5cjU4QVNhcGR6UdIBhgFBVV95cUxNbkV1bFNGSU1vT2o3REFReEFUbDJuSEEzbXRmTUNVNU5xWXFJWGxxTmxBSGs1SXZ5Z3VNU09OcVdLM0dWbFI3X1UxY3F2VVFudjlwcFVFOHhBaFd1YjY4TmczWlZTRzhDTGtMb2U0TFJyc1B1OWROT1M2YVo0UWh5VFU4bTJhQQ?oc=5",
+      "publishedAt": "2027-01-01T07:00:00-06:00",
+      "displayTime": "7:00 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-7242829488735556837",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "The Wall Street Journal Guide to Theater",
       "summary": "A regularly updated list of the best of what’s on stage.",
       "url": "https://www.wsj.com/articles/the-wall-street-journal-guide-to-theater-airdigital-8fa6c6a9?mod=rss_artsculture",
@@ -949,11 +1289,11 @@
       ]
     },
     {
-      "id": "wsj-371492467442855538",
+      "id": "wsj-3814391810623938614",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
-      "edition": "live",
+      "edition": "yesterday",
       "title": "James Joyce’s ‘The Dead’: A Snowy Search for Consolation",
       "summary": "Published in the 1914 collection ‘Dubliners,’ the story blends anxiety, intensity and stunning lyricism in its account of a wintry holiday gathering.",
       "url": "https://www.wsj.com/arts-culture/books/james-joyces-the-dead-a-snowy-search-for-consolation-d5d48d46?mod=rss_artsculture",
@@ -966,11 +1306,11 @@
       ]
     },
     {
-      "id": "kc-star-7201046351212301311",
+      "id": "kc-star-4090215334453102354",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Chiefs’ Nohl Williams is quietly building an All-Pro case after Pro Bowl snub - Kansas City Star",
       "summary": "Chiefs’ Nohl Williams is quietly building an All-Pro case after Pro Bowl snub  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSzFxS01XejNtNW1uY2kxQzJVaUNDWnl4ZEk4YWYwamdNV2k2OXJWVl8tcmd3OURvVDZmZXl1ckFsU0w2UjhJSXQwQlpUVG1ZRFFseHI4UEJWbUFoMDFMYnRNLWpDOG1OSlpoV1BFWVZvZ2k1NGRDMGR6WkVVT2REUlNrdmLSAYQBQVVfeXFMUEdLcUFWcy1MY2YyY2RTNkF1eUVrRW14bTloaFB6S1VucTEwSVgtZzdJc1pUZXpuOUljRUlweVJTS1ZwTWZENHJ3VmxaQUFabjRKY0hHNXlvWXdQb1RqNlNnaHBDOWZPdGdtTm5NU1JhTHJrM2hiQVJ1dE5ZSjVjbFl4Tzdk?oc=5",
@@ -983,11 +1323,11 @@
       ]
     },
     {
-      "id": "wsj-251448369208518433",
+      "id": "wsj-5639002154870937674",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "This Economist Has a Way to Make Resolutions Stick. It Involves Rolling the Dice.",
       "summary": "Randomization can make New Year’s goals accessible—and enjoyable.",
       "url": "https://www.wsj.com/lifestyle/randomization-resolution-new-years-97ebc64a?mod=rss_Technology",
@@ -1000,11 +1340,28 @@
       ]
     },
     {
-      "id": "kc-star-3546375878906214408",
+      "id": "kc-star-5897239474596314601",
+      "pubId": "kc-star",
+      "pubName": "KC Star",
+      "section": "Local",
+      "edition": "yesterday",
+      "title": "67-year-old pilot killed in Gardner plane crash remembered as an adventurous spirit - Kansas City Star",
+      "summary": "67-year-old pilot killed in Gardner plane crash remembered as an adventurous spirit  Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rdHJQc1NhVjJkalZBVE1yTGJnSG03aEJoSGNlWmliWnBTelpqX0dmT1J5bXVjRlk3dXpwSFEyN2lfQzJ0WnY2a3NJTWZxSXpqeWhxb0ZKbEZUVEQxWnBPYU1EaDNsNFNNUTB30gFrQVVfeXFMT1hNQTgydkx2MFBDSTBrbGVOTTVVWUc3MjRsRmdGMDA2bGwwbVAxcnU4WlFOcWl1QmUxVUJHYXZRZDltZUlYN1V0ZmFxM0tYQUxjaUwwSnRpVHp4NmliRW1qM2h3VHZIUUxzUjQ?oc=5",
+      "publishedAt": "2027-01-01T05:00:00-06:00",
+      "displayTime": "5:00 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "kc-star"
+      ]
+    },
+    {
+      "id": "kc-star-6423946049796174138",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Politics & Government",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "It’s a busy year for Kansas politics. Here’s what to know ahead of 2027 session - Kansas City Star",
       "summary": "It’s a busy year for Kansas politics. Here’s what to know ahead of 2027 session  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMjYwWVZsU29FNGlsc1VKS3JCSV9DSDEyMllGYzBKV3d2Rmt1SW5yQWswa0dKY2w0QUJVajcyWFBPbmlTNHAwQ0xMV3B0WEJaLVdYXzktenk1TzMxQnNNU1dGYmZxQzNoTDNYaF9GMExKdUNiT1RUbERsbHhPQdIBfkFVX3lxTE9jTkJFZWdJbWFlWEFCNmI1c1VhSkNRRGtVTkgwT0hScUY0RzFNTHRBMkRRQnBIZEl4NmVNX3o1WnNyTGo3Y29WRjlkVGlNRjJRaDBDU1Y4M2Qyd19pd1AtcHY4UGJNU1dwVmRUdFBHRTNCXzhpVjE5aEo1V2x4Zw?oc=5",
@@ -1017,11 +1374,11 @@
       ]
     },
     {
-      "id": "wsj-4830434258419595291",
+      "id": "wsj-7163823247760305220",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
       "summary": "In an industry facing static productivity, an aging workforce and the biggest projects ever, autonomous excavators are riding to the rescue.",
       "url": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b?mod=pls_whats_news_us_business_f",
@@ -1034,11 +1391,11 @@
       ]
     },
     {
-      "id": "wsj-2033885804167552322",
+      "id": "wsj-8384541960802366379",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
       "summary": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
       "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
@@ -1051,11 +1408,28 @@
       ]
     },
     {
-      "id": "kc-star-4737897860936783871",
+      "id": "wichita-eagle-8315915278442153694",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Kansas State basketball faces Jerome Tang for first time since messy divorce - Wichita Eagle",
+      "summary": "Kansas State basketball faces Jerome Tang for first time since messy divorce  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55VXZnRHU3UzEtQ1hmci1MUmJ3YWxPandPS01OSnVUYmxIc2VGa0VuaW8tUl9rVHIyX0FpRFBPSFN1V1lBNGdwNVNFc3gtQkhLd2R4OG9QSXJkcUZLbFpjVw?oc=5",
+      "publishedAt": "2027-01-01T04:28:06-06:00",
+      "displayTime": "4:28 AM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "kc-star-6055209241024429237",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Missouri Tigers beat Baylor Bears in wild New Year’s Eve Texas Bowl: report card - Kansas City Star",
       "summary": "Missouri Tigers beat Baylor Bears in wild New Year’s Eve Texas Bowl: report card  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUW1JQTh1Q0kxaS1DYld4cXc0bmQ1aWJXU2NIbjhyQ3F3Qy12Nmkya1R5TmFZWlY3RWhSQXY2OV9DQ0IweDFFWndocW4wbnUxVnFCRkViNHhBbnNtbmY2X25kZVVwb1pteV9SSDNuVFBEZkNUeE53Y0poeGJ4SG1LY1hFUFcwTFVqMFlHZ3JBcTJidDF50gGUAUFVX3lxTE5oZ3hJT3JqbTdVWWNtT0pmamh5M1NVWWFpMzBGMXR1M215TXVNWXlGLVdsSEtwUDBValJPWFZJUU81eTRzYktQblBCNUFEZGptLUh6NXZFekZQOUJpZlF1dHYybnctVktmaGtsTFZEV3l0djFzZXBWaGF3UTFHbE5Pa1lUZVlMeHpZb3RFbm1jNGVzRks?oc=5",
@@ -1068,11 +1442,28 @@
       ]
     },
     {
-      "id": "kc-star-450341995459136434",
+      "id": "wichita-eagle-4278549094573465533",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Wichita State wins a nail-biter over North Texas (Video) - Wichita Eagle",
+      "summary": "Wichita State wins a nail-biter over North Texas (Video)  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Qd0l3R3VXUWhiMERMMHdGaUpSTUZZQVBaNDVKTUxnLUFiS0lpMWIwWDItb3pFV0l0YlBtdEswZkdjajcycFNsTG9vREFFdU9ma3ZsUDl1bVd0WnB4eXFTWlpYbUdBb2dSWUJuQllfOUM3NGlCUlY4M3M2NzZRUQ?oc=5",
+      "publishedAt": "2026-12-31T23:33:13-06:00",
+      "displayTime": "11:33 PM",
+      "displayDate": "Dec 31",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "kc-star-5500936150020651254",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Mizzou coach Drinkwitz blasts college football's calendar (Video) - Kansas City Star",
       "summary": "Mizzou coach Drinkwitz blasts college football's calendar (Video)  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0lTMGZxcUZyTjY4TmNIcUdMQjI0dllKSVE3RXhrcXA1U0R1bG9ZamJqNnNCTTdvWGhxNDVmeFIzbTYtZ0RRY3BDQ0tZeVgzMWVic3BIQlVKMXh4OVZzZ19LUHo3Wm5wbm5ONE1wMXpSd284enhuYmpCYlBtdGZDZzQzdkZnUGJJSVpDLWFfbExxeFoz?oc=5",
@@ -1085,11 +1476,45 @@
       ]
     },
     {
-      "id": "kc-star-3960271666350020488",
+      "id": "wichita-eagle-6960531675881147931",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Famous halftime performer talks about hall of fame nomination (Video) - Wichita Eagle",
+      "summary": "Famous halftime performer talks about hall of fame nomination (Video)  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYk93dzlCNmpDNUdBcm84ZnpnLWUybmtWVFpfb0V2eXZQaUR0RVZtS3ZISFFxZHptc05BRS1SVC1TRmFvUVhkLTBkaGYtcmhBSnZJemJrZVNZaUl6c0x6UA?oc=5",
+      "publishedAt": "2026-12-31T23:27:10-06:00",
+      "displayTime": "11:27 PM",
+      "displayDate": "Dec 31",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wichita-eagle-8573554978226809705",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "A night in the world of Red Panda, basketball’s iconic halftime act - Wichita Eagle",
+      "summary": "A night in the world of Red Panda, basketball’s iconic halftime act  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1VS1Qc0JCeE11ZTg2QU5ESURmLVhSeFB4TzlMWkNXRkJJdVZuRUZyYjVlRVN2MDh3MUFjRDhKbGduQkowUE9xaXd2X191VzJBYmwtQzdLN1lPTlViOHVtODBkSkVXTmxEb0lNUUN3RWQwaWhEckN3MFpXa2lqd9IBfkFVX3lxTE1wMFZhb1NBd3hEWHBBWFJxVTFVZ0VYTmhHSk9yR2gxTEFfdjk4aW1PbWVIY3RpVHVieXo0aE5XUkxzWFFrY1pXaUdOcUJLXy1MSEVuU3ZKMjcxUEJBdFZucGpUcTBuRGVObjF0RUlScWZpZUZqLWFCSXNBd2Zjdw?oc=5",
+      "publishedAt": "2026-12-31T23:02:00-06:00",
+      "displayTime": "11:02 PM",
+      "displayDate": "Dec 31",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "kc-star-4950707260570811808",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Mizzou Tigers hold off Baylor Bears in Texas Bowl marred by late brawl, ejections - Kansas City Star",
       "summary": "Mizzou Tigers hold off Baylor Bears in Texas Bowl marred by late brawl, ejections  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUnprbDhidi1ESVpxVjdNRS10NWY2NzZ1TTVJaG9ldXUzYjZXUjhYMy0yNU5Qc1RYLWR5SVB4aE5PYmhoendQU1I0VFZPUlRYaXJDM3dkd2E5VXBJam44cmwyYy12a0ZHb1NZQXpweUZMcGhPVGdleGhpeVZsRm1NcGF2d0xxX2pTelN5TG9xWlF2Qm9Q0gGUAUFVX3lxTE5OZml5WWxLdUxYRWtFWHF5N2E4Xy12UG9CMmUyS2NGWWRqQWlPUGR6R045TEVrdEMyUENENlF4YkJ2SVFfYU5ZanlXZ1VzSnJsRVM0WXhIMVB3eGdBVDFZeFF0dzRKd0VZY05YNXBSek9jTHRhSURPbTU3ZnE1NHVhZmpRcnB3ZUx5RXk0YTNZU3pHbFA?oc=5",
@@ -1102,11 +1527,11 @@
       ]
     },
     {
-      "id": "kc-star-5854044583563213113",
+      "id": "kc-star-7524844993134947947",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Photos from the Mizzou Tigers’ Texas Bowl victory over Baylor Bears in Houston - Kansas City Star",
       "summary": "Photos from the Mizzou Tigers’ Texas Bowl victory over Baylor Bears in Houston  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWpFaUgyWWlMOHJqUGJhVURHcnAtTnp1Umxxak84MWlmU3FuS0ZaZFZ3VExuaVFSb1gtN2RqM3Z3dV9KWW16X1FtbGRBUzh1MGFGR1VwSmRVanVYbEw3ampxcWhtRzRGc0tfbEhGa0pIUmtWeFVXRHViSzhkU0tLcjhXRi1kUURrUE5vNXpDenNTeXZC0gGUAUFVX3lxTE5zVzdUcnMxdjBIbkFmMDF1UUk1S2R6ZDFSRS1SNEdzV0NVYUttUkduQUJPMktRYTV6RV9waVZJTExFcERFcmY1MkJkTVlsYkliQV9pUE02dEhGUjAxTlVxWkFjWkpIU1czTkEtM3Zzb3RSWWRnZnRNaEt2d3B6VTFLdkduMFpjUE43NVBWV1RRc2dUcDE?oc=5",
@@ -1119,11 +1544,28 @@
       ]
     },
     {
-      "id": "kc-star-1916238100374274456",
+      "id": "wichita-eagle-8559248810906542141",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "3 takeaways as Wichita State survives North Texas in Will Berg’s return - Wichita Eagle",
+      "summary": "3 takeaways as Wichita State survives North Texas in Will Berg’s return  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pVktXcld0TUk5Q2xNYVhqS3ZaQWFmaG5Vd2x2X2UwTmRBY3JkZmhDWmVPNlZPZk94ZWRiSnVYWGZGd0dfWFlkaE5DUWJNc1VlUGdsZTRIRlZTWTJWUWo1UVZlU1V1dExZNEMtdmxDZFdOWmloclNoVFBjM1lzZ9IBfkFVX3lxTE9rMFZWMTZkSkFpREdYZUJ0bnE1U2MtUVBkdkFGTkE2QTJENFZDczJDWi1ZQWxLZ2J5Ty1zeFl6RjJ4bjFCX2ZiSjQtQWc2YWVqbmNtcnNkVmh0Xy1PU01TajlTVGdHeDFDa0lRYXpiQ0ZObEFIXzg2T1NHNVludw?oc=5",
+      "publishedAt": "2026-12-31T21:44:00-06:00",
+      "displayTime": "9:44 PM",
+      "displayDate": "Dec 31",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "kc-star-7327799497628862628",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "QB Chance Thomas officially joins KU Jayhawks’ 2027 roster after finalizing deal - Kansas City Star",
       "summary": "QB Chance Thomas officially joins KU Jayhawks’ 2027 roster after finalizing deal  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDdkQzE4MmQydWp0b0JtRmtRYk53b0tiaUNMMGdKeEVicFB3NElwRWhMWEdjNGhrTmNtaHU0SnFLWjMtQ0p2UGh0Z3M5c1RBcWtqVEFreXhuSHlvRVRVUURzeWo1bUUyNk9EdTlTdnNtTm5QQXdfd3g5NDZNWEZBMHhaTVhGd1lwZVo3MTR6Vm9PVlVmX2fSAZYBQVVfeXFMTzJzUjhBUjVQbHRwQlgxQzIwN2tMblZHYjdqbkR6VU85MWtRcExmLXE1OTQtX0hsUEJlLXpmbEFSZVVWRHJvVkhUSjNIdXowRno0eHNTZEZ1Z2NDdTBBOUhLSjJSNm5raXA1UHkzZGRkYXpHUTZjYzZ0Y2l5UEFhQUJycUFDVWNDMVhZaTFkaDVjYmZ5cXB3?oc=5",
@@ -1136,11 +1578,11 @@
       ]
     },
     {
-      "id": "wsj-7799378570568926897",
+      "id": "wsj-1603617034378969510",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
       "summary": "Five years in, the country’s property slump has left deep scars on the economy.",
       "url": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
@@ -1153,11 +1595,11 @@
       ]
     },
     {
-      "id": "kc-star-7147337120117205715",
+      "id": "kc-star-6125898023281309441",
       "pubId": "kc-star",
       "pubName": "KC Star",
       "section": "Chiefs & Sports",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Will they or won’t they play vs. KU? Politicians seek eligibility for WVU duo - Kansas City Star",
       "summary": "Will they or won’t they play vs. KU? Politicians seek eligibility for WVU duo  Kansas City Star",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHFJVDJyRi1fYTZqT2RuaDhrQUxyd3ljZ19sX0Q5OTJfTWlpTXVBeUV3TXltZTJpMVBWNUs5WFJfZjZDVWZXN09rakJSX204b1RVSUFyRm83SU56U1NvVjlzTW45UTBXdDBNZjJybnVxNkMxMGtXOXFmaWowbk9mX3BCR0x4dTQ3cXBZbVowX190LUdJamfSAZYBQVVfeXFMTkFtdVpMekdtYnpfSWJGclV5UHl2LUh6d2t4YXlIUmEwYlBEb1VxMk5MdTlPTE9tT1JHN3dfY1hCRWtJVVlpTnduZXZ5cjZWamloT012eGtIaGpvVVk3czR5LWdYNldZZl9xWnlOeDBOaTMya2ZfbFBoVFBGZUJ0bWZXQXZEOGppbTNTUTJoTG0xMExmb293?oc=5",
@@ -1170,11 +1612,28 @@
       ]
     },
     {
-      "id": "wsj-3930053264259706387",
+      "id": "wichita-eagle-4970523232698803675",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Donovan Mitchell, Cavaliers add to Clippers' road woes - Wichita Eagle",
+      "summary": "Donovan Mitchell, Cavaliers add to Clippers' road woes  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZX1p0OXNKajF6aHRRdTVvWmRfcWxPNjlKeDNsY25qeG1vb3kwTl85bC1LUlhwZFh6VVNmVlkydGU5TEQwVm81eHU2WURORWVrUG5RdTVLXzk2RE85OHVlMm9qTFd3QQ?oc=5",
+      "publishedAt": "2026-12-31T20:34:00-06:00",
+      "displayTime": "8:34 PM",
+      "displayDate": "Dec 31",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-5992997255071157337",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "The Bar for American Military Intervention Has Been Slipping for Decades",
       "summary": "Legal experts say the Cuba strike flouts even the loose standards used by past presidents to justify interventions without congressional approval.",
       "url": "https://www.wsj.com/politics/national-security/cuba-strike-trump-war-powers-c5966cea?mod=rss_worldnews",
@@ -1187,11 +1646,11 @@
       ]
     },
     {
-      "id": "wsj-2057727270698572136",
+      "id": "wsj-1355747736750293578",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
       "summary": "Nearly 1 in 10 Medicaid patients getting autism treatment in the U.S. are in Miami-Dade County. Fraud and “babysitting” contribute to “total anomaly.”",
       "url": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c?mod=rss_usnews",
@@ -1204,11 +1663,11 @@
       ]
     },
     {
-      "id": "wsj-3687028912108739821",
+      "id": "wsj-2905205835172112532",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "The Trump administration’s attack on Cuba has lowered the bar for military intervention and set up a fight with the incoming Congress over war-making powers",
       "summary": "Legal experts say the Cuba strike flouts even the loose standards used by past presidents to justify interventions without congressional approval.",
       "url": "https://www.wsj.com/politics/national-security/cuba-strike-trump-war-powers-c5966cea?mod=rss_socialpoliticsfeed",
@@ -1221,11 +1680,11 @@
       ]
     },
     {
-      "id": "wsj-5681733400423898637",
+      "id": "wsj-1452537287469772432",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "They Got Hooked on Farming in Videogames. Now They’re Trying to Do It for Real.",
       "summary": "Super-realistic games have budding agriculture enthusiasts thinking they can do it for a living. ‘Good luck,’ say actual farmers.",
       "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474?mod=pls_whats_news_us_business_f",
@@ -1238,11 +1697,11 @@
       ]
     },
     {
-      "id": "wsj-8025058435843106139",
+      "id": "wsj-490836549768287917",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
       "summary": "Decades of efficiency gains have cushioned companies and consumers from history’s biggest oil shock.",
       "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=pls_whats_news_us_business_f",
@@ -1255,11 +1714,11 @@
       ]
     },
     {
-      "id": "wsj-5649680384117539390",
+      "id": "wsj-4884333295554110037",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
       "summary": "",
       "url": "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews",
@@ -1272,11 +1731,28 @@
       ]
     },
     {
-      "id": "wsj-4770061189169734962",
+      "id": "wichita-eagle-140095862624736755",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Texas QB Arch Manning focused on Rose Bowl amid uncertainty over future - Wichita Eagle",
+      "summary": "Texas QB Arch Manning focused on Rose Bowl amid uncertainty over future  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qakZqNDlnc2QtM0VBbGlnU0FIWXJaOWZySDFLbTVhb1p1NFVMbjZkZzh1RE0ydV9oaVItTmQyZVFFWWFRYzdLSFJWZGhENHFvR1J0TmQxekJYaGxaMG1QcGNPQUxQbTN2QnJz?oc=5",
+      "publishedAt": "2026-12-31T19:35:00-06:00",
+      "displayTime": "7:35 PM",
+      "displayDate": "Dec 31",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-7150570979066606036",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
       "summary": "The war’s sprawling no man’s land has transformed battlefield medicine, with medics using drones and phones to carry out procedures remotely.",
       "url": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8?mod=rss_worldnews",
@@ -1289,11 +1765,11 @@
       ]
     },
     {
-      "id": "wsj-1336871073660183970",
+      "id": "wsj-1645255635160587812",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "How Warren Buffett Learned to Face Death in His Final Years",
       "summary": "“It was a life lesson,” says a close friend, who was comforted by the famed investor’s evolution.",
       "url": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d?mod=pls_whats_news_us_business_f",
@@ -1306,11 +1782,28 @@
       ]
     },
     {
-      "id": "wsj-1775159874376138378",
+      "id": "wichita-eagle-6135544369118148967",
+      "pubId": "wichita-eagle",
+      "pubName": "Wichita Eagle",
+      "section": "Sports",
+      "edition": "yesterday",
+      "title": "Creighton outshoots Marquette for latest Big East home win - Wichita Eagle",
+      "summary": "Creighton outshoots Marquette for latest Big East home win  Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MQngxM0pLSFZBQ0FxcXpJeDVVOGtYa3RVOTRRYkpXMzViV3BVaGZJQmpiTEV3dW1UN20takhWWnVrRk1KdzRTSFdFREhOUTREdVNUY3pGYjN4QXFFUkhPdjB1UW9zV0p4djhJ?oc=5",
+      "publishedAt": "2026-12-31T18:43:00-06:00",
+      "displayTime": "6:43 PM",
+      "displayDate": "Dec 31",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wichita-eagle"
+      ]
+    },
+    {
+      "id": "wsj-3763027825960378502",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "WSJ Dollar Index Rises 5.50% This Year to 101.20",
       "summary": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days.",
       "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
@@ -1323,11 +1816,11 @@
       ]
     },
     {
-      "id": "wsj-4650111785970738164",
+      "id": "wsj-5211566924499721120",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
       "summary": "A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.",
       "url": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews",
@@ -1340,11 +1833,11 @@
       ]
     },
     {
-      "id": "wsj-4271345897762549946",
+      "id": "wsj-9144971872074575723",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "The Unexpected Pleasures of a Terrible Hangover",
       "summary": "Why the physical pain and emotional reckoning of the morning after offer a rare, brutally honest window into who we really are.",
       "url": "https://www.wsj.com/lifestyle/new-years-hangover-pleasure-5b3111b9?mod=rss_lifestyle",
@@ -1357,11 +1850,11 @@
       ]
     },
     {
-      "id": "wsj-780771689002125709",
+      "id": "wsj-4929510026415172779",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Opinion | Another Wild Week in AI",
       "summary": "‘Humans are so stupid,’ says a Meta executive. Let’s stop this runaway train and prove him wrong.",
       "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06?mod=rss_Technology",
@@ -1374,11 +1867,11 @@
       ]
     },
     {
-      "id": "wsj-7342990613335747975",
+      "id": "wsj-1673646540411177867",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Another Wild Week in AI",
       "summary": "‘Humans are so stupid,’ says a Meta executive. Let’s stop this runaway train and prove him wrong.",
       "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06?mod=rss_opinion",
@@ -1391,11 +1884,11 @@
       ]
     },
     {
-      "id": "wsj-3169033637614683202",
+      "id": "wsj-8303784914783909915",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Departing Rep. Nancy Mace (R., S.C.) claimed more than $11,000 in excess housing reimbursements, likely violating congressional rules, a House Ethics Committee staff report found",
       "summary": "The House Ethics Committee said the departing congresswoman should repay $11,000 to the Treasury.",
       "url": "https://www.wsj.com/politics/policy/report-finds-rep-nancy-mace-misused-housing-reimbursement-program-4141b218?mod=rss_socialpoliticsfeed",
@@ -1408,11 +1901,11 @@
       ]
     },
     {
-      "id": "wsj-386265746292096460",
+      "id": "wsj-8155466906209490190",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
       "summary": "A federal judge declined requests from the three companies to block portions of the law that would block social-media platforms from showing “addictive features” to users under the age of 16.",
       "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_usnews",
@@ -1425,11 +1918,11 @@
       ]
     },
     {
-      "id": "wsj-6063265042666963259",
+      "id": "wsj-13409161725464599",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Trump Plays With Fire on Taiwan",
       "summary": "His recent comments suggest he is changing U.S. policy to favor China.",
       "url": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_opinion",
@@ -1442,11 +1935,11 @@
       ]
     },
     {
-      "id": "wsj-3191954614854910844",
+      "id": "wsj-3775936591464850743",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Why Colombia Sees Cuba Clearly",
       "summary": "Terrorists allied with Havana killed the ambassador’s father.",
       "url": "https://www.wsj.com/opinion/colombia-u-n-ambassador-mauricio-gaona-cuba-7c9c0a83?mod=rss_opinion",
@@ -1459,11 +1952,11 @@
       ]
     },
     {
-      "id": "wsj-6731315706468289464",
+      "id": "wsj-8848661081743617284",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Socialist Surprise of the Year",
       "summary": "New York Mayor Mamdani’s administration backs Uber’s lawsuit against the plaintiff bar for fraudulent lawsuits.",
       "url": "https://www.wsj.com/opinion/zohran-mamdani-rico-lawsuit-uber-new-york-63cf1190?mod=rss_opinion",
@@ -1476,1819 +1969,17 @@
       ]
     },
     {
-      "id": "wsj-8960781288402052812",
+      "id": "wsj-3686612423855626399",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
-      "edition": "today",
+      "edition": "yesterday",
       "title": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
       "summary": "In his annual year-end report, John Roberts lamented the rise in threats against judges.",
       "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453?mod=rss_usnews",
       "publishedAt": "2026-12-31T17:00:00-06:00",
       "displayTime": "5:00 PM",
       "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7103541683303002248",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "What to Watch: The 12 Best Movies and TV Shows of December",
-      "summary": "Andrew Garfield plays OpenAI CEO Sam Altman, Pedro Pascal stars in ‘Behemoth!’ as a cellist in crisis, documentaries offer portraits of Gene Wilder and a behind-the-scenes civil-rights hero, and much, much more.",
-      "url": "https://www.wsj.com/arts-culture/film/what-to-watch-the-12-best-movies-and-tv-shows-of-december-e06fc434?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T16:49:00-06:00",
-      "displayTime": "4:49 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-2604942539704066490",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "‘8 Months’ Review: A Sophisticated Swedish Thriller on MHz Choice",
-      "summary": "This six-episode series unfolds a grippingly twisty story of political intrigue amid contemporary conflicts pertaining to NATO, Putin and more.",
-      "url": "https://www.wsj.com/arts-culture/television/8-months-review-a-sophisticated-swedish-thriller-on-mhz-choice-67def14a?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T16:46:00-06:00",
-      "displayTime": "4:46 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-1146334256013676768",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-      "summary": "The world outdid itself, again, with triumph and tragedy. Here’s a timeline of some of the most important news stories, including some of the year’s best photos.",
-      "url": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T16:28:00-06:00",
-      "displayTime": "4:28 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7756470178831829974",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Politics",
-      "edition": "yesterday",
-      "title": "President Trump said that EPA Administrator Lee Zeldin will become acting U.S. ambassador to the United Nations",
-      "summary": "The EPA administrator will take over from Mike Waltz who was appointed as the White House press secretary.",
-      "url": "https://www.wsj.com/politics/policy/trump-appoints-lee-zeldin-as-acting-u-n-ambassador-35c256e0?mod=rss_socialpoliticsfeed",
-      "publishedAt": "2026-12-31T16:26:00-06:00",
-      "displayTime": "4:26 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-8258563733034683471",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Real Estate",
-      "edition": "yesterday",
-      "title": "Former Reformation CEO’s West Village Townhouse Fetches $60 Million",
-      "summary": "Yael Aflalo, who bought the home for $31 million in 2020, sold the property in an off-market deal amid a string of high-end townhouse trades in downtown New York.",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/former-reformation-ceos-west-village-townhouse-fetches-60-million-952ba7f9?mod=LatestNewsRealEstate",
-      "publishedAt": "2026-12-31T16:26:00-06:00",
-      "displayTime": "4:26 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7343128328503378446",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
-      "summary": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.",
-      "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T16:14:00-06:00",
-      "displayTime": "4:14 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wichita-eagle-8053709834026909925",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Here’s where to call on New Year’s Eve if you have complaints about fireworks, noise - Wichita Eagle",
-      "summary": "Here’s where to call on New Year’s Eve if you have complaints about fireworks, noise  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5USkJNMklWTS1ReldoaVpkOUtvVmxlaUV3THQ2dEZEd1dmUVNHaGtoNEt5TV92M3dqTzVKY2pVZ2lhbnA3dXY5V2ZlTTdYS3FNczFNRWJ6TEM2X0FxYTRqelpnWVdjUdIBZkFVX3lxTFBGd0Fwb0JsMEFobTM4S3NDUXZqRTVMQzRpZXJRY0hiU2Q5bDQ2d2hkTnpRZkpQVU9qMmpITU42NXh1dm5Xd1pyZ2Y5UnZGNjRjaFNfdUdITk1wd09WLVNHeTJiUGR6UQ?oc=5",
-      "publishedAt": "2026-12-31T16:05:34-06:00",
-      "displayTime": "4:05 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-2256515885359983686",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
-      "summary": "Oil’s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% lower than its October high.",
-      "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T16:04:00-06:00",
-      "displayTime": "4:04 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-663008066908764928",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "summary": "Gain insight on NRG, Pacific Gas and Electric and more in the latest Market Talks covering energy and Utilities.",
-      "url": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T15:56:00-06:00",
-      "displayTime": "3:56 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-6251620178520023032",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "National ice cream brand says a Kansas City location is ‘coming soon’ - Kansas City Star",
-      "summary": "National ice cream brand says a Kansas City location is ‘coming soon’  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0tXNFBtZG5CZW41WTdISXVWQUVFZzF6Vk1RSGVvZkRLZ2pqMjdab2QzamY0V0taV1k0aVZPTGoyOHlEYnJnRXlxRWVWNjVhWjVMS3U3dlV2SXUyb3otUElIUHJPNkkzZlllQVFfMEkzRXhvZUlFMW5mMGJzdTBqZlZGOUpKVlnSAYcBQVVfeXFMTmlxQWs4WG1OTTl1LTBZM3dfRHNEbm5LRHJHaGFnVVhKNDRTQjNKUUtnRXBFXzZFVXR6R1JsdDdqenh4Q0phZXlUdGlaWGtSWFh6MklfY3dZMmd4b0MwOXoyMDhFeHhvaXRhdWZtMVI5VU9IQmkwQ1FEUkdmUzIxMzcyX1JPMUJN?oc=5",
-      "publishedAt": "2026-12-31T15:55:00-06:00",
-      "displayTime": "3:55 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-4434053912448823849",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "summary": "Find insight on Reddit, tech stocks and more in the latest Market Talks covering technology, media and telecom.",
-      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-e7ef4ce0?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T15:54:00-06:00",
-      "displayTime": "3:54 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wichita-eagle-5987852439411560718",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Wesley Healthcare, Blue Cross reach last-minute deal for coverage - Wichita Eagle",
-      "summary": "Wesley Healthcare, Blue Cross reach last-minute deal for coverage  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BTmx1OXYxQ1piQXEweGJnbFVjSjdRbTdZdUJibl90VVNKeHRld1Vqa3dFYzhuX0xXelhWUnhkb3NRd3RxZXFHeFpwMHdLZldTZk1pSHZpTDJ6VVp4TFkxeW5FU2JBTWZUOEpmYUdFdUo2WG5hUm5jdWpn0gF6QVVfeXFMTmIyU2JyRW4zcTZFU3F3cV9XdGV6c0RCc25JbE5WTVNfdE9Pd3NmVWZpcWREcEtwOENWY2VhelpYNEp4RFo4cko4NDhIMVhEdzZ2UENHUWVYbC1TeURaTE5YQ3lfZi0tc0VwT3lBVHJyWmw3M2xFNFdiOXc?oc=5",
-      "publishedAt": "2026-12-31T15:53:00-06:00",
-      "displayTime": "3:53 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-5342077328834730271",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "What awaits Sporting KC & Current in 2027? Both teams must bolster their attack - Kansas City Star",
-      "summary": "What awaits Sporting KC & Current in 2027? Both teams must bolster their attack  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RM09UeFVPNzJ6NlhlNldUa1d1QnNxZnE4Wnc2M2cyM2ZkUnNqZ0EteDlES29ib1h6ZFhuZXlzLWNPYkUwRHJYWG9OdDBCdGExYmQ4R1VCa0NnUWcxWXVlMUZHUF93QdIBZkFVX3lxTE1fTThZOUVWVFprQTZibXlDWUEtT05TbjVENkVzVHFtblpPT2Mwd05fbHE4YnQtUmd6WGd6UVEzbUdUSFkyVXk2bi1XWU1Gek9vWXVaTnhhTmN4dzJ4UHlRWnRuU0gyZw?oc=5",
-      "publishedAt": "2026-12-31T15:34:00-06:00",
-      "displayTime": "3:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-2855252394796203732",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-      "summary": "U.S. stocks fell on the final day of the year after news of potential new strikes on Iran pushed up oil prices and heightened concerns about more interest-rate hikes.",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T15:26:00-06:00",
-      "displayTime": "3:26 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-6275609562483862432",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
-      "summary": "Watch WSJ’s exclusive look inside how New York is overhauling America’s busiest international gateway with private money for new Terminals 1 and 6.",
-      "url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T15:09:00-06:00",
-      "displayTime": "3:09 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-4717581136031934310",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "De Soto rejects proposed data center ban over ‘fatal errors’ in resident petition - Kansas City Star",
-      "summary": "De Soto rejects proposed data center ban over ‘fatal errors’ in resident petition  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ScUNBWkpVZGFGWU9rdjFPMVJUWG9SS3phTldFZmllMGhMSjRnQkF4TG1ucGYxYnRTTU8wQkYzQWEtTzl2c2xmTnY4N1B5aDd4WWREdUJUZldzMGo4SW4tamg2dkNpZDFibW8tY0FhRm0teS1qYjFVSElaWktPaGvSAX9BVV95cUxPbkdsRUhEenlHM2dJUW1PeE9BR0w0ZlIyeE12T2J3dVNKaDQ4Q05pY1BmWkozYUx1RUxIOWg4UXFIbkVQUE9CaE9GdWRlaXhXa0VDeGE1WXNrbWhsQ1U0cjNRcGw0ZjRYTmZjenV1YzFzYzNuLUtWMFV4SGVCWjA4?oc=5",
-      "publishedAt": "2026-12-31T15:07:04-06:00",
-      "displayTime": "3:07 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-1000304116727503095",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
-      "summary": "Oil futures settled sharply higher on reports that President Trump is considering a renewal of strikes against Iran.",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T14:58:00-06:00",
-      "displayTime": "2:58 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-1206400340598176447",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "When It Comes to the Economy, 2026 Wasn’t as Bad as You Think",
-      "summary": "Plus, Trump considers new Iran strikes, and an alleged North Korean scammer is arrested.",
-      "url": "https://www.wsj.com/world/asia/when-it-comes-to-the-economy-2026-wasnt-as-bad-as-you-think-67158dd4?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T14:55:00-06:00",
-      "displayTime": "2:55 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5295427284171477059",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand",
-      "summary": "U.S. natural-gas futures settled lower to close out the year with a 27% loss as a mild start to the winter has kept a lid on heating demand, limiting typical seasonal withdrawals from storage.",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T14:53:00-06:00",
-      "displayTime": "2:53 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-3341075452516816414",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Xavier Worthy among 4 Chiefs listed as out for Saturday’s game at L.A. Chargers - Kansas City Star",
-      "summary": "Xavier Worthy among 4 Chiefs listed as out for Saturday’s game at L.A. Chargers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUxRTTczNVNLTXloeFZkZFVHQkFsM2toTGQyRW4tWnl1dkRZMEdsVVlVQ29FWmx4MkstQVZBNndNY2pkZjF2ckt6b3Q5cndmOXhQZlI1NkZtR2o3XzVjbUtzUDk1X0xNel85a2hDM3g5Q3VZb0lmRHhYd0luOEU2VzlhT0_SAYQBQVVfeXFMTlZhbHJzclNDaFV0VUo2cVhOQjBRRjJpbTFKQzlQWG9IZnZfUGRqQW5LQVdrbHFqa2YwNW03cnJTa3JJMWZnWHIxUm5mbDJnWFdLM2hRSDdHMlN5RFhzekNXaUUwaDMzcmVJcUtETzJEbVpobzNNeFdBc3JSV0djOUZRcWNC?oc=5",
-      "publishedAt": "2026-12-31T14:46:19-06:00",
-      "displayTime": "2:46 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-5128131191954725594",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
-      "summary": "Oil prices rallied following reports that President Trump is considering new strikes against Iran, adding risk premium to prices that have been declining on expectations of a global oversupply.",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T14:42:00-06:00",
-      "displayTime": "2:42 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-4932896911504166170",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Politics & Government",
-      "edition": "yesterday",
-      "title": "New Year, new laws: here are some of the laws that take effect in Missouri on Jan. 1 - Kansas City Star",
-      "summary": "New Year, new laws: here are some of the laws that take effect in Missouri on Jan. 1  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCSlhKX2xYNGdjdmhtNFFaYlFmMmw2SkxoNEIzLTEySUJBVXlTRzlla25ScVJJQjVmUEpWTlMyTHFMQVpLUXJUQTJYRDU4bDY3QmtjX1AwRzY3YkZEeGFubm5kUVlOWUloQWJIOVRzRmY2dFc2cFRNb2E1VHBBZ9IBfkFVX3lxTFBSdUVXVmp2dlhKeEVWOUFKNmo2OW1YZVJZYzMtaElmcDFFYWVBbWFERk9MY214YzFFZzhVaWxzUENSVVZnQkthdVk2VUF6Y0l3d0NPQm0xX0R6MjViMzhXYjR5eEU1NUxDMU9SWXVMRXU5dFVSVXVSRzhlaUpxUQ?oc=5",
-      "publishedAt": "2026-12-31T14:27:00-06:00",
-      "displayTime": "2:27 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-8329801387629864004",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
-      "summary": "U.S. Treasury yields jumped after news that President Trump was weighing a fresh round of strikes on Iran. The 10-year yield ended the year above 5% for the first time since 2001.",
-      "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T14:19:00-06:00",
-      "displayTime": "2:19 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-1441783774139990249",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-      "summary": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
-      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T14:09:00-06:00",
-      "displayTime": "2:09 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7909110669676394635",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "‘The Rockford Files’ Review: A Private Eye’s New Guise on NBC",
-      "summary": "David Boreanaz plays a schlubby Los Angeles detective in this reboot of the beloved James Garner series of the 1970s.",
-      "url": "https://www.wsj.com/arts-culture/television/the-rockford-files-review-a-private-eyes-new-guise-on-nbc-af50466b?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T14:03:00-06:00",
-      "displayTime": "2:03 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-1360618841558965283",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Popular Kansas City restaurant closes ‘until further notice’ after flooding - Kansas City Star",
-      "summary": "Popular Kansas City restaurant closes ‘until further notice’ after flooding  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEZ3WmtZNHU5VDNxQ043eDhxLVdrdzR2c0R1Zm1WWUE2VFNPLXRNaUs3UmcwZS1rdTdEcWtRMzdBLVJ5bnY4QjA1Y05tSHNSNWZEQV81emxkNUF6MkxOamZPN1JLZzhsMXhfM3dNbFg2Z3RqUkNzYmVjc05uQ2UyTlE3Rk9mYkXSAYcBQVVfeXFMTlF0NjJHb2lyMHRVcTB6WDB2ejFVWW16enA0ZTJXbmxXYWFPcTdFYXVycDUxaGoxLWZQelBLejUtUGc2TjRhaGFBeG1uUG9QdFlzYkNfTWgzQkJzM3Z2d0RrS0UxcUN2YVc2dmV2bGZrdEpLTFh1N3RDcjUwa1JzMW96TWd5NXpv?oc=5",
-      "publishedAt": "2026-12-31T14:03:00-06:00",
-      "displayTime": "2:03 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-4623461994598941033",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Copper Jumps After U.S. Imposes New Tariff",
-      "summary": "Copper prices soared after the U.S. imposed a surprise 15% tariff on imports of the refined metal, triggering record intraday gains on renewed fears of a global supply squeeze.",
-      "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T14:02:00-06:00",
-      "displayTime": "2:02 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7438893478312640444",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "Underrated and Overlooked: 10 Hidden-Gem Movies of 2026",
-      "summary": "Our critic highlights movies of the year that shouldn’t be forgotten amid bigger blockbusters and awards-season hype.",
-      "url": "https://www.wsj.com/arts-culture/film/underrated-and-overlooked-10-hidden-gem-movies-of-2026-68db2304?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T13:55:00-06:00",
-      "displayTime": "1:55 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-5493345063623127373",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Johnson County barbecue restaurant has opened, with lines out door - Kansas City Star",
-      "summary": "Johnson County barbecue restaurant has opened, with lines out door  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU3QyVE5RWDdpbkhKOGdhQklmRW81M25iQUp2ZWxPam9XcU1mdjZncGxVNXNwZ2VYSF93Z2pBbzNUbkRHM3dkeUFfcDgwWDU4U3RzTHg1Smw0ZHhXbjMyQkJJYUhmQlg1b3NHcGhac0h6WUJwcUZ3akVUQ1FUSlh4akxYa1RpdFnSAYcBQVVfeXFMUE9EQW1QVU1SRW0yZHdDSmt3YTdmODFlS01QUTRLSDAxeVVDbVZaLVExdFFiTGpvMGUzWExyc0U3TV9uazBWNEV4c0o5Szl2V3FNaTJFUTVSa0lEemNYRHg0QkdtTGFTMWJZbkl4eVVWM28xVTlvUTRBbHZERlUyOTZhR0tEbGFV?oc=5",
-      "publishedAt": "2026-12-31T13:43:07-06:00",
-      "displayTime": "1:43 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-196159306452580430",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "Afghanistan’s Opium Business Is Back and Spreading Beyond Its Borders",
-      "summary": "Despite Taliban efforts to ban poppies, farmers are spreading the crop to neighboring Iran and Pakistan.",
-      "url": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T13:25:00-06:00",
-      "displayTime": "1:25 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7039527693372947230",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Gold and Silver Suffer Worst Years on Record",
-      "summary": "Gold and silver rose on the day, but suffered some of their worst years on record.",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T13:20:00-06:00",
-      "displayTime": "1:20 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-2445090253201806549",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Bitcoin Pares Gains From Year-End Quantum Rally",
-      "summary": "The bellwether cryptocurrency was 0.6% higher at $49,109 in afternoon trading, backing off of a rally that topped out over $51,000 overnight into morning trade.",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T13:17:00-06:00",
-      "displayTime": "1:17 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5643709900224248811",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
-      "summary": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
-      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T13:00:00-06:00",
-      "displayTime": "1:00 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-6424991039087999366",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "14 Books to Read: The Best Reviews of December",
-      "summary": "The story behind the story of Aladdin, the life of a Chicago Blues legend, Agatha Christie’s real-life disappearance and more.",
-      "url": "https://www.wsj.com/arts-culture/books/14-books-to-read-the-best-reviews-of-december-8a9fde96?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T12:38:00-06:00",
-      "displayTime": "12:38 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-2945154799032802955",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers",
-      "summary": "Card data and school network requests show how teens are flocking to sportsbooks and prediction markets.",
-      "url": "https://www.wsj.com/business/media/how-betting-apps-have-hooked-a-new-generation-of-teenage-gamblers-7578910d?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T12:36:00-06:00",
-      "displayTime": "12:36 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-8217244555545261845",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Opinion",
-      "edition": "yesterday",
-      "title": "Steve Scalise’s Reflections for a GOP Minority",
-      "summary": "The first Trump term taught him to make the most of a majority while his party had it. Under Biden, he learned to prepare for the next shot.",
-      "url": "https://www.wsj.com/opinion/steve-scalises-reflections-for-a-gop-minority-bc19fdbb?mod=rss_opinion",
-      "publishedAt": "2026-12-31T12:35:00-06:00",
-      "displayTime": "12:35 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5763569468959592273",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Opinion | What to Watch Out for in 2027",
-      "summary": "The AI boom, a French election and other known unknowns.",
-      "url": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T12:34:00-06:00",
-      "displayTime": "12:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7934917097760399655",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Opinion",
-      "edition": "yesterday",
-      "title": "How Jihadists Understand the Quran",
-      "summary": "The men who murdered churchgoers in Mozambique weren’t ‘extremists.’ They were literalists.",
-      "url": "https://www.wsj.com/opinion/how-jihadists-misuse-the-quran-to-justify-killing-0133a075?mod=rss_opinion",
-      "publishedAt": "2026-12-31T12:34:00-06:00",
-      "displayTime": "12:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-1789003357910683773",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Opinion",
-      "edition": "yesterday",
-      "title": "What to Watch Out for in 2027",
-      "summary": "The AI boom, a French election and other known unknowns.",
-      "url": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719?mod=rss_opinion",
-      "publishedAt": "2026-12-31T12:34:00-06:00",
-      "displayTime": "12:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-229655218157428070",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Lifestyle",
-      "edition": "yesterday",
-      "title": "Opinion | How Jihadists Understand the Quran",
-      "summary": "The men who murdered churchgoers in Mozambique weren’t ‘extremists.’ They were literalists.",
-      "url": "https://www.wsj.com/opinion/how-jihadists-misuse-the-quran-to-justify-killing-0133a075?mod=rss_lifestyle",
-      "publishedAt": "2026-12-31T12:34:00-06:00",
-      "displayTime": "12:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-2521186469019858790",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Opinion",
-      "edition": "yesterday",
-      "title": "The Richest Friend I Have",
-      "summary": "Gordo, my Cavalier King Charles spaniel, loves and knows he is loved.",
-      "url": "https://www.wsj.com/opinion/the-richest-friend-i-have-8df9c29c?mod=rss_opinion",
-      "publishedAt": "2026-12-31T12:32:00-06:00",
-      "displayTime": "12:32 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7315304647697095966",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Lifestyle",
-      "edition": "yesterday",
-      "title": "Opinion | The Richest Friend I Have",
-      "summary": "Gordo, my Cavalier King Charles spaniel, loves and knows he is loved.",
-      "url": "https://www.wsj.com/opinion/the-richest-friend-i-have-8df9c29c?mod=rss_lifestyle",
-      "publishedAt": "2026-12-31T12:32:00-06:00",
-      "displayTime": "12:32 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-3274629288983482517",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "18 Books We Read This Week",
-      "summary": "T.S. Eliot’s later works, Martin Scorsese’s path to cinematic greatness, actors’ audiobook memoirs and more.",
-      "url": "https://www.wsj.com/arts-culture/books/18-books-we-read-this-week-14a3202d?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T12:24:00-06:00",
-      "displayTime": "12:24 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-6688009238055009500",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Mizzou hoops team dismisses suspended big man Jaylen Carey after recent arrest - Kansas City Star",
-      "summary": "Mizzou hoops team dismisses suspended big man Jaylen Carey after recent arrest  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEhLbHB6R3BWRUkweTJSWDhHaTBSVC1ySDFLcHNvS2FQbTdUMjFaemZNc3h0Uk9iMjJMZjYzcHRvY2ZiSjNnZFBoSTVuNHdfbWxZNEFWZ2tPV0Q0STg1SGFZTkpFOHRmWWEydC1BWEo2WXg4dGFMelBUSFZ6dXdOWDFrakhhT1hnb0RNV2lRUTQ5WU5z0gGUAUFVX3lxTE5XQk9MY2JYS3NNTGJyQ2pteThDS2tGa0E0TDFQWTZ5Zl9KQjFCcVRya1doY3JwY3lkRDJnQzIyam1zMG9lX3RZS1Z3NmVPWVZMVUtFOTQzSl8wS2lTTm9qNk8tbHBUMUVDakhLWDhOUjVoU0ZrV3RhYllna1RPcU9zMzBVbkgxZEVCZW1NX05BNHVJcjY?oc=5",
-      "publishedAt": "2026-12-31T12:12:00-06:00",
-      "displayTime": "12:12 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-2114766046909944415",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
-      "summary": "The ban, which President Trump signed into law, blocks sales in the U.S. for 15 years for national-security reasons. Many car buyers wanted imports to lower prices.",
-      "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T12:06:00-06:00",
-      "displayTime": "12:06 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-1490616931682999013",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Opinion",
-      "edition": "yesterday",
-      "title": "Cubans Volunteer to Handle the Nation-Building",
-      "summary": "Champions of democracy say they are ready to replace the tyranny.",
-      "url": "https://www.wsj.com/opinion/cubans-volunteer-to-handle-the-nation-building-4cb8afeb?mod=rss_opinion",
-      "publishedAt": "2026-12-31T12:02:00-06:00",
-      "displayTime": "12:02 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wichita-eagle-6034009758177254472",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle subscribers' most-read stories of 2026: Trump, tragedy and local change - Wichita Eagle",
-      "summary": "Eagle subscribers' most-read stories of 2026: Trump, tragedy and local change  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KWFM1TFptYllKRWNoMllydU11YktWaFUzazlZNmZmYy0tN0k4c2V1VEdLMGlXYkhBeFpGRWJCdDU4MkpFb25UNEJrTks1cDJVeWY3b0x0QWNfc0hhdTM0SWJIajViUdIBZkFVX3lxTFA2UW1iZzNKNEw4QktET0l4SVN6LWNrUXllYmwtTmRNSVVTMmhlUjROV0tYVnl2SG9PWldiY0FQOVhxS2JFa0E2My1PczdrQVdaelc1bHZRMndCNl94cnhjZGFqNmhjdw?oc=5",
-      "publishedAt": "2026-12-31T12:00:46-06:00",
-      "displayTime": "12:00 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-7107002574561401460",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Kering Scrapped 157,000 Unsold Luxury Products in 2025",
-      "summary": "The French company, which owns Gucci, Saint Laurent and Bottega Veneta, disclosed for the first time how many unsold products it discarded under a new European law seeking to hold companies responsible for their environmental impact.",
-      "url": "https://www.wsj.com/business/retail/kering-scrapped-157-000-unsold-luxury-products-in-2025-0aad2028?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T11:46:00-06:00",
-      "displayTime": "11:46 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5600921099686422116",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Auto & Transport Roundup: Market Talk",
-      "summary": "Find insight on Tesla and more in the latest Market Talks covering the auto and transport sector.",
-      "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-cc25a70e?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T11:25:00-06:00",
-      "displayTime": "11:25 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-6256499648575245858",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "‘The Art of Fighting’ and ‘The Case for Quitting’: Conflicts in Your Interest",
-      "summary": "One author suggests seeking advice from elders when planning for an argument.",
-      "url": "https://www.wsj.com/arts-culture/books/the-art-of-fighting-and-the-case-for-quitting-conflicts-in-your-interest-39a83c57?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T11:19:00-06:00",
-      "displayTime": "11:19 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-1186076145674453827",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "U.S.",
-      "edition": "yesterday",
-      "title": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
-      "summary": "A lawsuit blames the NYPD for not keeping people safe in a Park Avenue office tower.",
-      "url": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8?mod=rss_usnews",
-      "publishedAt": "2026-12-31T11:16:00-06:00",
-      "displayTime": "11:16 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7539736741794665118",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "‘Just a Shot Away’ Review: Scorsese’s Breakthrough Years",
-      "summary": "“Mean Streets” introduced the director’s defining features: Catholic mysticism, indelible music tacks and an “operatic visual style.”",
-      "url": "https://www.wsj.com/arts-culture/film/just-a-shot-away-review-scorseses-breakthrough-years-d7057d1b?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T11:12:00-06:00",
-      "displayTime": "11:12 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-3014934230454475813",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "‘My (Lucky) Stars’ Review: Good Old-Fashioned Fun",
-      "summary": "Celebrating some of the middlebrow torchbearers of 20th-century art and entertainment.",
-      "url": "https://www.wsj.com/arts-culture/books/my-lucky-stars-review-good-old-fashioned-fun-c4a7269d?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T11:08:00-06:00",
-      "displayTime": "11:08 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-3164040073011238917",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Chiefs’ win over 49ers was most-watched Sunday regular-season game in NFL history - Kansas City Star",
-      "summary": "Chiefs’ win over 49ers was most-watched Sunday regular-season game in NFL history  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGtDX2xjVWtFY21fdlVBQWJZNVJiSUxBR20xNWZiNE1YWlNvQkZkYzJaenAwQ2N5OXQ5VWpKWkpnNnUxRUd2SmVxVTdqTENCSEd3OU9ZWURWdi1sRTV3N1hkU285a1NXbGMwOU1BSDh6dm9ldDd3SU9ValBsUFlWUzJmUE3SAYQBQVVfeXFMUEVqZllEX1ByNTNjYjBucFF6bXI4MzZoY2c4RC1qakpfc196S0JjODBYcVpYa0FNS3FIUThmQWFsMFBvc0dLb3NTdHBLOWlYd0xjbld1YTFQZlYyTXhCQkxVSVpVeGJwaVpYelVzdV9ySVBuM0NIS0I4akpLdmM3alBFbkgw?oc=5",
-      "publishedAt": "2026-12-31T11:00:00-06:00",
-      "displayTime": "11:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-2400615613653657240",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "Best High-Yield Savings Accounts of December 2026: Up to 5.00%",
-      "summary": "Beat average interest rates with one of these top high-yield savings accounts.",
-      "url": "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T10:43:00-06:00",
-      "displayTime": "10:43 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-2217987445211162941",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "In Defense of Dabbling",
-      "summary": "Plus T.S. Eliot’s essays, Elizabeth Gaskell’s novels and Stephen Hawking’s science.",
-      "url": "https://www.wsj.com/arts-culture/books/in-defense-of-dabbling-b8582692?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T10:39:00-06:00",
-      "displayTime": "10:39 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-8469502772093338913",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Teams that defeated the Chiefs this season have suffered from a strange hangover - Kansas City Star",
-      "summary": "Teams that defeated the Chiefs this season have suffered from a strange hangover  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1ZBdDNxY3lPUWJrTmRfbTUxRHJRWlZqV0lCWl9RMUlfT1piWXdSNDRpQjZWVjI4NXJIdHNBOGFPTEUxUHZxWkRWanM5b001d0I0ZkNHcWlwdC1Cb2JEblpaejFnTi1xWmR5b18tNFRnX01WLTlUb3FBdlByN3ZiYVpjTDNsNnFMdVlFb0tkLXk4d9IBkgFBVV95cUxPX0s3NERWV2VnYkVobUdXTTAwQzNlMlJ4dGhIczJZZmNnVVhUSlpzWUs0dzBTendIWXB6UFRkdnNFRFVhZVNqWm5pMjlQaW16TldDTDdiX1UzaGNrQVlmT2lNVkhSa3pwS0VmaGxiSV96c1E0d3dncjBGYmdkc0kyYUZ6OU0yanNZTS14Wm1EbW1HUQ?oc=5",
-      "publishedAt": "2026-12-31T10:30:07-06:00",
-      "displayTime": "10:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-8119072694816984506",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival.",
-      "summary": "Under former Apple executive Peter Stern, the company is trying to expand its workouts outside the home.",
-      "url": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-31T10:19:00-06:00",
-      "displayTime": "10:19 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5233475044466355196",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Opinion",
-      "edition": "yesterday",
-      "title": "A Look Ahead to 2027",
-      "summary": "Will Donald Trump and Congress be able to work together, and who will launch their presidential campaigns next year? Paul Gigot, Joe Sternberg, and Kim Strassel tackle these questions and more as they attempt to forecast the big stories of 2027.",
-      "url": "https://www.wsj.com/podcasts/opinion-potomac-watch/a-look-ahead-to-2027/851841A3-61FE-4B08-9B56-DFC0050060D8?mod=rss_opinion",
-      "publishedAt": "2026-12-31T10:00:00-06:00",
-      "displayTime": "10:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-6979427781454260220",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Chiefs fans will hear a new voice calling Saturday’s game against the Chargers - Kansas City Star",
-      "summary": "Chiefs fans will hear a new voice calling Saturday’s game against the Chargers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHotRmRWV2ZaZVc0TWY0Q01BMVloN2VQbDJPcEtkem1zSzh1UzQ2aHhTVGRNMW9fdTF6eUtjZUNuc1JQb09xSE5xUkJCRDVwcVVLZWU0OU9fVFVQX3lGRW41cE02OWpsenlpelIzVnc4TVI4dHFlV012MXdYd3NqQzlqa084T0NKRVpOQ2VXMW91QdIBkgFBVV95cUxPUDA0ZTZzYjltckxNTS02ZmRxVUVZeWdHamwtTll1dk4yb3draUcydE9wSE92QTljYXliSUFjSFhIZ0l1UjgtbFlKWDdPeUtLblpuRDhsdll3akRKUXh6VXJXX0txRVBMdEtDLUstU3N2VGpjSjRtdUl5Y1NubWo1cl9DQ0szRlZQU0p1OEZkZ1NmUQ?oc=5",
-      "publishedAt": "2026-12-31T09:51:00-06:00",
-      "displayTime": "9:51 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-8606096369399760580",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "After strong start for Hoyas, former KU guard Jackson sidelined with broken foot - Kansas City Star",
-      "summary": "After strong start for Hoyas, former KU guard Jackson sidelined with broken foot  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWRKbTUxb3MtZm5pNEFUMTlheE1IWlJLUWhHRFBjcUxZUEsycXBybjRabWo2T2VFekR1RUFGeHBTcm5WTnM5RmxLLVh5ZnJiQ3VCVmgza1hqOV9XSnd3Wm1SeHZ2RlQxRDh4Z2prUVJKV2R6UmFWYWxOaGJjLWN3bkY1S2ZNM3lMYWpLUzlGMjFSalhvUGfSAZYBQVVfeXFMTWtGb2FuaUVmcnNLcXQtTnlocmpFNHg1V0ZUc0YtUGkwbndrYjI0YXJxUjZlX2htZlNtRVlNQThfX2RPUE5fSFBPWDR0dTVrd21HN1M3djl2MWdFZ0ZyRVgxM2l3STFnTlRmcnZXZHFMTm9tOUJDV29rSzJHd3JuTVBVNllBYlVtRjRiV19VWkVpNF92U0pn?oc=5",
-      "publishedAt": "2026-12-31T09:44:37-06:00",
-      "displayTime": "9:44 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-7231796813325510579",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "T.S. Eliot’s Table Talk",
-      "summary": "After winning a Nobel, the poet published few major works. But his mind kept working.",
-      "url": "https://www.wsj.com/arts-culture/books/t-s-eliots-table-talk-1c5e8fea?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T09:41:00-06:00",
-      "displayTime": "9:41 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7353404273717419460",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "‘The Emperor Incognito’ and ‘A Federal History of the Habsburg Empire, 1815-1918’: The First European Federation",
-      "summary": "Lessons from the House of Habsburg for the European Union.",
-      "url": "https://www.wsj.com/arts-culture/books/the-emperor-incognito-and-a-federal-history-of-the-habsburg-empire-1815-1918-the-first-european-federation-5a9f0fe8?mod=rss_artsculture",
-      "publishedAt": "2026-12-31T09:19:00-06:00",
-      "displayTime": "9:19 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-833393878924891458",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "Xi’s New Year Speech Projects Image of a Resilient, Innovative China",
-      "summary": "His annual televised message touted the nation’s strength in technology and diplomacy, setting up an expected fourth term for the Chinese leader.",
-      "url": "https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T08:04:00-06:00",
-      "displayTime": "8:04 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5708161326302712050",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Economy",
-      "edition": "yesterday",
-      "title": "U.S. Jobless Claims Rose Last Week",
-      "summary": "The number of people who filed for unemployment benefits rose to 188,000 in the week through Dec. 26, compared with 182,000 the week prior, the Labor Department said.",
-      "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-rose-last-week-cde7cd39?mod=rss_socialeconomyfeed",
-      "publishedAt": "2026-12-31T08:02:00-06:00",
-      "displayTime": "8:02 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5719405141987698094",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Tech",
-      "edition": "yesterday",
-      "title": "Three Trends That Defined Tech in 2026",
-      "summary": "A reflection on price hikes and other big trends this year. Plus, tech columnist predictions for 2027, how to name that tune and readers’ smart-home takes.",
-      "url": "https://www.wsj.com/tech/personal-tech/three-trends-that-defined-tech-in-2026-9a20ff4a?mod=rss_Technology",
-      "publishedAt": "2026-12-31T07:55:00-06:00",
-      "displayTime": "7:55 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wichita-eagle-5251240090920445962",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle photojournalist’s Jaime Green’s top pictures from 2026 - Wichita Eagle",
-      "summary": "Eagle photojournalist’s Jaime Green’s top pictures from 2026  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXdWVxbVE0ZEZKTDBkTkZnR3YzMWVYNURXb1V4WEtvUzJBeVFvOEg0U1c2eXc1SXBObVd5UV82QzVxdTlMQkstSmlBNU9QaGNtYXNTa0xGb2ZKSHNfdERzVmgyMkh1d9IBZkFVX3lxTE14X0U0RjBFS2dILVZUY24zNjFDTFRZMk1TcmpTZFVwZHkwd1VGMnM1RXZSc3pwN1AyemdIdDZJRHBwZG5hVUw1X3hFZjFFSzBudUl6M00yaVRVS2ZWREwzXzdwaVRrZw?oc=5",
-      "publishedAt": "2026-12-31T07:14:00-06:00",
-      "displayTime": "7:14 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-7782214718141293979",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Lifestyle",
-      "edition": "yesterday",
-      "title": "Our Relationship Columnist on the Best Reader Advice for Healing Family Rifts",
-      "summary": "From heartfelt apologies to quiet acceptance, people shared hard-earned lessons for repairing estrangements.",
-      "url": "https://www.wsj.com/lifestyle/relationships/our-relationship-columnist-on-the-best-reader-advice-for-healing-family-rifts-39d44ac0?mod=rss_lifestyle",
-      "publishedAt": "2026-12-31T07:08:00-06:00",
-      "displayTime": "7:08 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-5000800856579883873",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "Trump Is Considering New Strikes on Iran",
-      "summary": "The president and his advisers discussed the move after weeks of frustration over lack of diplomatic progress and continued Iranian attacks in the Strait of Hormuz.",
-      "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T06:47:00-06:00",
-      "displayTime": "6:47 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-1357285222571373751",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Politics",
-      "edition": "yesterday",
-      "title": "President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz",
-      "summary": "The president and his advisers discussed the move after weeks of frustration over lack of diplomatic progress and continued Iranian attacks in the Strait of Hormuz.",
-      "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed",
-      "publishedAt": "2026-12-31T06:47:00-06:00",
-      "displayTime": "6:47 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-9100267731302373573",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Why World Cup, Kansas City Current transcended dud year in KC sports - Kansas City Star",
-      "summary": "Why World Cup, Kansas City Current transcended dud year in KC sports  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa21Tb0VZTmZheThnSFRJVUhPSXJ2Rl9paGxYbGh3enZmMC1pNm1wejhQTkEycVVPWlczd1p5dk1pak1hd2NaRU9DY0ZYbUpsX0JKMEFvdm1pM3E1U2FwbEs3Uzk0MlFkNEo1RzJGNzl6dm82V2VvSUlJUldMdzRFa1F0TjhuTERwcmlTYVRyZExFUdIBkgFBVV95cUxQVmVERW40T1pyRnhJZTB2SEluOUNvNnJ1SmtnVXNHOHJhV09nX1pYck5Ya1Y3UHBBX3hkUFl6bkE0amVxMGZUN2Rjd0tlQ3R6Yzh6RzlHc3c0Nl94bjh1RWVsTW5GSU1GUnY2VUhYZ09zM3pnZ3g5VDI5SmFINE5fUWtnUmJ2TGdDVVNOa3lmRVhqZw?oc=5",
-      "publishedAt": "2026-12-31T06:00:00-06:00",
-      "displayTime": "6:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-2472395942142813144",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Economy",
-      "edition": "yesterday",
-      "title": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
-      "summary": "The first week of trading in 2027 will bring a raft of U.S. labor market data including the key nonfarm payrolls report.",
-      "url": "https://www.wsj.com/economy/central-banking/week-ahead-for-fx-bonds-u-s-jobs-data-in-focus-in-first-trading-week-of-2027-a07f1880?mod=rss_socialeconomyfeed",
-      "publishedAt": "2026-12-31T05:52:00-06:00",
-      "displayTime": "5:52 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wichita-eagle-4626402597733515674",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Start 2027 outdoors: Kansas First Day Hikes return Jan. 1 at 23 state parks - Wichita Eagle",
-      "summary": "Start 2027 outdoors: Kansas First Day Hikes return Jan. 1 at 23 state parks  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2Q1pmUHhrMV9zZnRVbC1OemdNeXExaWNrMGR2UzNvN1R1Wk1PY2xsSUlQWFcwUm0tdmNKazBHUVhCbmlzV2I0bmwyOHYzV1g1V01NczJEUF9aVm55YVJ2aDE1QVhiQdIBZkFVX3lxTE1XdHdKckdSSGVlUDZ3cHFIdDROcWs4T0F0VGJ1SDFBQ1ZoVzVUV2llSTVXdkxsVHBlOWlKMXJud1BtSVJ0cDJYSGJPODBUOVJiQkxCZ0ZhY0MxbE90SEhtbTFSS1RnZw?oc=5",
-      "publishedAt": "2026-12-31T05:50:00-06:00",
-      "displayTime": "5:50 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-2503925788634740551",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "The Chiefs are undefeated when their offense follows this formula - Kansas City Star",
-      "summary": "The Chiefs are undefeated when their offense follows this formula  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTJXeEtOR2hLdHVnWDJhS2RsNFZKZVI1WkdRZXR2UnpDOHJ5RjRiaXJHWFRLQW9sQ2Q1bnVzV2ZCcGVvVUlMeTRVNGN1bGEwbjlCdzJhTUpnX2J4N3BxN1A0Nko4MnV5aGZiMV9NZnlBY0Jjb1V5R3ZRd0NuTWhoSE01NXdnNFc0c0JHRVVfWdIBjwFBVV95cUxNb1RvZ0tsR0twbGlzeXpsS3ItZGpNS3dPcURQV3FFNGRGSTdacjdPTnJkUFFWYi1IZDJZOENPVEFWc0d2eWd1Z1BzdTRNZzYwb21IV3IwZVlqRVRfUXVjeUdRWFNPZXZSM0VWN1FDQXZRemsyYi1YSHZCTTJXbHFwTHplVHRBa21PZWFGWHBEQQ?oc=5",
-      "publishedAt": "2026-12-31T05:30:00-06:00",
-      "displayTime": "5:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-8715145020904222919",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Chiefs’ Steve Spagnuolo sees confidence building after team’s showing vs. 49ers - Kansas City Star",
-      "summary": "Chiefs’ Steve Spagnuolo sees confidence building after team’s showing vs. 49ers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzA4aS0yVXNYQmVaWlJCVS1yOTVBdWFBTlNpa3Z1VXpOX0t1RDdWN0ZvQWs4X2ZpMnhvc05sOThqbmlnTG9zTFFVTFFDdEhZZl8tUkpwaDBETTJDNUdmYzJYSG5PYlRhUkxWbTB3d2syVDg2RWlWMnUzcUhRTFN6NHVTd1HSAYQBQVVfeXFMTUd4blB3SjB1dnM0Q2xfUW91N3VLeWhMaThOLU42UEZac295Ukg1SDVYeEpFNzBaQ1pmZU1KRjFjeHVvVWpOYXpQYW1GNnJLLXR1bUdrSnRkQm54cmc0SDFKV1pOOEV3NzdTV0NNSmdoUks1VVNPTFRJNnM5NjVaSmQtdkhZ?oc=5",
-      "publishedAt": "2026-12-31T05:15:00-06:00",
-      "displayTime": "5:15 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-4002180238174196612",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "These Are the Stories WSJ Readers Loved Most in 2026",
-      "summary": "Plus, America’s fight with Canada has a surprise winner, and we have a cheat sheet to the tech that will change your life in 2027.",
-      "url": "https://www.wsj.com/world/these-are-the-stories-wsj-readers-loved-most-in-2026-23ae774c?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T05:02:00-06:00",
-      "displayTime": "5:02 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-9070405087987609988",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Real Estate",
-      "edition": "yesterday",
-      "title": "The New Starter Home in Westchester County Costs $560,000—and It’s a Condo",
-      "summary": "Priced-out younger buyers and empty-nesters looking to offload are fueling a surge in condo demand, pushing median prices up 56% over the past decade.",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf?mod=LatestNewsRealEstate",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-1277291638240550074",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Politics & Government",
-      "edition": "yesterday",
-      "title": "Jerry Moran, a Cuba trade advocate, weighs Trump’s strike. Here’s what to know - Kansas City Star",
-      "summary": "Jerry Moran, a Cuba trade advocate, weighs Trump’s strike. Here’s what to know  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qcmZEWlRmbFJZdXNLMXk4Mm13ZHpKc2hCSlRpVWZKX1Bxb28yNEdtRDNqcnFfLWYxTmZQcVhWeGdLREl3WW42QnEtYlJoeEdoZ29WQ18ySzRjYnVpYmdVWUgtQlV2cHlHQW1QcG9HLUQ2VEtfMkwyTFJrRUhrQdIBfkFVX3lxTFAzbXE3bEJtSjdIbmVSei00bGJlYzV0cmw3TVBWSGtycHIzM0YtSVB3enNsRmZBNmdnZGtJWlZkdXQwS1VneVNiQUl0X3UxQXJUZWM4U2pIdkloaUtEdGRnNnJsQ2xnYnpIU1RmaVBoYzVvSjJQcEhyM0c5bUNpZw?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-750613453478972797",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Cocktail bars, ramen and a new bookstore: KC area business updates for December - Kansas City Star",
-      "summary": "Cocktail bars, ramen and a new bookstore: KC area business updates for December  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnREelpEQkZ0MTBSbWE1WWNSTDYyWnhLbjFWNWxqWllaRjJjeVN1R015djc1WXJhMHN1dk4yQzAzN1RPLUFpeWotU2tTVnJYaU9yYzNNQkhEOHFUTDhlN3I2bkl3YWRBdUtUcGRaNWh3eUxNZWJhVGFzMXlHUmRwSTBXVGU3eEXSAYcBQVVfeXFMTXhrVkFjZDZPQXlZQmtEQ2FIVS01NlpWdWFKTlZWa1BrRmJVOFowTmR1RGYyRU1xbGFEOEM5V21rWVNUSWdpd04wclBzWjlGLVNVdk84ZFRHZ19wNFVZYnEwZHFxckRtX3dJMENuSXoxUTk2QlB6bmM3Z2t2ckZkSHF6T042dU5R?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-7768918761942287581",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Rejuvenated Justin Herbert and what else to watch when the Chiefs visit Chargers - Kansas City Star",
-      "summary": "Rejuvenated Justin Herbert and what else to watch when the Chiefs visit Chargers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOek5ZVGREWlVvUHJ4OC1pTTEzQlp1OEIwYkszRFR3OThleFFyUncxZVlpOUoxaWU3a2JmUFVfU1V0MF9RZjVLcEtuMWVGX09PZ1BrZmQzOEdnMWNqTVMwU2xGNzZPY3hPZ1FFMDl0RzAxQzRIQ1lUNkNOZGwyOW5HTGIwMnDSAYQBQVVfeXFMTnZnc1RpVThyUjZXNXRhY19CYkx0TlZmc0tuZ3RJRzdlcGEwVTAtY0ctU2xyQXlxcHBRb2pBZjlvakV2MUlSTGQ2UzhBcWZoUzRZaU51enZXODlmcTBLWWJoLVQ0clA2aE05OEpkTkUySXZrS1NrMWdVTHNjd2hZUGNkdDdt?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-3598587183922568919",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Economy",
-      "edition": "yesterday",
-      "title": "The U.S. economy grew briskly in 2026, despite obstacles such as halted labor-force growth and increased interest rates, and is heading into the new year looking resilient, writes @greg.ip",
-      "summary": "The U.S. grew briskly in 2026 despite obstacles and before AI’s greatest benefits kicked in. That bodes well for the new year.",
-      "url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1?mod=rss_socialeconomyfeed",
-      "publishedAt": "2026-12-31T04:30:00-06:00",
-      "displayTime": "4:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-3535380994762951155",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Bitcoin Has Flunked Every Test",
-      "summary": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T04:30:00-06:00",
-      "displayTime": "4:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-3899194753932955306",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Personal Finance",
-      "edition": "yesterday",
-      "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
-      "summary": "Check your retirement-beneficiary forms to prevent costly mistakes.",
-      "url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78?mod=rss_personalfinance",
-      "publishedAt": "2026-12-31T04:30:00-06:00",
-      "displayTime": "4:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wichita-eagle-4088645378662239049",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle photojournalist Travis Heying’s year in photos - Wichita Eagle",
-      "summary": "Eagle photojournalist Travis Heying’s year in photos  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KNjlwYnhQS05nU3FBRmZUY1RqdWoxeE9HMFI0NVlUVW0xY0pWUXZ6Qmo3dzJYMEI0SkJVWWFKNVpEbGt6Y1lOOG1vT1JOSzYzbHhUMGRKRXNHNnVVMGpEenFlUHlfZ9IBZkFVX3lxTE1CTmlySHE2QmZoSWNGcUVIV2YwN0dDZXNnVU1Iam1Yd0NNYnhEUFpHNzVsVktnNEJhNl9obnZpTHpPMC13VlZEajUzdDhPVHhId241R2tQQnY5S3p6Mmp1czdVODNydw?oc=5",
-      "publishedAt": "2026-12-31T04:14:00-06:00",
-      "displayTime": "4:14 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-6321443258820638229",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle photojournalist Travis Heying's favorite photos from 2026 (Video) - Wichita Eagle",
-      "summary": "Eagle photojournalist Travis Heying's favorite photos from 2026 (Video)  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1ejh4cUVCXzJvcUt2VlFmbHEwdTRPRS0zOE1YTUt2REdCbWYtZnpVdkFRUnBtTTRjREJLM0lqMzJONEhkUkRoaTlqeGlxaHZsTU5STzV2Nnl4ak5neDlCVGR2NjBIQQ?oc=5",
-      "publishedAt": "2026-12-31T04:05:00-06:00",
-      "displayTime": "4:05 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-4850778179351613491",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Politics",
-      "edition": "yesterday",
-      "title": "The Democrats are planning a host of aggressive investigations into the Trump administration. Here’s why the Supreme Court could make that challenging.",
-      "summary": "As emboldened Democrats plan aggressive probes into the Trump administration, recent high-court precedents offer the White House potent defenses",
-      "url": "https://www.wsj.com/politics/policy/the-legal-roadblocks-looming-over-democrats-plans-to-investigate-trump-e5ae15f8?mod=rss_socialpoliticsfeed",
-      "publishedAt": "2026-12-31T04:00:00-06:00",
-      "displayTime": "4:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-3601767095608846740",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "North Korean Accused of Scamming Americans Is Arrested",
-      "summary": "The rare detainment comes after a 25-year-old who allegedly oversaw illicit trades worth more than $1.8 billion was found with a fake passport and luxury minivan.",
-      "url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T03:29:00-06:00",
-      "displayTime": "3:29 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-274148367985766384",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "European Stock Indexes Mixed at Open",
-      "summary": "European stock indexes opened the last trading day of the year mixed. A sharp rise in oil prices weighed on energy-intensive stocks, and most sectors opened in the red.",
-      "url": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T02:32:00-06:00",
-      "displayTime": "2:32 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-470754373707576970",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
-      "summary": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran.",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
-      "publishedAt": "2026-12-31T00:47:00-06:00",
-      "displayTime": "12:47 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-2731708885166484565",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Arts & Culture",
-      "edition": "yesterday",
-      "title": "‘The Day’ Review: Minnie Driver Faces a Bank Heist on Paramount+",
-      "summary": "The actress plays a police investigator dealing with a hostage situation, a dying father and a nagging sister in this eight-part series.",
-      "url": "https://www.wsj.com/arts-culture/television/the-day-review-minnie-driver-faces-a-bank-heist-on-paramount-877344da?mod=rss_artsculture",
-      "publishedAt": "2026-12-30T23:00:00-06:00",
-      "displayTime": "11:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-684396361422714863",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
-      "summary": "The Asian financial hub faces headwinds from a tougher regulatory environment and heightened market volatility.",
-      "url": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
-      "publishedAt": "2026-12-30T21:45:00-06:00",
-      "displayTime": "9:45 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-2203010659195552920",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Five Chiefs selected to NFL’s Pro Bowl team. So who were Kansas City’s snubs? - Kansas City Star",
-      "summary": "Five Chiefs selected to NFL’s Pro Bowl team. So who were Kansas City’s snubs?  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZWVFE2Uk5YNV9kNjRyel9ibWpIMk1HU3l4b2tkOXM2WjBsQlpPNzVyRFliRWUtZXZWbXFfQ0xoYUNCRHZNS283UTJ2TWdKWk0tb2QxNG1mQTdSQWtGRFFZc3g0RWVOeGJrZi1kemdieEJlMm9YVUpSZm5nendWRWpxd2XSAYQBQVVfeXFMTTVFZTc0Skcxelpab2ZQNjliN0pRbmxCWkJlTU9YSi1aOGNtam1hNXRvZFhnT3pnUFUtZnVaaUlZV0V3TXFvRDU4OWNxMXViaElCd21tZElHMmxqdi1KRWNLTFdLdXQwZWFLUjlPRHY1SmVvVmY0NDFOX3JwZG5JT09FU2hv?oc=5",
-      "publishedAt": "2026-12-30T21:06:00-06:00",
-      "displayTime": "9:06 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-6446569283667650351",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
-      "summary": "Secretary of State Marco Rubio has been in the spotlight over the strike. Vice President JD Vance has avoided it.",
-      "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
-      "publishedAt": "2026-12-30T21:03:00-06:00",
-      "displayTime": "9:03 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "kc-star-7717962014868649769",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Blessing in disguise? KU’s Self discusses duo’s progress while Council was out - Kansas City Star",
-      "summary": "Blessing in disguise? KU’s Self discusses duo’s progress while Council was out  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMW9fYkk5dERFOF9XTDlLejJwWDVjMkpRSUNtNHR5R21TMlZHQTQ1RlpxalN2d0E0YnZiYTZlR0M2cm8wM2ZXMi1BVm5pMGVmZ3hwRl9QVnlvbHFtalM2S29tWGpnSFpjRVo0d2RTamdaZjNLb0FnSm5nMDBIdGk4XzhZLTcxeVJJZXFDUm1zUEpDbVRrVnfSAZYBQVVfeXFMTTRqanExSEx4SFpsMzFMaWE2MVI4WEtsNE5HckFidmFwYXlzRDVxUkNKV3oxZC1VTC0tVzNXRWlUbS1vSGtFR2VzeWhESWNyai1sUklTNXJ5aU1MMTRDRHRhdjJVQndMLTEwOFFZN3Q3dlV5TDJIUkE0Q09kS1cyUWlWTEZ2U0ZKX2Jzc1NyWXVyaXRUbThn?oc=5",
-      "publishedAt": "2026-12-30T20:38:01-06:00",
-      "displayTime": "8:38 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-6746359328871593351",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda",
-      "summary": "Prosecutors describe the airman as having claimed responsibility for the attack in footage filmed before the attempted hijack.",
-      "url": "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews",
-      "publishedAt": "2026-12-30T20:15:00-06:00",
-      "displayTime": "8:15 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-6461334902249151418",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
-      "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
-      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=pls_whats_news_us_business_f",
-      "publishedAt": "2026-12-30T20:00:00-06:00",
-      "displayTime": "8:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-2609437837887598820",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
-      "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth.",
-      "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
-      "publishedAt": "2026-12-30T20:00:00-06:00",
-      "displayTime": "8:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-4947381504642127197",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Tech",
-      "edition": "yesterday",
-      "title": "What Happens When Executives Say What They Really Think About Their Customers",
-      "summary": "Gaffes at Gucci and Meta highlight the perils of speaking unfiltered about consumers—and humankind in general.",
-      "url": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664?mod=rss_Technology",
-      "publishedAt": "2026-12-30T19:42:00-06:00",
-      "displayTime": "7:42 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-7694099441441504233",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "How Ukrainian Special Forces Ended Up Aiding Sudanese Rebels Accused of Massacre",
-      "summary": "Kyiv’s soldiers took part in the siege of El Fasher. The aftermath left thousands dead.",
-      "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479?mod=rss_worldnews",
-      "publishedAt": "2026-12-30T19:00:00-06:00",
-      "displayTime": "7:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-6384082499573109549",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Politics",
-      "edition": "yesterday",
-      "title": "The National Nuclear Security Administration is testing high-powered microwaves and lasers to defend nuclear-weapons sites against drone threats",
-      "summary": "The National Nuclear Security Administration is arming weapons-testing sites and truck convoys with novel defenses against airborne threats.",
-      "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b?mod=rss_socialpoliticsfeed",
-      "publishedAt": "2026-12-30T19:00:00-06:00",
-      "displayTime": "7:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-9041947202328884315",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Tech",
-      "edition": "yesterday",
-      "title": "America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
-      "summary": "The National Nuclear Security Administration is arming weapons-testing sites and truck convoys with novel defenses against airborne threats.",
-      "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b?mod=rss_Technology",
-      "publishedAt": "2026-12-30T19:00:00-06:00",
-      "displayTime": "7:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-4904791865112214342",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Markets",
-      "edition": "yesterday",
-      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
-      "summary": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin.",
-      "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_markets_main",
-      "publishedAt": "2026-12-30T18:50:00-06:00",
-      "displayTime": "6:50 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-3294449296264734726",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "America’s Fight With Canada Has a Surprise Winner: China",
-      "summary": "Beijing seizes an opening as Mark Carney tries to steer “middle powers” away from their dependency on the U.S. economy and dollar.",
-      "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews",
-      "publishedAt": "2026-12-30T18:00:00-06:00",
-      "displayTime": "6:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-925782049874075441",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Tech",
-      "edition": "yesterday",
-      "title": "Tech That Will Change Your Life in 2027",
-      "summary": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come.",
-      "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology",
-      "publishedAt": "2026-12-30T18:00:00-06:00",
-      "displayTime": "6:00 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-6319830517728031950",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "Politics",
-      "edition": "yesterday",
-      "title": "President Trump unexpectedly vetoed a bipartisan set of changes to a landmark permitting-overhaul law, flexing his power over lawmakers just days before Democrats take over on Capitol Hill",
-      "summary": "The president rejects changes to permitting law and two other bills just days to go until Democrats take over the legislative branch.",
-      "url": "https://www.wsj.com/politics/policy/trump-issues-surprise-vetoes-in-new-challenge-to-congress-53c483c3?mod=rss_socialpoliticsfeed",
-      "publishedAt": "2026-12-30T17:32:00-06:00",
-      "displayTime": "5:32 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-9215446656897705847",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "yesterday",
-      "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
-      "summary": "As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami.",
-      "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
-      "publishedAt": "2026-12-30T17:00:00-06:00",
-      "displayTime": "5:00 PM",
-      "displayDate": "Dec 30",
       "syndicated": false,
       "syndicatedWith": [
         "wsj"
