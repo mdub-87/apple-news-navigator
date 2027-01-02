@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:34:36.528814-06:00",
-  "updatedDisplay": "Fri, Jan 1 • 8:34 PM",
+  "updatedAt": "2027-01-01T21:33:27.536678-06:00",
+  "updatedDisplay": "Fri, Jan 1 • 9:33 PM",
   "publications": [
     {
       "id": "wsj",
@@ -48,7 +48,75 @@
   ],
   "articles": [
     {
-      "id": "wsj-4580434615469619517",
+      "id": "wsj-1278065674787631004",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "live",
+      "title": "Opinion | This Time, Win the Iran War",
+      "summary": "Trump concludes the Islamic regime isn’t serious about peace.",
+      "url": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_worldnews",
+      "publishedAt": "2027-01-01T21:11:00-06:00",
+      "displayTime": "9:11 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-5813897213267456239",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "Opinion",
+      "edition": "live",
+      "title": "This Time, Win the Iran War",
+      "summary": "Trump concludes the Islamic regime isn’t serious about peace.",
+      "url": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_opinion",
+      "publishedAt": "2027-01-01T21:11:00-06:00",
+      "displayTime": "9:11 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-4514336674788085643",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "live",
+      "title": "The Game of Chicken at the Center of France’s Election",
+      "summary": "Candidates from the political establishment have a shot at winning the presidency—if enough of them agree to drop out.",
+      "url": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews",
+      "publishedAt": "2027-01-01T21:00:00-06:00",
+      "displayTime": "9:00 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-5148111247436257404",
+      "pubId": "wsj",
+      "pubName": "WSJ",
+      "section": "World",
+      "edition": "live",
+      "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+      "summary": "Supermarkets and shopping centers represent a new first line of defense against the Kremlin’s efforts to break Ukrainian morale.",
+      "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
+      "publishedAt": "2027-01-01T21:00:00-06:00",
+      "displayTime": "9:00 PM",
+      "displayDate": "Jan 01",
+      "syndicated": false,
+      "syndicatedWith": [
+        "wsj"
+      ]
+    },
+    {
+      "id": "wsj-5531011399891841594",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -65,7 +133,7 @@
       ]
     },
     {
-      "id": "wsj-8992209064861353417",
+      "id": "wsj-8774520546493924525",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -82,7 +150,7 @@
       ]
     },
     {
-      "id": "wsj-2281299758045003041",
+      "id": "wsj-6953900146365627345",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -99,24 +167,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-571722994510988906",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Kansas State starting guard Charlie Adams to enter transfer portal - Wichita Eagle",
-      "summary": "Kansas State starting guard Charlie Adams to enter transfer portal  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xdS0zQW5Yc0l6NlgwYTBoUmJfd05TSmJRTTdJUUkzZlBKckRyd2E4blZQWDdyOTNGM3NsSF9UenRnaDZKS0VndnJSOHlqb3gyZDd4X1R4VzI3MjdzSjdpcg?oc=5",
-      "publishedAt": "2027-01-01T19:15:00-06:00",
-      "displayTime": "7:15 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-4094186537715121773",
+      "id": "wsj-6921032494190466588",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -133,7 +184,7 @@
       ]
     },
     {
-      "id": "wsj-8421436662130651271",
+      "id": "wsj-1244985249932873336",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -150,7 +201,7 @@
       ]
     },
     {
-      "id": "wsj-2641735038916714644",
+      "id": "wsj-5845188225950831174",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -167,24 +218,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4677049756009959576",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "NC State's defensive struggles in focus against Clemson - Wichita Eagle",
-      "summary": "NC State's defensive struggles in focus against Clemson  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEZDBKVHpMZ3UwbThzeGUtVXZWUjdTdEdkdlg5ZEJOWloxd2hiYlUwNm1QRGIwakxYbEk5Vk5wOUtleXdrbE5xbXBOdXQ3SzRqSFJMMkNqOWc5d2hQNk42Q0k5WTlQaHpkS1pR?oc=5",
-      "publishedAt": "2027-01-01T18:14:00-06:00",
-      "displayTime": "6:14 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-1286586477872065981",
+      "id": "wsj-6641474643510996485",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -201,7 +235,7 @@
       ]
     },
     {
-      "id": "wsj-6185665843070698120",
+      "id": "wsj-3304017044071699091",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -218,7 +252,7 @@
       ]
     },
     {
-      "id": "wsj-713076170082306380",
+      "id": "wsj-3790293362052523161",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -235,7 +269,7 @@
       ]
     },
     {
-      "id": "wsj-7443998143702339714",
+      "id": "wsj-5146731213112222994",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -252,24 +286,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-1396799052791293866",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Kansas State football RT Gus Hawkins to enter transfer portal - Wichita Eagle",
-      "summary": "Kansas State football RT Gus Hawkins to enter transfer portal  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VRkI4b0NpX0prei1NNGU3NDQxVnZfOHpSWUJTM1BVUUd5WFhDTjZ5M0lOclZ0T2E1bGFOTnJ5NzJKZFp1dE12eU1kTWdoSEVoTmJqTnVNLWNxT19YX2V2MQ?oc=5",
-      "publishedAt": "2027-01-01T17:02:00-06:00",
-      "displayTime": "5:02 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-1100260892366102920",
+      "id": "wsj-4964300147873501379",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -286,41 +303,7 @@
       ]
     },
     {
-      "id": "kc-star-7136069624512326560",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "live",
-      "title": "New Jackson County Executive rescinds LeVota’s last-minute property assessment cap - Kansas City Star",
-      "summary": "New Jackson County Executive rescinds LeVota’s last-minute property assessment cap  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWDEtTlF0a0JuU3ZXSUFZTVI1UFdDY3podVJoWThpUmx2bTlQWnZuX2RjQzdZaWQ1OTNpUlJkamN1QnIzRnAxU1lFNExTSk5MTzl4LWZoU3ROeTcwOFRZejRvdmNZbHpyNE9WNUcwbFEtZmtoTnk4WnB5Sy1oUWfSAX9BVV95cUxPdHF4N3h0TmFYUFp5dE5TMHc5anlYeVhMcE9FV1dRTlduS1UwUGU3QkRIWFFNS0dfY09KSGlCY2RjTk1COTJFbFh5SWpOOWNIY1QtaVM4MWRDaUV3YmZxRTFpVk4yVkI1VW5TbDFSenNRWDdHLVdWcFoxWEE0aTFv?oc=5",
-      "publishedAt": "2027-01-01T16:08:35-06:00",
-      "displayTime": "4:08 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-361648063147226466",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Broncos injury report: Alex Singleton and Jonathon Cooper statuses for 'SNF' - Wichita Eagle",
-      "summary": "Broncos injury report: Alex Singleton and Jonathon Cooper statuses for 'SNF'  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DandXUkJ5cFZVV0NqNzAtam9kYWpzUk5NYThwbVRjb0RtUnp0TTlObGxyUlBuVVM3LTB0MTVWSWpkSkd6UVduOEoyWUZrWjNjLUs4S1p3cEpHejBqZi15TQ?oc=5",
-      "publishedAt": "2027-01-01T15:47:00-06:00",
-      "displayTime": "3:47 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-657125075406356171",
+      "id": "wsj-169938368270625668",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -337,7 +320,7 @@
       ]
     },
     {
-      "id": "wsj-1951048013295513423",
+      "id": "wsj-7814083216192160298",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -354,24 +337,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8250506606074139148",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Detroit Lions rule out Brian Branch, Kerby Joseph vs. Chicago Bears - Wichita Eagle",
-      "summary": "Detroit Lions rule out Brian Branch, Kerby Joseph vs. Chicago Bears  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xek9RLXhFUFFCaVpnWHRCR3JMWTA1NUhGWEM1MXNreTZRRlJIam40cFkwUG5yazdFeVNGYXhWYVJGZlZCdUlOMXVLNHhPbjUwMVdnNlhGbUI1Q3Rrdl9hNg?oc=5",
-      "publishedAt": "2027-01-01T15:11:00-06:00",
-      "displayTime": "3:11 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-2356740928838488273",
+      "id": "wsj-3299838824701993505",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -388,24 +354,7 @@
       ]
     },
     {
-      "id": "kc-star-2773159298606550210",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "live",
-      "title": "Baylor safety apologizes for stomping on Mizzou receiver during Texas Bowl brawl - Kansas City Star",
-      "summary": "Baylor safety apologizes for stomping on Mizzou receiver during Texas Bowl brawl  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlhCSkFKaUo2LW8xWUdlMHctX3RmX2otcHQ0SlV0aUtwNHJtQldveE90eVpmN2R1RnlZRU53S2ZjYWljMzNpSnZhb2R6RHFjY0VUMVRmNGVRY0NnS3hUaUZacFlTMVJVNmVfUmpHeHVwX2RONEFyU0EyMkFPVG9zVkJOdWREYnBoUmpuMTRaNVZHQTVH0gGUAUFVX3lxTE1LQS0yeWZQcnFxOFJjeEpJWWIxaDNIWGZNS3NCRDBqQ1ViN2JxM0ZTeXVJRE1QQTR4LVNhNEpVMnFuZFBaX1VzOWFieW5xcExfOWNDeWlHbnlDaHl1aVNJQ3hodG4yOXZNbS01NzF4RHhqeUhZRGhPeUlGV05pZWhPWE9qLWVTczlxOTFYWW5CbEQ0b1U?oc=5",
-      "publishedAt": "2027-01-01T14:50:00-06:00",
-      "displayTime": "2:50 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-6831099946293946640",
+      "id": "wsj-1517722188096814055",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -422,24 +371,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8761581378473379248",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "What the Chiefs' game vs. Chargers means for Broncos' playoff seeding - Wichita Eagle",
-      "summary": "What the Chiefs' game vs. Chargers means for Broncos' playoff seeding  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5U3NDRjdnQm11VWZKblIwMmFGRU1UWmktNkxsa3pWeC1nakM0NVNiWGxkaHBKeDRpMFpYRk94OGFYbjdsZVJyTjJ3S1NoeGFrZC1MZUJQUXVheWEwLWF1ZQ?oc=5",
-      "publishedAt": "2027-01-01T14:00:00-06:00",
-      "displayTime": "2:00 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-9074568965565912008",
+      "id": "wsj-2554784106451101663",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -456,7 +388,7 @@
       ]
     },
     {
-      "id": "wsj-8305881217998980655",
+      "id": "wsj-6019300261505124281",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -473,41 +405,7 @@
       ]
     },
     {
-      "id": "kc-star-8197137091402919653",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "live",
-      "title": "LeVota caps Jackson County property assessment increases in last-day executive order - Kansas City Star",
-      "summary": "LeVota caps Jackson County property assessment increases in last-day executive order  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wTTMxZTFUd3V2VFRfeDBhYkFGNWloX1BVMGdlNmN4bnQ2NFRxUmRlSmthZjFaR001UGstbXZNYVN1WXRhSEhIUzhnQ3RmbVM0SzNLV0h6REc5dVpFSnNIV21YZ3dhREFkTWxncUM0TDEtVVV3b1dVdXhwUWFNaGfSAX9BVV95cUxQX244MWxOVXBSVWVlU1ZxXzVOYms5STJHa0JoLUlieE9hR0pyT0ktVThySExuWk1SS0ZFSHZFQ056d01zOUZqVWItQVIxY043b1hDbWhOM3pfOWxERUxpT1JkNGgxVHFzbXRzV0RVTUxLakszT2NMQW0wQ0R3M2Ew?oc=5",
-      "publishedAt": "2027-01-01T13:42:00-06:00",
-      "displayTime": "1:42 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-5617605580589147479",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Rose Bowl postponed to Saturday due to heavy rain, flooding - Wichita Eagle",
-      "summary": "Rose Bowl postponed to Saturday due to heavy rain, flooding  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yanF1dHhHSzNWVUYzX2JWQ045Rmp4WWZHd205M1pSdU5KU1F4UGh6RmlabzZ1R3c1M2tsRWc3ZFNBcnFrTnhmMHI1OEtMU1UtT1YtU2lzeHVfMl8teF8zWTJ4SlRyLURZNF9B?oc=5",
-      "publishedAt": "2027-01-01T13:40:00-06:00",
-      "displayTime": "1:40 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-5911050444926124310",
+      "id": "wsj-812657501848032510",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -524,7 +422,7 @@
       ]
     },
     {
-      "id": "wsj-2889856820259971284",
+      "id": "wsj-3233780445475530747",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -541,7 +439,7 @@
       ]
     },
     {
-      "id": "wsj-4241097338912211035",
+      "id": "wsj-1485501629060162547",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -558,7 +456,7 @@
       ]
     },
     {
-      "id": "wsj-7383859996079979320",
+      "id": "wsj-8149448282827715856",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -575,7 +473,7 @@
       ]
     },
     {
-      "id": "wsj-5361204615002975980",
+      "id": "wsj-760619455811465494",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -592,7 +490,7 @@
       ]
     },
     {
-      "id": "wsj-9092534727056780876",
+      "id": "wsj-2210022580407924343",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -609,41 +507,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-174732100138838514",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Lions' Jahmyr Gibbs 'good to go' for showdown vs. Bears - Wichita Eagle",
-      "summary": "Lions' Jahmyr Gibbs 'good to go' for showdown vs. Bears  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xRFU4NjNfNEFFUzMyT3VubE9QblBhTTM5OFNrWVpwME5tRWI5UXBwNmQ3MjFheVdVRFVmX3BNd00tNUM4TUlsb0F5NkgxYnZCTFZPcHQzU29sYXpxVGN0LU0yR0Jfdw?oc=5",
-      "publishedAt": "2027-01-01T13:26:00-06:00",
-      "displayTime": "1:26 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-6340606022705472018",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Report: Warriors' Brandin Podziemski (oblique) out at least 2 weeks - Wichita Eagle",
-      "summary": "Report: Warriors' Brandin Podziemski (oblique) out at least 2 weeks  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtT2lJMWl4cmtGLXRPZnRUSEhUa3VKcDRmN0JkVExaNUhRYjlhRW1wdEU4TjlJNnlTVG1LVmVkUDRNZDltTlJINHN3TndZRURsMU8tblQ1azU1RHg4SEI0SHh6WkxnQQ?oc=5",
-      "publishedAt": "2027-01-01T13:09:57-06:00",
-      "displayTime": "1:09 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-3121868784744549402",
+      "id": "wsj-5180595480882303912",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -660,7 +524,7 @@
       ]
     },
     {
-      "id": "wsj-3992366054626313957",
+      "id": "wsj-362768329907051499",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -677,7 +541,7 @@
       ]
     },
     {
-      "id": "wsj-7785088886535027007",
+      "id": "wsj-6628675714014390673",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -694,7 +558,7 @@
       ]
     },
     {
-      "id": "wsj-769027285126169124",
+      "id": "wsj-2839580625719007926",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -711,7 +575,7 @@
       ]
     },
     {
-      "id": "wsj-6634207855208997677",
+      "id": "wsj-1029223829193676568",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -728,24 +592,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2987465448713453161",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Broncos CB Pat Surtain earns extra $5 million with another Pro Bowl nod - Wichita Eagle",
-      "summary": "Broncos CB Pat Surtain earns extra $5 million with another Pro Bowl nod  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dk1sdUx6bWk1S1FWMmM5bEZGWjc2SGhhMVdzbkNZem1SUkUxVEt2YmwyZGNuOGRRdmdESkRDbkN0WmF4QUpmUy1WUkVCQzRTVFRXcEMyRHZPNWpjQlNBNg?oc=5",
-      "publishedAt": "2027-01-01T12:01:00-06:00",
-      "displayTime": "12:01 PM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-4247983058616335984",
+      "id": "wsj-2794051009147291138",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -762,7 +609,7 @@
       ]
     },
     {
-      "id": "wsj-8597724859976205569",
+      "id": "wsj-6338081048196404196",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -779,7 +626,7 @@
       ]
     },
     {
-      "id": "wsj-2685239986225635666",
+      "id": "wsj-4609146641716768135",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -796,7 +643,7 @@
       ]
     },
     {
-      "id": "wsj-8173888528558442693",
+      "id": "wsj-5130918673439052603",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -813,7 +660,7 @@
       ]
     },
     {
-      "id": "wsj-8232975146910086229",
+      "id": "wsj-8936626434970157953",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -830,7 +677,7 @@
       ]
     },
     {
-      "id": "wsj-7474436456587639431",
+      "id": "wsj-2921877368759121340",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -847,7 +694,7 @@
       ]
     },
     {
-      "id": "wsj-7899731815903836189",
+      "id": "wsj-7022578425444278452",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -864,7 +711,7 @@
       ]
     },
     {
-      "id": "wsj-5487977296027523991",
+      "id": "wsj-4029776863402730273",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -881,7 +728,7 @@
       ]
     },
     {
-      "id": "wsj-55861378262760925",
+      "id": "wsj-5962936469148472973",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -898,7 +745,7 @@
       ]
     },
     {
-      "id": "wsj-8974353259004665862",
+      "id": "wsj-7751280415107572307",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -915,7 +762,7 @@
       ]
     },
     {
-      "id": "wsj-7292137389236906598",
+      "id": "wsj-1037509502241789601",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -932,177 +779,7 @@
       ]
     },
     {
-      "id": "kc-star-8159342103052436696",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "live",
-      "title": "Xavier Worthy claps back at a former Chiefs receiver who had criticized him - Kansas City Star",
-      "summary": "Xavier Worthy claps back at a former Chiefs receiver who had criticized him  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUG0temdfRGJUNG5QbmhFMHdHX250N1B0WmxKNkNvcDNzbTk5NU1xRUZQdk1mNHFOaUNBQ2ZPMVRwRkJsSDktb2U1MzFZTGJwVGdxX0E2Y2Z4X0xNQzEycDd1WllSWmFhU3hxOVlycTNuSkJLYTRNTGRYSGNIVzNtendteUR4ZmxNeC1DZmx1M09vd9IBkgFBVV95cUxPVGhRYmNoVVF6WHU0N0hZWi1nc0NpWGRVOENmSVVaRVZ6UTlDa2Jqd1k3QXVmUjlzR3lhVVNoUWxGSGtaQzVwZXRFcFhobHRUVUpabFBtNVR3WWctOGRwWDViVWMtd3Z0R0ZrYWtrQ250UFFhN1VRYUVScDZXVjZqM3hYcjJXeGNGY0RNQ090dE5VQQ?oc=5",
-      "publishedAt": "2027-01-01T10:34:00-06:00",
-      "displayTime": "10:34 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-2446596582569315804",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Detroit Red Wings place John Gibson on waivers to relieve goalie glut - Wichita Eagle",
-      "summary": "Detroit Red Wings place John Gibson on waivers to relieve goalie glut  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOeld2d0xvU0lFdzBESW43U1VNVDliSWQtV0tjbVB0TkIwZDVRR3d1eWluWHJkV0dySE1FQkVGTjZJS2UxTWNNYjNIOFBKUXFuc1NxQ1NsazZTWjRmaHNWTQ?oc=5",
-      "publishedAt": "2027-01-01T10:29:00-06:00",
-      "displayTime": "10:29 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-7082720801737444965",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Report: Air Force coach Troy Calhoun agrees to 6-year deal - Wichita Eagle",
-      "summary": "Report: Air Force coach Troy Calhoun agrees to 6-year deal  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CUmtGckIySXBZSGJEaklVQ0hURmVLS2FaZlF1R2E1c2ttVWttUE1CT3d3eXdqdUhBb01mdXNMSlVTU2VITjNsdERkaXJPSzZXUW0wQTFwR2FaakZfejlRMDdhdzlpQmtrcDdz?oc=5",
-      "publishedAt": "2027-01-01T09:53:00-06:00",
-      "displayTime": "9:53 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-5633176376359073089",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "live",
-      "title": "Olathe School Board member resigns after misdemeanor gun charges - Kansas City Star",
-      "summary": "Olathe School Board member resigns after misdemeanor gun charges  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQemlpMTFlNnhkcmZ0UWhDdWc0V2lLRms1WXJidXRUZVlrUWxJQWZpdEZzQjhYSGdmZTk0MkdYdlE3Y0puVUtDOEl0WTdjZy1pdU1zOFRCZmE2T3hKZWl1LTZEeGJORXpMMUtQcGx5S3E2QTA3T3lmZnlPT0NFdE5vMW50VWZDbmpXOERDQ0pnWDZvUlpHMmfSAZYBQVVfeXFMT2k4WlU0cWVSSG03SENQVnhicDcyaHA4V2hNeGZPYlZKVTc2TXM3RFVhUUZJUlJ4OEVvT0Q3aGNreGNPaHlDQ0U5VlN1c2dmb0JlNG5rUVBOYTdFOUw5bktLMll2WllKV01DZWNZTTJwdnJwX1E3YlBBRXRFWlJsQVV2Wm1STFF5dXhXOUx2SEhQXzdPeURR?oc=5",
-      "publishedAt": "2027-01-01T09:50:00-06:00",
-      "displayTime": "9:50 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-5534682224288624062",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "Lisa Stone, coach with Wisconsin ties, faces life-threatening injuries - Wichita Eagle",
-      "summary": "Lisa Stone, coach with Wisconsin ties, faces life-threatening injuries  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVUEtZWM3NVNRcFBsZVhiTDg3M2k3MTNoZkgteGhFbVdKNWNFVVMzc01pZm5VdEZlVHJfNG0wamw4U0RtcENDemlXaElkTS0xZ0tRVkxUTzhtYTd4SXR1Rw?oc=5",
-      "publishedAt": "2027-01-01T09:00:00-06:00",
-      "displayTime": "9:00 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-8575692014065831672",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "live",
-      "title": "How a twist in plans 50 years ago empowered Andy Reid’s journey to NFL coaching - Kansas City Star",
-      "summary": "How a twist in plans 50 years ago empowered Andy Reid’s journey to NFL coaching  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWTR2SDZ0RkU2d2ozcjNHX3plY1AwY05ZWV8xMDdFTVhxMzlLVWpGUkppN01kX1p3Y2lWRENNWkF2RjJyd3FGOEJmellRMVhWRGZEOFV1YlpxOFEyTHdJWEVnMTRZLVQyUFR4R1YycVhoajgxM0VvNnBvZDMtY2dZTml6QXRJMlY1NnA0OE9HV0o2d9IBkgFBVV95cUxOQkVzOU40ODA3dVFFSlZMenY1Z2stZTNUNnRPbHFPX29xYUNCdm04bzBqalVYRUROOE8wU1BKY0NOSFZQM21KT09pOWtlZjBBbE55MzYyWk9nMGxDX1FnaWpwbWdBRW9EQUtiWEFCZFl4eW5WMEo1elFlaTRoNkszQlV0TkdmaHJaUHhiZUpmZU9XQQ?oc=5",
-      "publishedAt": "2027-01-01T09:00:00-06:00",
-      "displayTime": "9:00 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-7179217938927590869",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "live",
-      "title": "What’s coming to the Kansas City sports scene in 2027: Chiefs + plenty more - Kansas City Star",
-      "summary": "What’s coming to the Kansas City sports scene in 2027: Chiefs + plenty more  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLXlLcEt5NmF1ZERlR1pkQjBYN3k1b1RDVGlKOXh3RHlXQXRFYmxvUzZVQWw0LWtkNmdJS2pYYkhQRTZhbEtYUVVQcC0tSjQxNE4wUHNoR1R5NVlYMUpYTzhxQy1vV3QyaE80Yi1IQnRmRXFkVGhMbmlxaW84c2lNS3h0NFlHN21fV0N6c1dYTdIBjwFBVV95cUxNeFpyUVNzNW9HcWVOZ01FSG03WEQzdkN3bmJZN1VyZWt4QkNnWF9oNktPUW1FanpFT3Ruc3BGOEd2bmI5aHo4X1lBaUQzU3dzcm16Y0Ntd2VzZ25vTWplTjJBbUZqU3FnRWNpYzQ4SHY3LV8wSVFrSnI1VFpEU2g4TlpaRzVKWWdLckpZNTBrQQ?oc=5",
-      "publishedAt": "2027-01-01T09:00:00-06:00",
-      "displayTime": "9:00 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-2873460483247565063",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "live",
-      "title": "Shooting early in the morning of New Year’s Day leaves one dead in KCK - Kansas City Star",
-      "summary": "Shooting early in the morning of New Year’s Day leaves one dead in KCK  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMVXdySU82UlF5eUcwdlhScmdjTm5FTFdxMGtGMENpX1JpTzZkVG1ubjFrWi01Mms0a0hVUGd4TjdqOFBlclZWNTdvQjN3S2JSSG9CVzRjWVRHVUF1NU5SbC04em5JMHdITG1xSV9oS0stV0nSAXNBVV95cUxNa1FaamNPSm5ZYVA0UGNZd3d1M09zYUcwOXF4aEhWeHVnYkt6N01lZmRnLWlJQU5SX3hBcE5iTmpJcHdFQVNaazNXeFIycl9hQXMwVjJSam55SlJ0T1ZRekxueFVaMC1Yd1NocjBKS2xoejhr?oc=5",
-      "publishedAt": "2027-01-01T08:29:34-06:00",
-      "displayTime": "8:29 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-2370333650122253420",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Business",
-      "edition": "live",
-      "title": "The long QuikTrip drought for this part of Wichita finally will end Jan. 14 - Wichita Eagle",
-      "summary": "The long QuikTrip drought for this part of Wichita finally will end Jan. 14  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjU1c0tHc1FWak1oUzlESVc5cXEtaHJPeEZvSUNDaTlZWDFJT2dPeV9qZVllc2hwLWVINF9EUHF5Y05kUFFIZDZiMEVFajVTYnpiWmcxS0s4MHZrbUJkVnR3R1F2bFR2cmdTZ2ZpM1V5bHBwWGRGcFhZRkozeExsUEQ4YjVXaFJGeG5JMmFqVTNzTU5vZEHSAZYBQVVfeXFMTllLTExqcURoTjVYRmcyYkJLcVlzVWVjUThPRC1Oa01oWVRrSTc4MG9pMkg2ZzdYeG1sc3d0RmdvejZvUWR1TU9GRFQ3VjJSSkpURGR3RElSZGRTVzdoT2pTZVdSUlRwcldJcUdiSkM1eXNyc2RiMmg3TlJJN3dJRHFuTFJHbmdERGNob1V6cmhZUGtYR25n?oc=5",
-      "publishedAt": "2027-01-01T07:22:00-06:00",
-      "displayTime": "7:22 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-8108799369802220464",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "live",
-      "title": "K-State Wildcats vs. Baylor Bears: Big 12 basketball game time, TV, odds and pick - Wichita Eagle",
-      "summary": "K-State Wildcats vs. Baylor Bears: Big 12 basketball game time, TV, odds and pick  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHhpUGxlUnVhWDJ6UFlwTklTYjNaVndkVUItMnZtS3MxVU9pQU9fSUJadXFtSGluU2VLQlJlSTlac2NjVDVUcTFhOGQ3cHNGVFFuNEZDbXBob3N5ZkF5Mkw5ZVQwWlFqdG1BamhSZGJrZlFVVFBHWDMxUnl5cjU4QVNhcGR6UdIBhgFBVV95cUxNbkV1bFNGSU1vT2o3REFReEFUbDJuSEEzbXRmTUNVNU5xWXFJWGxxTmxBSGs1SXZ5Z3VNU09OcVdLM0dWbFI3X1UxY3F2VVFudjlwcFVFOHhBaFd1YjY4TmczWlZTRzhDTGtMb2U0TFJyc1B1OWROT1M2YVo0UWh5VFU4bTJhQQ?oc=5",
-      "publishedAt": "2027-01-01T07:00:00-06:00",
-      "displayTime": "7:00 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-8171652441763460976",
+      "id": "wsj-2952016370412110125",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -1119,7 +796,7 @@
       ]
     },
     {
-      "id": "wsj-8764584557301239652",
+      "id": "wsj-6883667040132728943",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -1136,24 +813,7 @@
       ]
     },
     {
-      "id": "kc-star-3204608439424826899",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "today",
-      "title": "Chiefs’ Nohl Williams is quietly building an All-Pro case after Pro Bowl snub - Kansas City Star",
-      "summary": "Chiefs’ Nohl Williams is quietly building an All-Pro case after Pro Bowl snub  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSzFxS01XejNtNW1uY2kxQzJVaUNDWnl4ZEk4YWYwamdNV2k2OXJWVl8tcmd3OURvVDZmZXl1ckFsU0w2UjhJSXQwQlpUVG1ZRFFseHI4UEJWbUFoMDFMYnRNLWpDOG1OSlpoV1BFWVZvZ2k1NGRDMGR6WkVVT2REUlNrdmLSAYQBQVVfeXFMUEdLcUFWcy1MY2YyY2RTNkF1eUVrRW14bTloaFB6S1VucTEwSVgtZzdJc1pUZXpuOUljRUlweVJTS1ZwTWZENHJ3VmxaQUFabjRKY0hHNXlvWXdQb1RqNlNnaHBDOWZPdGdtTm5NU1JhTHJrM2hiQVJ1dE5ZSjVjbFl4Tzdk?oc=5",
-      "publishedAt": "2027-01-01T05:15:00-06:00",
-      "displayTime": "5:15 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-8712906780044257327",
+      "id": "wsj-3199150042878227059",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -1170,41 +830,7 @@
       ]
     },
     {
-      "id": "kc-star-3745717175064509914",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "today",
-      "title": "67-year-old pilot killed in Gardner plane crash remembered as an adventurous spirit - Kansas City Star",
-      "summary": "67-year-old pilot killed in Gardner plane crash remembered as an adventurous spirit  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rdHJQc1NhVjJkalZBVE1yTGJnSG03aEJoSGNlWmliWnBTelpqX0dmT1J5bXVjRlk3dXpwSFEyN2lfQzJ0WnY2a3NJTWZxSXpqeWhxb0ZKbEZUVEQxWnBPYU1EaDNsNFNNUTB30gFrQVVfeXFMT1hNQTgydkx2MFBDSTBrbGVOTTVVWUc3MjRsRmdGMDA2bGwwbVAxcnU4WlFOcWl1QmUxVUJHYXZRZDltZUlYN1V0ZmFxM0tYQUxjaUwwSnRpVHp4NmliRW1qM2h3VHZIUUxzUjQ?oc=5",
-      "publishedAt": "2027-01-01T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-7871294510611750075",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Politics & Government",
-      "edition": "today",
-      "title": "It’s a busy year for Kansas politics. Here’s what to know ahead of 2027 session - Kansas City Star",
-      "summary": "It’s a busy year for Kansas politics. Here’s what to know ahead of 2027 session  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMjYwWVZsU29FNGlsc1VKS3JCSV9DSDEyMllGYzBKV3d2Rmt1SW5yQWswa0dKY2w0QUJVajcyWFBPbmlTNHAwQ0xMV3B0WEJaLVdYXzktenk1TzMxQnNNU1dGYmZxQzNoTDNYaF9GMExKdUNiT1RUbERsbHhPQdIBfkFVX3lxTE9jTkJFZWdJbWFlWEFCNmI1c1VhSkNRRGtVTkgwT0hScUY0RzFNTHRBMkRRQnBIZEl4NmVNX3o1WnNyTGo3Y29WRjlkVGlNRjJRaDBDU1Y4M2Qyd19pd1AtcHY4UGJNU1dwVmRUdFBHRTNCXzhpVjE5aEo1V2x4Zw?oc=5",
-      "publishedAt": "2027-01-01T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-2540504715053965049",
+      "id": "wsj-4462500425074928645",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1221,7 +847,7 @@
       ]
     },
     {
-      "id": "wsj-2166354718476893533",
+      "id": "wsj-2925071143709485301",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -1238,194 +864,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2776289850557916771",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "Kansas State basketball faces Jerome Tang for first time since messy divorce - Wichita Eagle",
-      "summary": "Kansas State basketball faces Jerome Tang for first time since messy divorce  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55VXZnRHU3UzEtQ1hmci1MUmJ3YWxPandPS01OSnVUYmxIc2VGa0VuaW8tUl9rVHIyX0FpRFBPSFN1V1lBNGdwNVNFc3gtQkhLd2R4OG9QSXJkcUZLbFpjVw?oc=5",
-      "publishedAt": "2027-01-01T04:28:06-06:00",
-      "displayTime": "4:28 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-3761586557977091497",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "today",
-      "title": "Missouri Tigers beat Baylor Bears in wild New Year’s Eve Texas Bowl: report card - Kansas City Star",
-      "summary": "Missouri Tigers beat Baylor Bears in wild New Year’s Eve Texas Bowl: report card  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUW1JQTh1Q0kxaS1DYld4cXc0bmQ1aWJXU2NIbjhyQ3F3Qy12Nmkya1R5TmFZWlY3RWhSQXY2OV9DQ0IweDFFWndocW4wbnUxVnFCRkViNHhBbnNtbmY2X25kZVVwb1pteV9SSDNuVFBEZkNUeE53Y0poeGJ4SG1LY1hFUFcwTFVqMFlHZ3JBcTJidDF50gGUAUFVX3lxTE5oZ3hJT3JqbTdVWWNtT0pmamh5M1NVWWFpMzBGMXR1M215TXVNWXlGLVdsSEtwUDBValJPWFZJUU81eTRzYktQblBCNUFEZGptLUh6NXZFekZQOUJpZlF1dHYybnctVktmaGtsTFZEV3l0djFzZXBWaGF3UTFHbE5Pa1lUZVlMeHpZb3RFbm1jNGVzRks?oc=5",
-      "publishedAt": "2027-01-01T01:39:30-06:00",
-      "displayTime": "1:39 AM",
-      "displayDate": "Jan 01",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-8899629735378954848",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "Wichita State wins a nail-biter over North Texas (Video) - Wichita Eagle",
-      "summary": "Wichita State wins a nail-biter over North Texas (Video)  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Qd0l3R3VXUWhiMERMMHdGaUpSTUZZQVBaNDVKTUxnLUFiS0lpMWIwWDItb3pFV0l0YlBtdEswZkdjajcycFNsTG9vREFFdU9ma3ZsUDl1bVd0WnB4eXFTWlpYbUdBb2dSWUJuQllfOUM3NGlCUlY4M3M2NzZRUQ?oc=5",
-      "publishedAt": "2026-12-31T23:33:13-06:00",
-      "displayTime": "11:33 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-8736186352791864616",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "today",
-      "title": "Mizzou coach Drinkwitz blasts college football's calendar (Video) - Kansas City Star",
-      "summary": "Mizzou coach Drinkwitz blasts college football's calendar (Video)  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0lTMGZxcUZyTjY4TmNIcUdMQjI0dllKSVE3RXhrcXA1U0R1bG9ZamJqNnNCTTdvWGhxNDVmeFIzbTYtZ0RRY3BDQ0tZeVgzMWVic3BIQlVKMXh4OVZzZ19LUHo3Wm5wbm5ONE1wMXpSd284enhuYmpCYlBtdGZDZzQzdkZnUGJJSVpDLWFfbExxeFoz?oc=5",
-      "publishedAt": "2026-12-31T23:32:07-06:00",
-      "displayTime": "11:32 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-954690382565953141",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "Famous halftime performer talks about hall of fame nomination (Video) - Wichita Eagle",
-      "summary": "Famous halftime performer talks about hall of fame nomination (Video)  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYk93dzlCNmpDNUdBcm84ZnpnLWUybmtWVFpfb0V2eXZQaUR0RVZtS3ZISFFxZHptc05BRS1SVC1TRmFvUVhkLTBkaGYtcmhBSnZJemJrZVNZaUl6c0x6UA?oc=5",
-      "publishedAt": "2026-12-31T23:27:10-06:00",
-      "displayTime": "11:27 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-1094121280259387054",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "A night in the world of Red Panda, basketball’s iconic halftime act - Wichita Eagle",
-      "summary": "A night in the world of Red Panda, basketball’s iconic halftime act  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1VS1Qc0JCeE11ZTg2QU5ESURmLVhSeFB4TzlMWkNXRkJJdVZuRUZyYjVlRVN2MDh3MUFjRDhKbGduQkowUE9xaXd2X191VzJBYmwtQzdLN1lPTlViOHVtODBkSkVXTmxEb0lNUUN3RWQwaWhEckN3MFpXa2lqd9IBfkFVX3lxTE1wMFZhb1NBd3hEWHBBWFJxVTFVZ0VYTmhHSk9yR2gxTEFfdjk4aW1PbWVIY3RpVHVieXo0aE5XUkxzWFFrY1pXaUdOcUJLXy1MSEVuU3ZKMjcxUEJBdFZucGpUcTBuRGVObjF0RUlScWZpZUZqLWFCSXNBd2Zjdw?oc=5",
-      "publishedAt": "2026-12-31T23:02:00-06:00",
-      "displayTime": "11:02 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-3581578833306698831",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "today",
-      "title": "Mizzou Tigers hold off Baylor Bears in Texas Bowl marred by late brawl, ejections - Kansas City Star",
-      "summary": "Mizzou Tigers hold off Baylor Bears in Texas Bowl marred by late brawl, ejections  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUnprbDhidi1ESVpxVjdNRS10NWY2NzZ1TTVJaG9ldXUzYjZXUjhYMy0yNU5Qc1RYLWR5SVB4aE5PYmhoendQU1I0VFZPUlRYaXJDM3dkd2E5VXBJam44cmwyYy12a0ZHb1NZQXpweUZMcGhPVGdleGhpeVZsRm1NcGF2d0xxX2pTelN5TG9xWlF2Qm9Q0gGUAUFVX3lxTE5OZml5WWxLdUxYRWtFWHF5N2E4Xy12UG9CMmUyS2NGWWRqQWlPUGR6R045TEVrdEMyUENENlF4YkJ2SVFfYU5ZanlXZ1VzSnJsRVM0WXhIMVB3eGdBVDFZeFF0dzRKd0VZY05YNXBSek9jTHRhSURPbTU3ZnE1NHVhZmpRcnB3ZUx5RXk0YTNZU3pHbFA?oc=5",
-      "publishedAt": "2026-12-31T22:40:00-06:00",
-      "displayTime": "10:40 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-6459226568473420361",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "'Holy cow!' Kirk Herbstreit stunned by Bengals' late fumble recovery - Wichita Eagle",
-      "summary": "'Holy cow!' Kirk Herbstreit stunned by Bengals' late fumble recovery  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EV2hkenpmZjFDbGtrdEhEdElJSWd0cEdPcEZLMUZZNzZRRWlhank2bW0weWZCWnR0TUs1TlhpZTVuWFREQl9GbzZVVHVnMGt1WG0yMzdFVFk5bnd2eHp5Tg?oc=5",
-      "publishedAt": "2026-12-31T22:23:00-06:00",
-      "displayTime": "10:23 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-8122968325288960452",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "today",
-      "title": "Photos from the Mizzou Tigers’ Texas Bowl victory over Baylor Bears in Houston - Kansas City Star",
-      "summary": "Photos from the Mizzou Tigers’ Texas Bowl victory over Baylor Bears in Houston  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWpFaUgyWWlMOHJqUGJhVURHcnAtTnp1Umxxak84MWlmU3FuS0ZaZFZ3VExuaVFSb1gtN2RqM3Z3dV9KWW16X1FtbGRBUzh1MGFGR1VwSmRVanVYbEw3ampxcWhtRzRGc0tfbEhGa0pIUmtWeFVXRHViSzhkU0tLcjhXRi1kUURrUE5vNXpDenNTeXZC0gGUAUFVX3lxTE5zVzdUcnMxdjBIbkFmMDF1UUk1S2R6ZDFSRS1SNEdzV0NVYUttUkduQUJPMktRYTV6RV9waVZJTExFcERFcmY1MkJkTVlsYkliQV9pUE02dEhGUjAxTlVxWkFjWkpIU1czTkEtM3Zzb3RSWWRnZnRNaEt2d3B6VTFLdkduMFpjUE43NVBWV1RRc2dUcDE?oc=5",
-      "publishedAt": "2026-12-31T22:06:00-06:00",
-      "displayTime": "10:06 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-7085838308993139552",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "3 takeaways as Wichita State survives North Texas in Will Berg’s return - Wichita Eagle",
-      "summary": "3 takeaways as Wichita State survives North Texas in Will Berg’s return  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pVktXcld0TUk5Q2xNYVhqS3ZaQWFmaG5Vd2x2X2UwTmRBY3JkZmhDWmVPNlZPZk94ZWRiSnVYWGZGd0dfWFlkaE5DUWJNc1VlUGdsZTRIRlZTWTJWUWo1UVZlU1V1dExZNEMtdmxDZFdOWmloclNoVFBjM1lzZ9IBfkFVX3lxTE9rMFZWMTZkSkFpREdYZUJ0bnE1U2MtUVBkdkFGTkE2QTJENFZDczJDWi1ZQWxLZ2J5Ty1zeFl6RjJ4bjFCX2ZiSjQtQWc2YWVqbmNtcnNkVmh0Xy1PU01TajlTVGdHeDFDa0lRYXpiQ0ZObEFIXzg2T1NHNVludw?oc=5",
-      "publishedAt": "2026-12-31T21:44:00-06:00",
-      "displayTime": "9:44 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-2335207710647572594",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "today",
-      "title": "QB Chance Thomas officially joins KU Jayhawks’ 2027 roster after finalizing deal - Kansas City Star",
-      "summary": "QB Chance Thomas officially joins KU Jayhawks’ 2027 roster after finalizing deal  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDdkQzE4MmQydWp0b0JtRmtRYk53b0tiaUNMMGdKeEVicFB3NElwRWhMWEdjNGhrTmNtaHU0SnFLWjMtQ0p2UGh0Z3M5c1RBcWtqVEFreXhuSHlvRVRVUURzeWo1bUUyNk9EdTlTdnNtTm5QQXdfd3g5NDZNWEZBMHhaTVhGd1lwZVo3MTR6Vm9PVlVmX2fSAZYBQVVfeXFMTzJzUjhBUjVQbHRwQlgxQzIwN2tMblZHYjdqbkR6VU85MWtRcExmLXE1OTQtX0hsUEJlLXpmbEFSZVVWRHJvVkhUSjNIdXowRno0eHNTZEZ1Z2NDdTBBOUhLSjJSNm5raXA1UHkzZGRkYXpHUTZjYzZ0Y2l5UEFhQUJycUFDVWNDMVhZaTFkaDVjYmZ5cXB3?oc=5",
-      "publishedAt": "2026-12-31T21:00:06-06:00",
-      "displayTime": "9:00 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-3802647450661236406",
+      "id": "wsj-3960608597707084310",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1442,41 +881,7 @@
       ]
     },
     {
-      "id": "kc-star-2869603294224196851",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "today",
-      "title": "Will they or won’t they play vs. KU? Politicians seek eligibility for WVU duo - Kansas City Star",
-      "summary": "Will they or won’t they play vs. KU? Politicians seek eligibility for WVU duo  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHFJVDJyRi1fYTZqT2RuaDhrQUxyd3ljZ19sX0Q5OTJfTWlpTXVBeUV3TXltZTJpMVBWNUs5WFJfZjZDVWZXN09rakJSX204b1RVSUFyRm83SU56U1NvVjlzTW45UTBXdDBNZjJybnVxNkMxMGtXOXFmaWowbk9mX3BCR0x4dTQ3cXBZbVowX190LUdJamfSAZYBQVVfeXFMTkFtdVpMekdtYnpfSWJGclV5UHl2LUh6d2t4YXlIUmEwYlBEb1VxMk5MdTlPTE9tT1JHN3dfY1hCRWtJVVlpTnduZXZ5cjZWamloT012eGtIaGpvVVk3czR5LWdYNldZZl9xWnlOeDBOaTMya2ZfbFBoVFBGZUJ0bWZXQXZEOGppbTNTUTJoTG0xMExmb293?oc=5",
-      "publishedAt": "2026-12-31T20:51:06-06:00",
-      "displayTime": "8:51 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-6602100677259317600",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "Donovan Mitchell, Cavaliers add to Clippers' road woes - Wichita Eagle",
-      "summary": "Donovan Mitchell, Cavaliers add to Clippers' road woes  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZX1p0OXNKajF6aHRRdTVvWmRfcWxPNjlKeDNsY25qeG1vb3kwTl85bC1LUlhwZFh6VVNmVlkydGU5TEQwVm81eHU2WURORWVrUG5RdTVLXzk2RE85OHVlMm9qTFd3QQ?oc=5",
-      "publishedAt": "2026-12-31T20:34:00-06:00",
-      "displayTime": "8:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-5094370998202267367",
+      "id": "wsj-1284445602605777238",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1493,7 +898,7 @@
       ]
     },
     {
-      "id": "wsj-5717869472057426459",
+      "id": "wsj-535434306222781841",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -1510,7 +915,7 @@
       ]
     },
     {
-      "id": "wsj-6615192859158612671",
+      "id": "wsj-5165983459513530709",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -1527,7 +932,7 @@
       ]
     },
     {
-      "id": "wsj-1023548299269916330",
+      "id": "wsj-2900017654167219637",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1544,7 +949,7 @@
       ]
     },
     {
-      "id": "wsj-6095550603394455087",
+      "id": "wsj-4791398342983089742",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1561,7 +966,7 @@
       ]
     },
     {
-      "id": "wsj-5777608131220297013",
+      "id": "wsj-8393833464373114203",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1578,41 +983,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2455142199741655322",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "Texas QB Arch Manning focused on Rose Bowl amid uncertainty over future - Wichita Eagle",
-      "summary": "Texas QB Arch Manning focused on Rose Bowl amid uncertainty over future  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qakZqNDlnc2QtM0VBbGlnU0FIWXJaOWZySDFLbTVhb1p1NFVMbjZkZzh1RE0ydV9oaVItTmQyZVFFWWFRYzdLSFJWZGhENHFvR1J0TmQxekJYaGxaMG1QcGNPQUxQbTN2QnJz?oc=5",
-      "publishedAt": "2026-12-31T19:35:00-06:00",
-      "displayTime": "7:35 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-4938044435713219969",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "today",
-      "title": "Trinidad Chambliss leads No. 21 Ole Miss past No. 12 USC in Las Vegas Bowl - Wichita Eagle",
-      "summary": "Trinidad Chambliss leads No. 21 Ole Miss past No. 12 USC in Las Vegas Bowl  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pT1V4U0wxNGx5bmw5Yng4N1VwcFNZdDFNVFhlazM2M0lmR1pmbEVsaWYwY21PWVgzQ3Brb05FYnRRRGtqUkpWN1J4S0JVYWhPdE53RnVGRlRZQlJ2d3VDN0VWX1lVYUdQTTBj?oc=5",
-      "publishedAt": "2026-12-31T19:33:00-06:00",
-      "displayTime": "7:33 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-7000232967262129217",
+      "id": "wsj-7112528103359733223",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1629,7 +1000,7 @@
       ]
     },
     {
-      "id": "wsj-6994574350094180296",
+      "id": "wsj-1229467323563520880",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -1646,7 +1017,7 @@
       ]
     },
     {
-      "id": "wsj-2793597162689620029",
+      "id": "wsj-5621805114048256855",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -1663,7 +1034,7 @@
       ]
     },
     {
-      "id": "wsj-8255981336068142408",
+      "id": "wsj-3711021320595798933",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1680,7 +1051,7 @@
       ]
     },
     {
-      "id": "wsj-4207770157145367323",
+      "id": "wsj-3239509298624527480",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -1697,7 +1068,7 @@
       ]
     },
     {
-      "id": "wsj-4194533953636588294",
+      "id": "wsj-766104487282877977",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -1714,7 +1085,7 @@
       ]
     },
     {
-      "id": "wsj-5503728825413114580",
+      "id": "wsj-705750629363542937",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1731,7 +1102,7 @@
       ]
     },
     {
-      "id": "wsj-8465686209222287115",
+      "id": "wsj-3985985064159655617",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -1748,24 +1119,7 @@
       ]
     },
     {
-      "id": "wsj-6436448242576213333",
-      "pubId": "wsj",
-      "pubName": "WSJ",
-      "section": "World",
-      "edition": "today",
-      "title": "Opinion | Trump Plays With Fire on Taiwan",
-      "summary": "His recent comments suggest he is changing U.S. policy to favor China.",
-      "url": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_worldnews",
-      "publishedAt": "2026-12-31T17:34:00-06:00",
-      "displayTime": "5:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wsj"
-      ]
-    },
-    {
-      "id": "wsj-8592594500080438138",
+      "id": "wsj-7704093250476650204",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -1782,7 +1136,7 @@
       ]
     },
     {
-      "id": "wsj-2513921981679313426",
+      "id": "wsj-2251741537283836490",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1799,7 +1153,7 @@
       ]
     },
     {
-      "id": "wsj-6469384841078036911",
+      "id": "wsj-7851355657736688797",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1816,7 +1170,7 @@
       ]
     },
     {
-      "id": "wsj-4540284169148371542",
+      "id": "wsj-7353259794488698887",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -1833,7 +1187,7 @@
       ]
     },
     {
-      "id": "wsj-5578341294007575231",
+      "id": "wsj-1206609479078076389",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -1850,7 +1204,7 @@
       ]
     },
     {
-      "id": "wsj-7786796181187667878",
+      "id": "wsj-990540115229031702",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -1867,7 +1221,7 @@
       ]
     },
     {
-      "id": "wsj-2181954970491240599",
+      "id": "wsj-3739107197209336416",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -1884,7 +1238,7 @@
       ]
     },
     {
-      "id": "wsj-4206978460006644608",
+      "id": "wsj-4475017688873265126",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1901,7 +1255,7 @@
       ]
     },
     {
-      "id": "wsj-5940558365943762502",
+      "id": "wsj-8576729989648241579",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -1918,7 +1272,7 @@
       ]
     },
     {
-      "id": "wsj-6545428971534193118",
+      "id": "wsj-3321204090879214788",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -1935,7 +1289,7 @@
       ]
     },
     {
-      "id": "wsj-4603896164814905848",
+      "id": "wsj-186368797026386639",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -1952,24 +1306,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-872212920325335450",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Here’s where to call on New Year’s Eve if you have complaints about fireworks, noise - Wichita Eagle",
-      "summary": "Here’s where to call on New Year’s Eve if you have complaints about fireworks, noise  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5USkJNMklWTS1ReldoaVpkOUtvVmxlaUV3THQ2dEZEd1dmUVNHaGtoNEt5TV92M3dqTzVKY2pVZ2lhbnA3dXY5V2ZlTTdYS3FNczFNRWJ6TEM2X0FxYTRqelpnWVdjUdIBZkFVX3lxTFBGd0Fwb0JsMEFobTM4S3NDUXZqRTVMQzRpZXJRY0hiU2Q5bDQ2d2hkTnpRZkpQVU9qMmpITU42NXh1dm5Xd1pyZ2Y5UnZGNjRjaFNfdUdITk1wd09WLVNHeTJiUGR6UQ?oc=5",
-      "publishedAt": "2026-12-31T16:05:34-06:00",
-      "displayTime": "4:05 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-9131768597325010496",
+      "id": "wsj-8822913806398692565",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -1986,7 +1323,7 @@
       ]
     },
     {
-      "id": "wsj-7759821956120775627",
+      "id": "wsj-45111081303223185",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2003,24 +1340,7 @@
       ]
     },
     {
-      "id": "kc-star-3305592087184718790",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "National ice cream brand says a Kansas City location is ‘coming soon’ - Kansas City Star",
-      "summary": "National ice cream brand says a Kansas City location is ‘coming soon’  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0tXNFBtZG5CZW41WTdISXVWQUVFZzF6Vk1RSGVvZkRLZ2pqMjdab2QzamY0V0taV1k0aVZPTGoyOHlEYnJnRXlxRWVWNjVhWjVMS3U3dlV2SXUyb3otUElIUHJPNkkzZlllQVFfMEkzRXhvZUlFMW5mMGJzdTBqZlZGOUpKVlnSAYcBQVVfeXFMTmlxQWs4WG1OTTl1LTBZM3dfRHNEbm5LRHJHaGFnVVhKNDRTQjNKUUtnRXBFXzZFVXR6R1JsdDdqenh4Q0phZXlUdGlaWGtSWFh6MklfY3dZMmd4b0MwOXoyMDhFeHhvaXRhdWZtMVI5VU9IQmkwQ1FEUkdmUzIxMzcyX1JPMUJN?oc=5",
-      "publishedAt": "2026-12-31T15:55:00-06:00",
-      "displayTime": "3:55 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-6883207699159120052",
+      "id": "wsj-4418839684624573954",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2037,58 +1357,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3058771335238761533",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Wesley Healthcare, Blue Cross reach last-minute deal for coverage - Wichita Eagle",
-      "summary": "Wesley Healthcare, Blue Cross reach last-minute deal for coverage  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BTmx1OXYxQ1piQXEweGJnbFVjSjdRbTdZdUJibl90VVNKeHRld1Vqa3dFYzhuX0xXelhWUnhkb3NRd3RxZXFHeFpwMHdLZldTZk1pSHZpTDJ6VVp4TFkxeW5FU2JBTWZUOEpmYUdFdUo2WG5hUm5jdWpn0gF6QVVfeXFMTmIyU2JyRW4zcTZFU3F3cV9XdGV6c0RCc25JbE5WTVNfdE9Pd3NmVWZpcWREcEtwOENWY2VhelpYNEp4RFo4cko4NDhIMVhEdzZ2UENHUWVYbC1TeURaTE5YQ3lfZi0tc0VwT3lBVHJyWmw3M2xFNFdiOXc?oc=5",
-      "publishedAt": "2026-12-31T15:53:00-06:00",
-      "displayTime": "3:53 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-3230466178803703490",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "What awaits Sporting KC & Current in 2027? Both teams must bolster their attack - Kansas City Star",
-      "summary": "What awaits Sporting KC & Current in 2027? Both teams must bolster their attack  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RM09UeFVPNzJ6NlhlNldUa1d1QnNxZnE4Wnc2M2cyM2ZkUnNqZ0EteDlES29ib1h6ZFhuZXlzLWNPYkUwRHJYWG9OdDBCdGExYmQ4R1VCa0NnUWcxWXVlMUZHUF93QdIBZkFVX3lxTE1fTThZOUVWVFprQTZibXlDWUEtT05TbjVENkVzVHFtblpPT2Mwd05fbHE4YnQtUmd6WGd6UVEzbUdUSFkyVXk2bi1XWU1Gek9vWXVaTnhhTmN4dzJ4UHlRWnRuU0gyZw?oc=5",
-      "publishedAt": "2026-12-31T15:34:00-06:00",
-      "displayTime": "3:34 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-1722672474265925274",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Victor Wembanyama, Spurs win 7th straight, cool off Hornets - Wichita Eagle",
-      "summary": "Victor Wembanyama, Spurs win 7th straight, cool off Hornets  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rcmRjeWZfdmRLN0x3LWNlaWtaWkd6TWh4SjFIdkV2RTBOcWo3aUQ5eU5CdHdlalNtb3BtcjNlaE90NGVGMVY2NTVNeFkxSDNuSWNxOUFhQ3hySklOZjJzTzJWanNRZw?oc=5",
-      "publishedAt": "2026-12-31T15:28:00-06:00",
-      "displayTime": "3:28 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-7029031371770101918",
+      "id": "wsj-2770779827041670154",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2105,7 +1374,7 @@
       ]
     },
     {
-      "id": "wsj-2268657828844295177",
+      "id": "wsj-494982361133369608",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2122,24 +1391,7 @@
       ]
     },
     {
-      "id": "kc-star-2353936947908212433",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "De Soto rejects proposed data center ban over ‘fatal errors’ in resident petition - Kansas City Star",
-      "summary": "De Soto rejects proposed data center ban over ‘fatal errors’ in resident petition  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ScUNBWkpVZGFGWU9rdjFPMVJUWG9SS3phTldFZmllMGhMSjRnQkF4TG1ucGYxYnRTTU8wQkYzQWEtTzl2c2xmTnY4N1B5aDd4WWREdUJUZldzMGo4SW4tamg2dkNpZDFibW8tY0FhRm0teS1qYjFVSElaWktPaGvSAX9BVV95cUxPbkdsRUhEenlHM2dJUW1PeE9BR0w0ZlIyeE12T2J3dVNKaDQ4Q05pY1BmWkozYUx1RUxIOWg4UXFIbkVQUE9CaE9GdWRlaXhXa0VDeGE1WXNrbWhsQ1U0cjNRcGw0ZjRYTmZjenV1YzFzYzNuLUtWMFV4SGVCWjA4?oc=5",
-      "publishedAt": "2026-12-31T15:07:04-06:00",
-      "displayTime": "3:07 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-217040822681204966",
+      "id": "wsj-6048805251530677116",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2156,7 +1408,7 @@
       ]
     },
     {
-      "id": "wsj-2878798461727215195",
+      "id": "wsj-9039106965353194562",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2173,7 +1425,7 @@
       ]
     },
     {
-      "id": "wsj-9201638695349588975",
+      "id": "wsj-121353608020323263",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2190,41 +1442,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7814463117637840558",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "After failed Broncos trade, Chargers LB Daiyan Henley has missed 7 straight games - Wichita Eagle",
-      "summary": "After failed Broncos trade, Chargers LB Daiyan Henley has missed 7 straight games  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOWE9CQmdGcVNtdENFU21JTXhzdndpZXpmdlpJY2ZxVHIza0doMWpwcmxpR3FuNXZvbkdjdlFmSnpNY2NJaUdCQjR5RFVZWjRJZER5d3YtQTNzLUdVc0VrYQ?oc=5",
-      "publishedAt": "2026-12-31T14:48:00-06:00",
-      "displayTime": "2:48 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-4219558341560338588",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Xavier Worthy among 4 Chiefs listed as out for Saturday’s game at L.A. Chargers - Kansas City Star",
-      "summary": "Xavier Worthy among 4 Chiefs listed as out for Saturday’s game at L.A. Chargers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUxRTTczNVNLTXloeFZkZFVHQkFsM2toTGQyRW4tWnl1dkRZMEdsVVlVQ29FWmx4MkstQVZBNndNY2pkZjF2ckt6b3Q5cndmOXhQZlI1NkZtR2o3XzVjbUtzUDk1X0xNel85a2hDM3g5Q3VZb0lmRHhYd0luOEU2VzlhT0_SAYQBQVVfeXFMTlZhbHJzclNDaFV0VUo2cVhOQjBRRjJpbTFKQzlQWG9IZnZfUGRqQW5LQVdrbHFqa2YwNW03cnJTa3JJMWZnWHIxUm5mbDJnWFdLM2hRSDdHMlN5RFhzekNXaUUwaDMzcmVJcUtETzJEbVpobzNNeFdBc3JSV0djOUZRcWNC?oc=5",
-      "publishedAt": "2026-12-31T14:46:19-06:00",
-      "displayTime": "2:46 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-150502118095064056",
+      "id": "wsj-7797042724529570162",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2241,58 +1459,7 @@
       ]
     },
     {
-      "id": "kc-star-3203307009367935236",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Incarcerated man sentenced for killing Lansing prison inmate, hurting officer - Kansas City Star",
-      "summary": "Incarcerated man sentenced for killing Lansing prison inmate, hurting officer  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00ODBPbVZQLVJaYklmV09XOFBVQV9wZlVVUXozc1ZuTzhkdHJkV1MybmVYOVhtbnB6bkRoUUFIdDNTMGFHbVhMNXVMS0ZLOVVTWTYycExVQ1pCT0VWZWlldFBpSVFPbkl4dDI00gFrQVVfeXFMTkxlb1VtdnY2T0V1T2NoU093NjBfbjV1YmI0SHhWbWI2OEZrbEdqeDN2SVhqSFNRTmFPMEhCeEo1a3UtaFM4OUUwZEV6Z1NNUzk1aGJIQ0xESHBYSG9kdk5LZUFkWElmV0trXzQ?oc=5",
-      "publishedAt": "2026-12-31T14:31:00-06:00",
-      "displayTime": "2:31 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-291562498905540446",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Politics & Government",
-      "edition": "yesterday",
-      "title": "New Year, new laws: here are some of the laws that take effect in Missouri on Jan. 1 - Kansas City Star",
-      "summary": "New Year, new laws: here are some of the laws that take effect in Missouri on Jan. 1  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCSlhKX2xYNGdjdmhtNFFaYlFmMmw2SkxoNEIzLTEySUJBVXlTRzlla25ScVJJQjVmUEpWTlMyTHFMQVpLUXJUQTJYRDU4bDY3QmtjX1AwRzY3YkZEeGFubm5kUVlOWUloQWJIOVRzRmY2dFc2cFRNb2E1VHBBZ9IBfkFVX3lxTFBSdUVXVmp2dlhKeEVWOUFKNmo2OW1YZVJZYzMtaElmcDFFYWVBbWFERk9MY214YzFFZzhVaWxzUENSVVZnQkthdVk2VUF6Y0l3d0NPQm0xX0R6MjViMzhXYjR5eEU1NUxDMU9SWXVMRXU5dFVSVXVSRzhlaUpxUQ?oc=5",
-      "publishedAt": "2026-12-31T14:27:00-06:00",
-      "displayTime": "2:27 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-5778619198583420883",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Fantasy Football: Should you start Quinshon Judkins in Week 17? - Wichita Eagle",
-      "summary": "Fantasy Football: Should you start Quinshon Judkins in Week 17?  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Nck5hRmY0SXRkMTYyam03aE1PajBhWU9vMExSY1VjTmMtcXM1ZWlnYWFoNVZISEZEWUxVaWt5MDJaSWhndlZtbmxNeUF6RzNQYnVZNDF4QksyYkF5TGJ4Vg?oc=5",
-      "publishedAt": "2026-12-31T14:25:00-06:00",
-      "displayTime": "2:25 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-1311580223340231032",
+      "id": "wsj-5598120160360706816",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2309,7 +1476,7 @@
       ]
     },
     {
-      "id": "wsj-1012551988089657552",
+      "id": "wsj-6564201064645435271",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2326,7 +1493,7 @@
       ]
     },
     {
-      "id": "wsj-6356711990837179313",
+      "id": "wsj-5601378566418755082",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2343,24 +1510,7 @@
       ]
     },
     {
-      "id": "kc-star-4951039789176990320",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Popular Kansas City restaurant closes ‘until further notice’ after flooding - Kansas City Star",
-      "summary": "Popular Kansas City restaurant closes ‘until further notice’ after flooding  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEZ3WmtZNHU5VDNxQ043eDhxLVdrdzR2c0R1Zm1WWUE2VFNPLXRNaUs3UmcwZS1rdTdEcWtRMzdBLVJ5bnY4QjA1Y05tSHNSNWZEQV81emxkNUF6MkxOamZPN1JLZzhsMXhfM3dNbFg2Z3RqUkNzYmVjc05uQ2UyTlE3Rk9mYkXSAYcBQVVfeXFMTlF0NjJHb2lyMHRVcTB6WDB2ejFVWW16enA0ZTJXbmxXYWFPcTdFYXVycDUxaGoxLWZQelBLejUtUGc2TjRhaGFBeG1uUG9QdFlzYkNfTWgzQkJzM3Z2d0RrS0UxcUN2YVc2dmV2bGZrdEpLTFh1N3RDcjUwa1JzMW96TWd5NXpv?oc=5",
-      "publishedAt": "2026-12-31T14:03:00-06:00",
-      "displayTime": "2:03 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-3125716916012815681",
+      "id": "wsj-4996234558035132207",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2377,24 +1527,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7700745839186506148",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Vikings release veteran QB Carson Wentz - Wichita Eagle",
-      "summary": "Vikings release veteran QB Carson Wentz  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84OWprUHZ6M2tLbG1BM0RCbEhQME5XN19sNW9nZEJibzFaNUtVdnRMcDBfOUNqUlkwaFBwaWwtNE40Y3pIU3EzSkx2ZXIxY25PTmk3bndSUk45OXB6bXJFNTJUQnRYUQ?oc=5",
-      "publishedAt": "2026-12-31T14:02:00-06:00",
-      "displayTime": "2:02 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-1384197474033901458",
+      "id": "wsj-7169353403756999374",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2411,24 +1544,7 @@
       ]
     },
     {
-      "id": "kc-star-244274215632784346",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Johnson County barbecue restaurant has opened, with lines out door - Kansas City Star",
-      "summary": "Johnson County barbecue restaurant has opened, with lines out door  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU3QyVE5RWDdpbkhKOGdhQklmRW81M25iQUp2ZWxPam9XcU1mdjZncGxVNXNwZ2VYSF93Z2pBbzNUbkRHM3dkeUFfcDgwWDU4U3RzTHg1Smw0ZHhXbjMyQkJJYUhmQlg1b3NHcGhac0h6WUJwcUZ3akVUQ1FUSlh4akxYa1RpdFnSAYcBQVVfeXFMUE9EQW1QVU1SRW0yZHdDSmt3YTdmODFlS01QUTRLSDAxeVVDbVZaLVExdFFiTGpvMGUzWExyc0U3TV9uazBWNEV4c0o5Szl2V3FNaTJFUTVSa0lEemNYRHg0QkdtTGFTMWJZbkl4eVVWM28xVTlvUTRBbHZERlUyOTZhR0tEbGFV?oc=5",
-      "publishedAt": "2026-12-31T13:43:07-06:00",
-      "displayTime": "1:43 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-7679264780499985715",
+      "id": "wsj-5376230850574072049",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2445,7 +1561,7 @@
       ]
     },
     {
-      "id": "wsj-7663598257592108640",
+      "id": "wsj-1489124944698937602",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2462,7 +1578,7 @@
       ]
     },
     {
-      "id": "wsj-1396135367837980824",
+      "id": "wsj-4840621041944455493",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2479,7 +1595,7 @@
       ]
     },
     {
-      "id": "wsj-4271257467987867253",
+      "id": "wsj-5994807877761201808",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2496,24 +1612,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7356017462142911374",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "This stat could be a good omen for Broncos' Super Bowl chances - Wichita Eagle",
-      "summary": "This stat could be a good omen for Broncos' Super Bowl chances  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yb3JkcVBJakF5WkdPSW1OLVREbzAtWHFlYktnc294T0VCWmNZQXFuRGxfVlVvajdCd2NMa2hWeW1MeWJCMkVxaEVHcm8zU01BanhwaTNtck1ocHFKdWRIaQ?oc=5",
-      "publishedAt": "2026-12-31T13:00:00-06:00",
-      "displayTime": "1:00 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-2953329836569524427",
+      "id": "wsj-1337293524163265078",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2530,7 +1629,7 @@
       ]
     },
     {
-      "id": "wsj-2905977757853306044",
+      "id": "wsj-3600929362388680576",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2547,7 +1646,7 @@
       ]
     },
     {
-      "id": "wsj-2823866365899763614",
+      "id": "wsj-2401069576339350085",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2564,7 +1663,7 @@
       ]
     },
     {
-      "id": "wsj-4722465942529193905",
+      "id": "wsj-6765884965228730081",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2581,7 +1680,7 @@
       ]
     },
     {
-      "id": "wsj-2755055449563926126",
+      "id": "wsj-2451358523213652164",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2598,7 +1697,7 @@
       ]
     },
     {
-      "id": "wsj-6276551508573951029",
+      "id": "wsj-4882430641162081780",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2615,7 +1714,7 @@
       ]
     },
     {
-      "id": "wsj-8948531668338769761",
+      "id": "wsj-6222226900747915243",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -2632,7 +1731,7 @@
       ]
     },
     {
-      "id": "wsj-6630846826742389693",
+      "id": "wsj-5042402569571583616",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2649,7 +1748,7 @@
       ]
     },
     {
-      "id": "wsj-3615671878354947590",
+      "id": "wsj-9119539968080020547",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -2666,7 +1765,7 @@
       ]
     },
     {
-      "id": "wsj-7967250599558692086",
+      "id": "wsj-5015654717261671965",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2683,24 +1782,7 @@
       ]
     },
     {
-      "id": "kc-star-7136841000706961193",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Mizzou hoops team dismisses suspended big man Jaylen Carey after recent arrest - Kansas City Star",
-      "summary": "Mizzou hoops team dismisses suspended big man Jaylen Carey after recent arrest  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEhLbHB6R3BWRUkweTJSWDhHaTBSVC1ySDFLcHNvS2FQbTdUMjFaemZNc3h0Uk9iMjJMZjYzcHRvY2ZiSjNnZFBoSTVuNHdfbWxZNEFWZ2tPV0Q0STg1SGFZTkpFOHRmWWEydC1BWEo2WXg4dGFMelBUSFZ6dXdOWDFrakhhT1hnb0RNV2lRUTQ5WU5z0gGUAUFVX3lxTE5XQk9MY2JYS3NNTGJyQ2pteThDS2tGa0E0TDFQWTZ5Zl9KQjFCcVRya1doY3JwY3lkRDJnQzIyam1zMG9lX3RZS1Z3NmVPWVZMVUtFOTQzSl8wS2lTTm9qNk8tbHBUMUVDakhLWDhOUjVoU0ZrV3RhYllna1RPcU9zMzBVbkgxZEVCZW1NX05BNHVJcjY?oc=5",
-      "publishedAt": "2026-12-31T12:12:00-06:00",
-      "displayTime": "12:12 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-5428054808696666343",
+      "id": "wsj-6785334375975695244",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2717,7 +1799,7 @@
       ]
     },
     {
-      "id": "wsj-1798840115220074107",
+      "id": "wsj-1990098557189462619",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -2734,41 +1816,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2525917960233365240",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Broncos have 2 players on CBS list of Top 100 all-time NFL players - Wichita Eagle",
-      "summary": "Broncos have 2 players on CBS list of Top 100 all-time NFL players  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ia29Db3RFSUJZMlZvOE9RX2hpUjM4X3d5VXoyY3J1UDR3Rl9PZUZLQy1xYldmMXl2QmZjSnNnTElLZ2ZjNWh5elJ5NXhuQV9OVF9FS3JlS2hIdjZXTVpRZA?oc=5",
-      "publishedAt": "2026-12-31T12:01:00-06:00",
-      "displayTime": "12:01 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-3491941802053607653",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle subscribers' most-read stories of 2026: Trump, tragedy and local change - Wichita Eagle",
-      "summary": "Eagle subscribers' most-read stories of 2026: Trump, tragedy and local change  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KWFM1TFptYllKRWNoMllydU11YktWaFUzazlZNmZmYy0tN0k4c2V1VEdLMGlXYkhBeFpGRWJCdDU4MkpFb25UNEJrTks1cDJVeWY3b0x0QWNfc0hhdTM0SWJIajViUdIBZkFVX3lxTFA2UW1iZzNKNEw4QktET0l4SVN6LWNrUXllYmwtTmRNSVVTMmhlUjROV0tYVnl2SG9PWldiY0FQOVhxS2JFa0E2My1PczdrQVdaelc1bHZRMndCNl94cnhjZGFqNmhjdw?oc=5",
-      "publishedAt": "2026-12-31T12:00:46-06:00",
-      "displayTime": "12:00 PM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-351988986326924132",
+      "id": "wsj-8183187551549371597",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -2785,41 +1833,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2040678735504384131",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Reports: Daniel Jones bypasses Giants reunion to stay with Falcons - Wichita Eagle",
-      "summary": "Reports: Daniel Jones bypasses Giants reunion to stay with Falcons  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdkZlekNVRVNtSWUxRVpteXNsb1RUanhEcGR0UWlZVkJGUDNPSVU5cE1wQUhIaVhsYndUbkVYOEctVExkaW9xdmxpUHQ0cWRVeHNTWTZyMEdxaDd4U1BPR3ZxaHNNUQ?oc=5",
-      "publishedAt": "2026-12-31T11:35:00-06:00",
-      "displayTime": "11:35 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-274050573374629436",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Broncos select WR and OL in 2-round NFL mock draft - Wichita Eagle",
-      "summary": "Broncos select WR and OL in 2-round NFL mock draft  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VOW5YS01WZGc4NTYwdGpqT2hzd3dqNU1paTNfaUtibURYVmdtYTVKczE3WFRncVc1RWJheFhJWUVvSC1wSUtHeXNUb2hlbVdGLXEwQWRzLS1VN3E3ZW5WLQ?oc=5",
-      "publishedAt": "2026-12-31T11:30:00-06:00",
-      "displayTime": "11:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-3326293887763860306",
+      "id": "wsj-6035498169614663673",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -2836,7 +1850,7 @@
       ]
     },
     {
-      "id": "wsj-1999633531313265920",
+      "id": "wsj-2982493367841077944",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2853,7 +1867,7 @@
       ]
     },
     {
-      "id": "wsj-2493482142273245762",
+      "id": "wsj-2074684843231369234",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "U.S.",
@@ -2870,7 +1884,7 @@
       ]
     },
     {
-      "id": "wsj-2884504637461976625",
+      "id": "wsj-6556133636312335626",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2887,24 +1901,7 @@
       ]
     },
     {
-      "id": "kc-star-6330856651555787830",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Riverside family waits for answers after son’s killing in Florida: ‘Excruciating loss’ - Kansas City Star",
-      "summary": "Riverside family waits for answers after son’s killing in Florida: ‘Excruciating loss’  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kYkxKWTZHY1lPcURqcUdhLUh6QWFRY1djLTdEZ3RUdlV5ekNnUy14ZWFrSi1RT2xIT2R1NDhJMkpRRjRBQWp4UXljekhpVHo2TVlBaUZlejFkSFZLYzZaakp6UVdyUGxjT0RN0gFrQVVfeXFMTnZXbFVad212dGczdTR0TUZMR2FaX1VHcExKTkhROHQ1elZ5UFhBZmtfR0ExQ1BGcUlvQ2VxNy1mNUFVUUwyWWNtQS10aDRBai10a2lnUzFjSDlTMzlTd2NabWlKdlZ2c19lLWs?oc=5",
-      "publishedAt": "2026-12-31T11:12:00-06:00",
-      "displayTime": "11:12 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-5866289068208120491",
+      "id": "wsj-8014678975001594109",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2921,41 +1918,7 @@
       ]
     },
     {
-      "id": "kc-star-7468117851346329615",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Chiefs’ win over 49ers was most-watched Sunday regular-season game in NFL history - Kansas City Star",
-      "summary": "Chiefs’ win over 49ers was most-watched Sunday regular-season game in NFL history  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGtDX2xjVWtFY21fdlVBQWJZNVJiSUxBR20xNWZiNE1YWlNvQkZkYzJaenAwQ2N5OXQ5VWpKWkpnNnUxRUd2SmVxVTdqTENCSEd3OU9ZWURWdi1sRTV3N1hkU285a1NXbGMwOU1BSDh6dm9ldDd3SU9ValBsUFlWUzJmUE3SAYQBQVVfeXFMUEVqZllEX1ByNTNjYjBucFF6bXI4MzZoY2c4RC1qakpfc196S0JjODBYcVpYa0FNS3FIUThmQWFsMFBvc0dLb3NTdHBLOWlYd0xjbld1YTFQZlYyTXhCQkxVSVpVeGJwaVpYelVzdV9ySVBuM0NIS0I4akpLdmM3alBFbkgw?oc=5",
-      "publishedAt": "2026-12-31T11:00:00-06:00",
-      "displayTime": "11:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wichita-eagle-1170053643754992225",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Kansas State has played many games against former coaches. Jerome Tang is next - Wichita Eagle",
-      "summary": "Kansas State has played many games against former coaches. Jerome Tang is next  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWtjQmdjTk1va01ESnZSQnM0c3BLckNLM0hLNDIxZUZqZGwtczZDQlY4MFh5djlTLUFVQW1fdm5wNzBXX0VWU1BQVnZ1c3drQUtvQlh4R09iWGVWR0hvWVI0VGFwWDhNdkJhVm84bzVGazhPYWtFODBUc3F4Y2ExWWJzS1poUdIBhgFBVV95cUxQeEN5dXdvbEpMUU9Fb1FYZER2VEV0WnNzbjRwSjl4REVMR1JULTdZV210dVI0Q3Z2ZmlyQUZVV2xxempsUU4yNWpoRGdjblNoSEdLVHlfdzJsVDZuanJueXFhay1pS0c1Q2pyS3FrbEMyQ0M5dnlabXVwb1FaeHFLeDNockpIUQ?oc=5",
-      "publishedAt": "2026-12-31T10:49:31-06:00",
-      "displayTime": "10:49 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-7218671175916833238",
+      "id": "wsj-3897708657998310302",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -2972,7 +1935,7 @@
       ]
     },
     {
-      "id": "wsj-6180490850301250586",
+      "id": "wsj-3629400377801632558",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -2989,24 +1952,7 @@
       ]
     },
     {
-      "id": "kc-star-3770644580452102854",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Teams that defeated the Chiefs this season have suffered from a strange hangover - Kansas City Star",
-      "summary": "Teams that defeated the Chiefs this season have suffered from a strange hangover  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1ZBdDNxY3lPUWJrTmRfbTUxRHJRWlZqV0lCWl9RMUlfT1piWXdSNDRpQjZWVjI4NXJIdHNBOGFPTEUxUHZxWkRWanM5b001d0I0ZkNHcWlwdC1Cb2JEblpaejFnTi1xWmR5b18tNFRnX01WLTlUb3FBdlByN3ZiYVpjTDNsNnFMdVlFb0tkLXk4d9IBkgFBVV95cUxPX0s3NERWV2VnYkVobUdXTTAwQzNlMlJ4dGhIczJZZmNnVVhUSlpzWUs0dzBTendIWXB6UFRkdnNFRFVhZVNqWm5pMjlQaW16TldDTDdiX1UzaGNrQVlmT2lNVkhSa3pwS0VmaGxiSV96c1E0d3dncjBGYmdkc0kyYUZ6OU0yanNZTS14Wm1EbW1HUQ?oc=5",
-      "publishedAt": "2026-12-31T10:30:07-06:00",
-      "displayTime": "10:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-5633805963809188400",
+      "id": "wsj-7059468165985830940",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -3023,7 +1969,7 @@
       ]
     },
     {
-      "id": "wsj-7663143237489580837",
+      "id": "wsj-1807601116389705950",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3040,41 +1986,7 @@
       ]
     },
     {
-      "id": "kc-star-4754508523765908704",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Chiefs fans will hear a new voice calling Saturday’s game against the Chargers - Kansas City Star",
-      "summary": "Chiefs fans will hear a new voice calling Saturday’s game against the Chargers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHotRmRWV2ZaZVc0TWY0Q01BMVloN2VQbDJPcEtkem1zSzh1UzQ2aHhTVGRNMW9fdTF6eUtjZUNuc1JQb09xSE5xUkJCRDVwcVVLZWU0OU9fVFVQX3lGRW41cE02OWpsenlpelIzVnc4TVI4dHFlV012MXdYd3NqQzlqa084T0NKRVpOQ2VXMW91QdIBkgFBVV95cUxPUDA0ZTZzYjltckxNTS02ZmRxVUVZeWdHamwtTll1dk4yb3draUcydE9wSE92QTljYXliSUFjSFhIZ0l1UjgtbFlKWDdPeUtLblpuRDhsdll3akRKUXh6VXJXX0txRVBMdEtDLUstU3N2VGpjSjRtdUl5Y1NubWo1cl9DQ0szRlZQU0p1OEZkZ1NmUQ?oc=5",
-      "publishedAt": "2026-12-31T09:51:00-06:00",
-      "displayTime": "9:51 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-2077347103493639014",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "After strong start for Hoyas, former KU guard Jackson sidelined with broken foot - Kansas City Star",
-      "summary": "After strong start for Hoyas, former KU guard Jackson sidelined with broken foot  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWRKbTUxb3MtZm5pNEFUMTlheE1IWlJLUWhHRFBjcUxZUEsycXBybjRabWo2T2VFekR1RUFGeHBTcm5WTnM5RmxLLVh5ZnJiQ3VCVmgza1hqOV9XSnd3Wm1SeHZ2RlQxRDh4Z2prUVJKV2R6UmFWYWxOaGJjLWN3bkY1S2ZNM3lMYWpLUzlGMjFSalhvUGfSAZYBQVVfeXFMTWtGb2FuaUVmcnNLcXQtTnlocmpFNHg1V0ZUc0YtUGkwbndrYjI0YXJxUjZlX2htZlNtRVlNQThfX2RPUE5fSFBPWDR0dTVrd21HN1M3djl2MWdFZ0ZyRVgxM2l3STFnTlRmcnZXZHFMTm9tOUJDV29rSzJHd3JuTVBVNllBYlVtRjRiV19VWkVpNF92U0pn?oc=5",
-      "publishedAt": "2026-12-31T09:44:37-06:00",
-      "displayTime": "9:44 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-1101890826225736967",
+      "id": "wsj-1934131412001147738",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -3091,7 +2003,7 @@
       ]
     },
     {
-      "id": "wsj-4145191757328483542",
+      "id": "wsj-7910944795588342656",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -3108,24 +2020,7 @@
       ]
     },
     {
-      "id": "kc-star-2084481841497804649",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Kansas City police investigating a pair of shootings that left 1 dead, 3 injured - Kansas City Star",
-      "summary": "Kansas City police investigating a pair of shootings that left 1 dead, 3 injured  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sbjRhVXV6Z0xMdjhkOWJkVzh6LTZJdVFGSE8wOHpXVVZGTW90d2NTQTgtaUpKYmlqVmRIaFY3Q3duY0pSelB1YTh0RF9ZSHNpTy1qd25FV3drc3dwaTd4ZFMwS3hrNWljZkJr0gFrQVVfeXFMT3AxRWZCN2pab3VwT3lXWXVMOFFleS1xRE1zZE10cGdHMVQ2UjJaVkQyTTdQdTB0VEtYOUVVU0hNOG5mUzg3ZzNreVAzQ28tWVFOTTZBcV9uRktoRFNFaWFlOGVFejB5WUNaRFk?oc=5",
-      "publishedAt": "2026-12-31T09:11:00-06:00",
-      "displayTime": "9:11 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-7719412830825609484",
+      "id": "wsj-3692064248289766860",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3142,7 +2037,7 @@
       ]
     },
     {
-      "id": "wsj-3116341909504813074",
+      "id": "wsj-6989576340083399318",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -3159,7 +2054,7 @@
       ]
     },
     {
-      "id": "wsj-3488762373871607539",
+      "id": "wsj-3217652152381740228",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -3176,24 +2071,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-8605022922905827255",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle photojournalist’s Jaime Green’s top pictures from 2026 - Wichita Eagle",
-      "summary": "Eagle photojournalist’s Jaime Green’s top pictures from 2026  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXdWVxbVE0ZEZKTDBkTkZnR3YzMWVYNURXb1V4WEtvUzJBeVFvOEg0U1c2eXc1SXBObVd5UV82QzVxdTlMQkstSmlBNU9QaGNtYXNTa0xGb2ZKSHNfdERzVmgyMkh1d9IBZkFVX3lxTE14X0U0RjBFS2dILVZUY24zNjFDTFRZMk1TcmpTZFVwZHkwd1VGMnM1RXZSc3pwN1AyemdIdDZJRHBwZG5hVUw1X3hFZjFFSzBudUl6M00yaVRVS2ZWREwzXzdwaVRrZw?oc=5",
-      "publishedAt": "2026-12-31T07:14:00-06:00",
-      "displayTime": "7:14 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-3784329709495555557",
+      "id": "wsj-4141717929603966971",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Lifestyle",
@@ -3210,24 +2088,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-1983317992426925090",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "What makes North Texas a tricky first American test for Wichita State - Wichita Eagle",
-      "summary": "What makes North Texas a tricky first American test for Wichita State  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQW40Y1h0QlZ6aVBkVWFPb0JWcFhxQ09UZUpqTWxVSVNTVnVDclNvbVIxekdTbzhYblJFT2JIN3ktOGpYQm9pWUxaNnJLM1lYU1NkLTFvUXVPZkhzMmlHRzdsU3lBaXdlZ05tOThKNDhtdXdLV2E5ay1sVmxJZ9IBfkFVX3lxTE5odGphR2g3N2EzcXZQbGl6S1dSbklmY0N4N1h5NGpnOUljTWNPWVNldzJHZ21Vc3VqM0FLVDhodkl3V0d6VU95UUdQaExxSl9XMkJsNXQtY2MzSTdCT1d2ZUhHYUR2bm1VeWZDWGVGM21oSFEySWtlaHNRbjNpUQ?oc=5",
-      "publishedAt": "2026-12-31T07:01:00-06:00",
-      "displayTime": "7:01 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-3999403086034433785",
+      "id": "wsj-2983561910000229485",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3244,7 +2105,7 @@
       ]
     },
     {
-      "id": "wsj-153086714671654003",
+      "id": "wsj-3386715405053834237",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -3261,24 +2122,7 @@
       ]
     },
     {
-      "id": "kc-star-8647026855029485274",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Why World Cup, Kansas City Current transcended dud year in KC sports - Kansas City Star",
-      "summary": "Why World Cup, Kansas City Current transcended dud year in KC sports  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa21Tb0VZTmZheThnSFRJVUhPSXJ2Rl9paGxYbGh3enZmMC1pNm1wejhQTkEycVVPWlczd1p5dk1pak1hd2NaRU9DY0ZYbUpsX0JKMEFvdm1pM3E1U2FwbEs3Uzk0MlFkNEo1RzJGNzl6dm82V2VvSUlJUldMdzRFa1F0TjhuTERwcmlTYVRyZExFUdIBkgFBVV95cUxQVmVERW40T1pyRnhJZTB2SEluOUNvNnJ1SmtnVXNHOHJhV09nX1pYck5Ya1Y3UHBBX3hkUFl6bkE0amVxMGZUN2Rjd0tlQ3R6Yzh6RzlHc3c0Nl94bjh1RWVsTW5GSU1GUnY2VUhYZ09zM3pnZ3g5VDI5SmFINE5fUWtnUmJ2TGdDVVNOa3lmRVhqZw?oc=5",
-      "publishedAt": "2026-12-31T06:00:00-06:00",
-      "displayTime": "6:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-674473797834789440",
+      "id": "wsj-5582632442532788602",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -3295,75 +2139,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-6787853259689333496",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Start 2027 outdoors: Kansas First Day Hikes return Jan. 1 at 23 state parks - Wichita Eagle",
-      "summary": "Start 2027 outdoors: Kansas First Day Hikes return Jan. 1 at 23 state parks  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2Q1pmUHhrMV9zZnRVbC1OemdNeXExaWNrMGR2UzNvN1R1Wk1PY2xsSUlQWFcwUm0tdmNKazBHUVhCbmlzV2I0bmwyOHYzV1g1V01NczJEUF9aVm55YVJ2aDE1QVhiQdIBZkFVX3lxTE1XdHdKckdSSGVlUDZ3cHFIdDROcWs4T0F0VGJ1SDFBQ1ZoVzVUV2llSTVXdkxsVHBlOWlKMXJud1BtSVJ0cDJYSGJPODBUOVJiQkxCZ0ZhY0MxbE90SEhtbTFSS1RnZw?oc=5",
-      "publishedAt": "2026-12-31T05:50:00-06:00",
-      "displayTime": "5:50 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-4858834056759625072",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "The Chiefs are undefeated when their offense follows this formula - Kansas City Star",
-      "summary": "The Chiefs are undefeated when their offense follows this formula  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTJXeEtOR2hLdHVnWDJhS2RsNFZKZVI1WkdRZXR2UnpDOHJ5RjRiaXJHWFRLQW9sQ2Q1bnVzV2ZCcGVvVUlMeTRVNGN1bGEwbjlCdzJhTUpnX2J4N3BxN1A0Nko4MnV5aGZiMV9NZnlBY0Jjb1V5R3ZRd0NuTWhoSE01NXdnNFc0c0JHRVVfWdIBjwFBVV95cUxNb1RvZ0tsR0twbGlzeXpsS3ItZGpNS3dPcURQV3FFNGRGSTdacjdPTnJkUFFWYi1IZDJZOENPVEFWc0d2eWd1Z1BzdTRNZzYwb21IV3IwZVlqRVRfUXVjeUdRWFNPZXZSM0VWN1FDQXZRemsyYi1YSHZCTTJXbHFwTHplVHRBa21PZWFGWHBEQQ?oc=5",
-      "publishedAt": "2026-12-31T05:30:00-06:00",
-      "displayTime": "5:30 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-432095956686798975",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Kansas City installs its 1st Safe Haven Baby Box for mothers and babies in crisis - Kansas City Star",
-      "summary": "Kansas City installs its 1st Safe Haven Baby Box for mothers and babies in crisis  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsYnVkVjM5dnhmaGM4RnlkQ3hDY0RvVlpfWHlMaUwzdkVTcTJULU1rTHgxQTRlRk05WUxoRDNRU09CN0otLVMwNnJIZ0hiUjh6cFlmYnlUTmNCU0NFSkJNNjQtaW9aS1d5azdR0gFrQVVfeXFMTlBrRGo4MUlmWEJ3T0lUTHJKVkFWMU9sbEtMN0tvM1N1eV94OVlPUTVsZE9pOFp0OWRoTmlkWHN6ZGxqOXdxOEdHV2JKSkNHWW0wcGh2LVVWMk8taTFYUGVscm55aHdwWmNFdm8?oc=5",
-      "publishedAt": "2026-12-31T05:25:00-06:00",
-      "displayTime": "5:25 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-7686331220866035356",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Chiefs’ Steve Spagnuolo sees confidence building after team’s showing vs. 49ers - Kansas City Star",
-      "summary": "Chiefs’ Steve Spagnuolo sees confidence building after team’s showing vs. 49ers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzA4aS0yVXNYQmVaWlJCVS1yOTVBdWFBTlNpa3Z1VXpOX0t1RDdWN0ZvQWs4X2ZpMnhvc05sOThqbmlnTG9zTFFVTFFDdEhZZl8tUkpwaDBETTJDNUdmYzJYSG5PYlRhUkxWbTB3d2syVDg2RWlWMnUzcUhRTFN6NHVTd1HSAYQBQVVfeXFMTUd4blB3SjB1dnM0Q2xfUW91N3VLeWhMaThOLU42UEZac295Ukg1SDVYeEpFNzBaQ1pmZU1KRjFjeHVvVWpOYXpQYW1GNnJLLXR1bUdrSnRkQm54cmc0SDFKV1pOOEV3NzdTV0NNSmdoUks1VVNPTFRJNnM5NjVaSmQtdkhZ?oc=5",
-      "publishedAt": "2026-12-31T05:15:00-06:00",
-      "displayTime": "5:15 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-1124385651071717401",
+      "id": "wsj-2931966831243891359",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3380,7 +2156,7 @@
       ]
     },
     {
-      "id": "wsj-865818980595690845",
+      "id": "wsj-8652513567677248186",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Real Estate",
@@ -3397,109 +2173,7 @@
       ]
     },
     {
-      "id": "kc-star-2047324220011751388",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Why is KC man betting on Dunbar House? This 125-year-old building holds a story - Kansas City Star",
-      "summary": "Why is KC man betting on Dunbar House? This 125-year-old building holds a story  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5URTdEaTJzR3VtS0lNcnpBd0xxTjgxWDRPc3lHRXVTYTM1bzRudEdDMW10QVRueGFHeHNRWmVYTEtLSk1nMndaY2NqUWZrdy1qeFc2Q0h1aEx1QWZsZlZiNURZYV9GbzFUcEU40gFrQVVfeXFMTktQUXNsY1V0NHBwdHdNTWNtXzBCTlZsUFM5enk4OFA0czhOS2FnMkgtUWk4Q1YyOHVkeUR6TDd3QktxaWV2UlMtSWVtQjF1anpLZTRZbThNaXhybFFXY3hfYmxja0QyTFRWaGM?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-4856361800995353098",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Pennant hotel will break ground in 2027 connecting baseball history and jazz district - Kansas City Star",
-      "summary": "Pennant hotel will break ground in 2027 connecting baseball history and jazz district  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MnItbTRSV3NBMkNBZUtja3B6YnZSa2pyZkt0cUpoQXpHck5Qc2hubkdmRkdTTlhNSGdtNkxiazh4TXd4VzhuSC1vOUU4VGJ5dHNNU2s3eHp5WjJVajh6VE1CeVVvcHBIQVI40gFrQVVfeXFMTXJpWEJNcDQ5N004QzFyWXkxY1BwNVlicVdjNjF5b2dQYWo2Q0E0ZEJ4UDZZY0pKZVZSOVd6dVVxMHBnMXAyWVJ4NzVEZGhlLXRRaHJuN3pudDVZSlhRQ1dQQlNFZjVJdmJ3VDg?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-1954334911963213867",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Rather than build new, KC area startup looks to convert existing data centers for AI - Kansas City Star",
-      "summary": "Rather than build new, KC area startup looks to convert existing data centers for AI  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KTGtCVW1CLUlZQUk2V19Sbm9Nem5tYXgzUWhkWi1CdkRUY3R5bnlfeF8yeDZwZEJzWHpfNWtVUjduX0ZZRjR2eER4ZklmcmI3NW9KOXRTWVYyeU5lUEc0ZllSbG1xYWVWMXBv0gFrQVVfeXFMTm9lX3FaVkV1S3FVQVJISXl1NTYxa2lPa0lScjFYanVOT1hzUTk0Z0hITC13dEpjV2lJdVNzQTF1NmlxMTRELVpqZXkxWkYweENtSnBjcGRpQU9UVXpPTjZ4NlZyQVhHOGc0dm8?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-1708176661795903435",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Politics & Government",
-      "edition": "yesterday",
-      "title": "Jerry Moran, a Cuba trade advocate, weighs Trump’s strike. Here’s what to know - Kansas City Star",
-      "summary": "Jerry Moran, a Cuba trade advocate, weighs Trump’s strike. Here’s what to know  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qcmZEWlRmbFJZdXNLMXk4Mm13ZHpKc2hCSlRpVWZKX1Bxb28yNEdtRDNqcnFfLWYxTmZQcVhWeGdLREl3WW42QnEtYlJoeEdoZ29WQ18ySzRjYnVpYmdVWUgtQlV2cHlHQW1QcG9HLUQ2VEtfMkwyTFJrRUhrQdIBfkFVX3lxTFAzbXE3bEJtSjdIbmVSei00bGJlYzV0cmw3TVBWSGtycHIzM0YtSVB3enNsRmZBNmdnZGtJWlZkdXQwS1VneVNiQUl0X3UxQXJUZWM4U2pIdkloaUtEdGRnNnJsQ2xnYnpIU1RmaVBoYzVvSjJQcEhyM0c5bUNpZw?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-3485321986135007883",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Business",
-      "edition": "yesterday",
-      "title": "Cocktail bars, ramen and a new bookstore: KC area business updates for December - Kansas City Star",
-      "summary": "Cocktail bars, ramen and a new bookstore: KC area business updates for December  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnREelpEQkZ0MTBSbWE1WWNSTDYyWnhLbjFWNWxqWllaRjJjeVN1R015djc1WXJhMHN1dk4yQzAzN1RPLUFpeWotU2tTVnJYaU9yYzNNQkhEOHFUTDhlN3I2bkl3YWRBdUtUcGRaNWh3eUxNZWJhVGFzMXlHUmRwSTBXVGU3eEXSAYcBQVVfeXFMTXhrVkFjZDZPQXlZQmtEQ2FIVS01NlpWdWFKTlZWa1BrRmJVOFowTmR1RGYyRU1xbGFEOEM5V21rWVNUSWdpd04wclBzWjlGLVNVdk84ZFRHZ19wNFVZYnEwZHFxckRtX3dJMENuSXoxUTk2QlB6bmM3Z2t2ckZkSHF6T042dU5R?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-6647917362545213679",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Rejuvenated Justin Herbert and what else to watch when the Chiefs visit Chargers - Kansas City Star",
-      "summary": "Rejuvenated Justin Herbert and what else to watch when the Chiefs visit Chargers  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOek5ZVGREWlVvUHJ4OC1pTTEzQlp1OEIwYkszRFR3OThleFFyUncxZVlpOUoxaWU3a2JmUFVfU1V0MF9RZjVLcEtuMWVGX09PZ1BrZmQzOEdnMWNqTVMwU2xGNzZPY3hPZ1FFMDl0RzAxQzRIQ1lUNkNOZGwyOW5HTGIwMnDSAYQBQVVfeXFMTnZnc1RpVThyUjZXNXRhY19CYkx0TlZmc0tuZ3RJRzdlcGEwVTAtY0ctU2xyQXlxcHBRb2pBZjlvakV2MUlSTGQ2UzhBcWZoUzRZaU51enZXODlmcTBLWWJoLVQ0clA2aE05OEpkTkUySXZrS1NrMWdVTHNjd2hZUGNkdDdt?oc=5",
-      "publishedAt": "2026-12-31T05:00:00-06:00",
-      "displayTime": "5:00 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-2933499981225842974",
+      "id": "wsj-2161790039159687610",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Economy",
@@ -3516,7 +2190,7 @@
       ]
     },
     {
-      "id": "wsj-5453490825709606482",
+      "id": "wsj-1118712527939777839",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3533,7 +2207,7 @@
       ]
     },
     {
-      "id": "wsj-7227260126839861775",
+      "id": "wsj-1864381067869654992",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Personal Finance",
@@ -3550,41 +2224,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-7990451237664756237",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle photojournalist Travis Heying’s year in photos - Wichita Eagle",
-      "summary": "Eagle photojournalist Travis Heying’s year in photos  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KNjlwYnhQS05nU3FBRmZUY1RqdWoxeE9HMFI0NVlUVW0xY0pWUXZ6Qmo3dzJYMEI0SkJVWWFKNVpEbGt6Y1lOOG1vT1JOSzYzbHhUMGRKRXNHNnVVMGpEenFlUHlfZ9IBZkFVX3lxTE1CTmlySHE2QmZoSWNGcUVIV2YwN0dDZXNnVU1Iam1Yd0NNYnhEUFpHNzVsVktnNEJhNl9obnZpTHpPMC13VlZEajUzdDhPVHhId241R2tQQnY5S3p6Mmp1czdVODNydw?oc=5",
-      "publishedAt": "2026-12-31T04:14:00-06:00",
-      "displayTime": "4:14 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-939670681380614686",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Eagle photojournalist Travis Heying's favorite photos from 2026 (Video) - Wichita Eagle",
-      "summary": "Eagle photojournalist Travis Heying's favorite photos from 2026 (Video)  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1ejh4cUVCXzJvcUt2VlFmbHEwdTRPRS0zOE1YTUt2REdCbWYtZnpVdkFRUnBtTTRjREJLM0lqMzJONEhkUkRoaTlqeGlxaHZsTU5STzV2Nnl4ak5neDlCVGR2NjBIQQ?oc=5",
-      "publishedAt": "2026-12-31T04:05:00-06:00",
-      "displayTime": "4:05 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-2717578504738172768",
+      "id": "wsj-4922966232032632175",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -3601,7 +2241,7 @@
       ]
     },
     {
-      "id": "wsj-6016469834425439931",
+      "id": "wsj-8127559600850081656",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3618,24 +2258,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-4996702850234141964",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Kansas State basketball believes it's improving. The Big 12 will test that - Wichita Eagle",
-      "summary": "Kansas State basketball believes it's improving. The Big 12 will test that  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Uby1DWjlEdDlzSVVtcE5PWm1fcWVmUXIzdEpvSEo3bkVyUElCeFl3U2M2YnVJaVFvYXRMeEVvMEhUNFBaOTRRRmpoMTdVZHZjbzZob1E5RUVBaXBlaGp0bw?oc=5",
-      "publishedAt": "2026-12-31T03:01:00-06:00",
-      "displayTime": "3:01 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-3931652417622806035",
+      "id": "wsj-5613732060611848521",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3652,7 +2275,7 @@
       ]
     },
     {
-      "id": "wsj-2841998736926260846",
+      "id": "wsj-172203982877322488",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3669,24 +2292,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2678759854100550705",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Brandon Williams' late surge lifts Warriors to victory over Rockets - Wichita Eagle",
-      "summary": "Brandon Williams' late surge lifts Warriors to victory over Rockets  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10WEVWeFYxdXROd0FwVlROMjluNmdLY1pubHhZa05CVGFQTzZqMERzSEo5WEdRSmJmbW9fZlJYQ2VhOFZVRmhOeWx3NW9CSTZBWlRrMU9aMFR2QUU1MHlER19fMmsxZw?oc=5",
-      "publishedAt": "2026-12-31T00:27:16-06:00",
-      "displayTime": "12:27 AM",
-      "displayDate": "Dec 31",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-3998970126549492408",
+      "id": "wsj-7156549799542010286",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Opinion",
@@ -3703,7 +2309,7 @@
       ]
     },
     {
-      "id": "wsj-4675924765520869365",
+      "id": "wsj-324677145170867847",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Arts & Culture",
@@ -3720,58 +2326,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-3001622230387057081",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Broncos QB Bo Nix had a short answer when asked about contract extension talks - Wichita Eagle",
-      "summary": "Broncos QB Bo Nix had a short answer when asked about contract extension talks  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WcWJxbTl1czZpRnpnWS01aHlUcDJPTExVc2FQVDU4TXVMVXQxMk9wQktrclRta3A0S0JSSV9DRm5mNEZmTEV4RnJJRWd0b0tHdk5NYUJoZFZYb2tGYTQwdw?oc=5",
-      "publishedAt": "2026-12-30T22:26:00-06:00",
-      "displayTime": "10:26 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-2603347897043432141",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Louisville rallies past Virginia Tech in ACC opener - Wichita Eagle",
-      "summary": "Louisville rallies past Virginia Tech in ACC opener  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tZ0tLQ2M3YzhidFF1NThHVTNVdDNDSjJDRE5mVVk3WmdxRWxPeU42S2p1SS1xTGJoenZ1dkxzbmdHcDE4ek9pOGJ3d291ajNESmVvVnF1TWxmOERZa3VtT2IyZnZQT2hPd0Vj?oc=5",
-      "publishedAt": "2026-12-30T22:21:00-06:00",
-      "displayTime": "10:21 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wichita-eagle-2650845393972412379",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Jaland Lowe's late 3-pointer lifts Georgetown past Xavier - Wichita Eagle",
-      "summary": "Jaland Lowe's late 3-pointer lifts Georgetown past Xavier  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrZUE1b3hiWkFqSVNJYTQzVGhCOHdtSzZPODV0QXNHdG5qQm5YZnlaUHFJQnl3ay1hZ1BGeFdGSE9lTTRGSE53WG11bzRUQVRCSE9KNWd0ZkZCek0wbDNTSDlmY0VXZnBkeVUw?oc=5",
-      "publishedAt": "2026-12-30T21:53:00-06:00",
-      "displayTime": "9:53 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-6870067547489890048",
+      "id": "wsj-3058922555198873675",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3788,41 +2343,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-657732725282298830",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "6 Broncos players elected to 2027 Pro Bowl, 3rd-most in the NFL - Wichita Eagle",
-      "summary": "6 Broncos players elected to 2027 Pro Bowl, 3rd-most in the NFL  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUUJvRzZHZ1lMUV9CUlNLN3VXd0JSRFlGOE9CRG16SzFTaGtWTFR1VjUtdTJQWVVfM2RVYmNXYkIxV0hTMDl1TFhsa1JJem9ucTFtWXR4ZFcxY05iTUJGQg?oc=5",
-      "publishedAt": "2026-12-30T21:09:00-06:00",
-      "displayTime": "9:09 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "kc-star-1729497747720997428",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Five Chiefs selected to NFL’s Pro Bowl team. So who were Kansas City’s snubs? - Kansas City Star",
-      "summary": "Five Chiefs selected to NFL’s Pro Bowl team. So who were Kansas City’s snubs?  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZWVFE2Uk5YNV9kNjRyel9ibWpIMk1HU3l4b2tkOXM2WjBsQlpPNzVyRFliRWUtZXZWbXFfQ0xoYUNCRHZNS283UTJ2TWdKWk0tb2QxNG1mQTdSQWtGRFFZc3g0RWVOeGJrZi1kemdieEJlMm9YVUpSZm5nendWRWpxd2XSAYQBQVVfeXFMTTVFZTc0Skcxelpab2ZQNjliN0pRbmxCWkJlTU9YSi1aOGNtam1hNXRvZFhnT3pnUFUtZnVaaUlZV0V3TXFvRDU4OWNxMXViaElCd21tZElHMmxqdi1KRWNLTFdLdXQwZWFLUjlPRHY1SmVvVmY0NDFOX3JwZG5JT09FU2hv?oc=5",
-      "publishedAt": "2026-12-30T21:06:00-06:00",
-      "displayTime": "9:06 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-8496303781018801244",
+      "id": "wsj-1173928949213407140",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3839,41 +2360,7 @@
       ]
     },
     {
-      "id": "kc-star-5184192887746305857",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Chiefs & Sports",
-      "edition": "yesterday",
-      "title": "Blessing in disguise? KU’s Self discusses duo’s progress while Council was out - Kansas City Star",
-      "summary": "Blessing in disguise? KU’s Self discusses duo’s progress while Council was out  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMW9fYkk5dERFOF9XTDlLejJwWDVjMkpRSUNtNHR5R21TMlZHQTQ1RlpxalN2d0E0YnZiYTZlR0M2cm8wM2ZXMi1BVm5pMGVmZ3hwRl9QVnlvbHFtalM2S29tWGpnSFpjRVo0d2RTamdaZjNLb0FnSm5nMDBIdGk4XzhZLTcxeVJJZXFDUm1zUEpDbVRrVnfSAZYBQVVfeXFMTTRqanExSEx4SFpsMzFMaWE2MVI4WEtsNE5HckFidmFwYXlzRDVxUkNKV3oxZC1VTC0tVzNXRWlUbS1vSGtFR2VzeWhESWNyai1sUklTNXJ5aU1MMTRDRHRhdjJVQndMLTEwOFFZN3Q3dlV5TDJIUkE0Q09kS1cyUWlWTEZ2U0ZKX2Jzc1NyWXVyaXRUbThn?oc=5",
-      "publishedAt": "2026-12-30T20:38:01-06:00",
-      "displayTime": "8:38 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "kc-star-7053220452635530824",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Pilot killed in plane crash at Gardner Municipal Airport, investigation underway - Kansas City Star",
-      "summary": "Pilot killed in plane crash at Gardner Municipal Airport, investigation underway  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RWS1uaXZ4N1ZjOHJPbTduTE56Q0ZYMjNKWWxXLXZFWTdURlJsRlpPZm13MUtVM1R2emlLM3pLSk8zekk0NnUxaGhVSUE1OUlocXd1OHFURzFlUVN3VVRJNnFzdWtGb0ZMd3Nr0gFrQVVfeXFMT194aWFrYmV1Tl9NSXNRQkdhM29VT2h1TGlJWUJVNzVzOHQzVVJjbzBzXzdlaElYN2Z4TllIaE1SM042M1hMRnBkZWR4bWdSU1V2Q29ZWDFzcDN4WnVKZEtlVWN1M1E4YUxUVjQ?oc=5",
-      "publishedAt": "2026-12-30T20:26:16-06:00",
-      "displayTime": "8:26 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-8680233720591687588",
+      "id": "wsj-2609052752429868611",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3890,7 +2377,7 @@
       ]
     },
     {
-      "id": "wsj-2593095344586896966",
+      "id": "wsj-8221129561055325450",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -3907,7 +2394,7 @@
       ]
     },
     {
-      "id": "wsj-4075305963113393728",
+      "id": "wsj-4382693400771827460",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -3924,7 +2411,7 @@
       ]
     },
     {
-      "id": "wsj-7636912222079737429",
+      "id": "wsj-6695996666908996583",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Business",
@@ -3941,7 +2428,7 @@
       ]
     },
     {
-      "id": "wsj-7522896633719730823",
+      "id": "wsj-4886360294091601730",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -3958,7 +2445,7 @@
       ]
     },
     {
-      "id": "wsj-8955125390416500939",
+      "id": "wsj-1106939531938643568",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -3975,7 +2462,7 @@
       ]
     },
     {
-      "id": "wsj-2604324565034746987",
+      "id": "wsj-1543240990062950009",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -3992,7 +2479,7 @@
       ]
     },
     {
-      "id": "wsj-3971622945470427855",
+      "id": "wsj-690823222775800389",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Markets",
@@ -4009,7 +2496,7 @@
       ]
     },
     {
-      "id": "wsj-1668075126488112235",
+      "id": "wsj-577782986926133341",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
@@ -4026,7 +2513,7 @@
       ]
     },
     {
-      "id": "wsj-1224449195455693815",
+      "id": "wsj-7033802232621451162",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Tech",
@@ -4043,24 +2530,7 @@
       ]
     },
     {
-      "id": "kc-star-7462029963426757912",
-      "pubId": "kc-star",
-      "pubName": "KC Star",
-      "section": "Local",
-      "edition": "yesterday",
-      "title": "Death of Riverside man shot on vacation in Florida with friends ruled a homicide - Kansas City Star",
-      "summary": "Death of Riverside man shot on vacation in Florida with friends ruled a homicide  Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80VG1GWkNLWVRNcmlVZXM5YkxSUkJHelpDQU9Mb3BCeHJETnVXb2RzcV9YalhyRjQxLVhGYXVSRTEwYnNCMnUwcXpKRjAyTFFEaW9BYnNZN1JsVDE5aHQzZHJ1SWFmYTl0NkRz0gFrQVVfeXFMUGhwSWpqbTJZZ1RjWmYxMVB2V09lY181cGl1NEZqMnBOMURWNC1ZVG1lZFNVYUdReVlZTWdzQW5RVnVTZGlpTUNEaVFyTTJSaHl3TXVWdDFVVzFRTzdBTWs2ZVhaRDZHeGlTV28?oc=5",
-      "publishedAt": "2026-12-30T17:55:40-06:00",
-      "displayTime": "5:55 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "kc-star"
-      ]
-    },
-    {
-      "id": "wsj-4656504555318639297",
+      "id": "wsj-1932912881210718887",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "Politics",
@@ -4077,24 +2547,7 @@
       ]
     },
     {
-      "id": "wichita-eagle-2391550993533278682",
-      "pubId": "wichita-eagle",
-      "pubName": "Wichita Eagle",
-      "section": "Sports",
-      "edition": "yesterday",
-      "title": "Will Drake Maye play vs. Broncos this week? Mike Vrabel provides update - Wichita Eagle",
-      "summary": "Will Drake Maye play vs. Broncos this week? Mike Vrabel provides update  Wichita Eagle",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DZVpDVGwzdm1CQklVU0t5b0ltVzV3eXRBa0VkOWQxZFExRlhWbHlSUTBnUnNjSEtfMHRLMWdQWVNpSHNfWWxiaHlhbHFSa3RsSHJFQjJoRll0cmxMRlQ3eg?oc=5",
-      "publishedAt": "2026-12-30T17:07:00-06:00",
-      "displayTime": "5:07 PM",
-      "displayDate": "Dec 30",
-      "syndicated": false,
-      "syndicatedWith": [
-        "wichita-eagle"
-      ]
-    },
-    {
-      "id": "wsj-810376938254213294",
+      "id": "wsj-3490051503114209251",
       "pubId": "wsj",
       "pubName": "WSJ",
       "section": "World",
